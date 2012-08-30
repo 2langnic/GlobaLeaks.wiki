@@ -1,1 +1,1 @@
-Welcome to the GlobaLeaks wiki!
+Welcome to the GlobaLeaks 0.2 wiki!
