@@ -275,4 +275,4 @@ selected only client side.
 
 Application Packaging would be provided by the Tor project, sponsored
 by Google Summer Of Code, called APAF (Anonymous Python Application
-Framework): https://github.com/mmaker/APAF
+Framework): https://github.com/globaleaks/APAF
