@@ -1,7 +1,7 @@
 # GlobaLeaks Architecture
 
 
-# Overview
+#Overview
 
 Globaleaks is a project aimed at creating a technology that
 enables anyone, even not technically skilled, to setup a
@@ -11,7 +11,7 @@ from the groud up with security and privacy by default.
 GlobaLeaks should be flexible to most needs and the various
 components of GL should be able to exist even on their own
 and be developed indipendently.
-The main components are the [GLBackend][GLBackend], that handles
+The main components are the [GLBackend], that handles
 the interaction with all the other sub-components. The [GLClient]
 that is the means through which the user is able to
 interact with GL software. The [Notification and Delivery] system,
