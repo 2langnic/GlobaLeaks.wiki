@@ -1,4 +1,4 @@
-# Getting Started with GlobaLeaks development
+## Getting Started with GlobaLeaks development
 
 GlobaLeaks 0.2 development is split into [GLClient](https://github.com/globaleaks/GLClient.git) and
 [GLBackend](https://github.com/globaleaks/GLBackend.git).
