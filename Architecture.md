@@ -1,7 +1,7 @@
 # GlobaLeaks Architecture
 
 
-#Overview
+# Overview
 
 Globaleaks is a project aimed at creating a technology that
 enables anyone, even not technically skilled, to setup a
@@ -19,7 +19,7 @@ that signals the [Receivers] of the existance of material on the GL
 Node. The [Storage] system, that is responsible for
 storing the data and/or metadata associated with the WB submission.
 
-#GLBackend
+# GLBackend
 
 The backend system will expose a REST interface that allows any
 application to interact with it.
