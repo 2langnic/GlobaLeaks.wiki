@@ -9,6 +9,11 @@ project is the [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary
 Then to get a birdseye view of what to expect from the GlobaLeaks internals the
 [API Specifcation](https://github.com/globaleaks/GlobaLeaks/wiki/API-Specification)
 
+
+To learn a deeper understanding of GlobaLeaks you should read the 
+[Architecture Document](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture)
+
+
 ## GLBackend
 
  * [Setting up a development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
