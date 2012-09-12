@@ -1,6 +1,6 @@
 This is a list of jargon that is used inside of the GlobaLeaks software. Here we define it in a way to be unambiguous and uniform across all of their references.
 
-### GlobaLeaks
+## GlobaLeaks
 Thi is the name of our project, FLOSS, security focused, flexible whistleblowing platform.
 
 ### GLBackend
