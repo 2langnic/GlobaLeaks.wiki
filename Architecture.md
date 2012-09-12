@@ -1,13 +1,5 @@
 # GlobaLeaks Architecture
 
-# Associated documentation
-
-XXX Move this to a place that makes more sense
-
-Read the REST-spec.md would help in understand how client and server interact.
-Read the Desgin-pattern.md would explain how the code is organized.
-Read the Module-roles.md for understand the flexibility provided by GL.
-And checks https://github.com/globaleaks/GLBackend/wiki
 
 # Overview
 
