@@ -15,19 +15,13 @@ To learn a deeper understanding of GlobaLeaks you should read the
 ## GLBackend
 
  * [GLBackend documentation wiki](https://github.com/globaleaks/GLBackend/wiki)
-
- * [Setting up a development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
-
- * [Code structure](https://github.com/globaleaks/GLBackend/wiki/Code-structure)
-
- * [Code styling guidelines](https://github.com/globaleaks/GLBackend/wiki/Code-styling-guidelines)
+   * [Setting up a development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
+   * [Code structure](https://github.com/globaleaks/GLBackend/wiki/Code-structure)
+   * [Code styling guidelines](https://github.com/globaleaks/GLBackend/wiki/Code-styling-guidelines)
 
 ## GLClient
 
  * [GLClient documentation wiki](https://github.com/globaleaks/GLClient/wiki)
-
- * [Setting up a development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment)
-
- * [Code structure](https://github.com/globaleaks/GLClient/wiki/Code-structure)
-
- * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
+   * [Setting up a development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment)
+   * [Code structure](https://github.com/globaleaks/GLClient/wiki/Code-structure)
+   * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
