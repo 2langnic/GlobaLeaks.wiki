@@ -4,5 +4,7 @@ GlobaLeaks project inherit [GLClient technology selection](https://github.com/gl
 
 TODO
 
-### ...
+### POT file (localization)
+
+TODO
 
