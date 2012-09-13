@@ -1,6 +1,6 @@
 ## Getting Started with GlobaLeaks development
 
-GlobaLeaks 0.2 development is split into [GLClient](https://github.com/globaleaks/GLClient.git) and
+GlobaLeaks 0.2 development is split into two repositories: [GLClient](https://github.com/globaleaks/GLClient.git) and
 [GLBackend](https://github.com/globaleaks/GLBackend.git).
 
 The first thing to look at in order to understand the jargon used across the
@@ -9,12 +9,12 @@ project is the [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary
 Then to get a birdseye view of what to expect from the GlobaLeaks internals the
 [API Specifcation](https://github.com/globaleaks/GlobaLeaks/wiki/API-Specification)
 
-
 To learn a deeper understanding of GlobaLeaks you should read the 
 [Architecture Document](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture)
 
-
 ## GLBackend
+
+ * [GLBackend documentation wiki](https://github.com/globaleaks/GLBackend/wiki)
 
  * [Setting up a development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
 
@@ -24,9 +24,10 @@ To learn a deeper understanding of GlobaLeaks you should read the
 
 ## GLClient
 
+ * [GLClient documentation wiki](https://github.com/globaleaks/GLClient/wiki)
+
  * [Setting up a development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment)
 
  * [Code structure](https://github.com/globaleaks/GLClient/wiki/Code-structure)
 
  * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
-
