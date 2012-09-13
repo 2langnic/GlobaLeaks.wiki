@@ -1,6 +1,6 @@
 Last update: 13/09/2012 (InputFlow, Context sections expanded)
 
-.. contents::
+.. contents:: Table of Contents
 
 Glossary
 ========
