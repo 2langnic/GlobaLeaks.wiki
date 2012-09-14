@@ -6,7 +6,7 @@ This is a breif summary of the REST API specification.
 
 A syntax has been defined to adress the single REST:
 
-Public (P)
+Unauthenticated (U)
 Receiver (R)
 Tip (T)
 Admin (A)
@@ -15,25 +15,25 @@ Followed by an incremental number, this would make easy keep track of which REST
 
 ### API accessible at all users
 
-P1 `/node/`
+U1 `/node/`
 
 Returns information on the GlobaLeaks node. This includes submission paramters and how information should be presented by the client side application.
 
-P2 `/submission`
+U2 `/submission`
 
 This creates an empty submission and returns the Id to be used when referencing it as a whistleblower.
 Id is a random 64bit integer (GET)
 
-P3 `/submission/<submission_id>/status`
+U3 `/submission/<submission_id>/status`
 
 Returns the currently submitted fields and material filenames and size, this is the only interface giving back the complete submission status (GET, POST)
 Awaits for the group matrix selection, awaits for the fields.
 
-P4 `/submission/<submission_id>/finalize`
+U4 `/submission/<submission_id>/finalize`
 
 Completes the submission in progress, **give to the server the receipt secret** and confirm the receipt (or answer with a part of them). settings dependent.  (POST)
 
-P5 `/submission/<submission_id>/files`
+U5 `/submission/<submission_id>/files`
 
 upload a file to the selected submission_id (REST depends from JQueryFileUpload integration, probabily GET, POST, DELETE, PUT)
 
@@ -129,30 +129,29 @@ a remote access.
 
 # Synthesis
 
-P1 `/node/`
+* U1 `/node/`
+* U2 `/submission`
+* U3 `/submission/<submission_$ID>/status`
+* U4 `/submission/<submission_$ID>/finalize`
+* U5 `/submission/<submission_$ID>files`
 
-P2 `/submission`
-P3 `/submission/<submission_$ID>/status`
-P4 `/submission/<submission_$ID>/finalize`
-P5 `/submission/<submission_$ID>files`
+* R1 `/receiver/<string t_id>/overview`
+* R2 `/receiver/<string t_id>/<string module_name>`
 
-R1 `/receiver/<string t_id>/overview`
-R2 `/receiver/<string t_id>/<string module_name>`
-
-A1 `/admin/node/`
-A2 `/admin/contexts/`
-A3 `/admin/group/<context_$ID>/`
-A4 `/admin/receivers/<group_$ID>/`
-A5 `/admin/modules/<string module_type>/`
+* A1 `/admin/node/`
+* A2 `/admin/contexts/`
+* A3 `/admin/group/<context_$ID>/`
+* A4 `/admin/receivers/<group_$ID>/`
+* A5 `/admin/modules/<string module_type>/`
 
 _Note: all the Tip interfaces depends on Tip implementation, the presented interface are the default Tip_
 
-T1 `/tip/<uniq_Tip_$ID>`
-T2 `/tip/<uniq_Tip_$ID>/comment`
-T3 `/tip/<uniq_Tip_$ID>/files`
-T4 `/tip/<uniq_Tip_$ID>/finalize`
-T5 `/tip/<uniq_Tip_$ID>/download`
-T6 `/tip/<uniq_Tip_$ID>/pertinence`
+* T1 `/tip/<uniq_Tip_$ID>`
+* T2 `/tip/<uniq_Tip_$ID>/comment`
+* T3 `/tip/<uniq_Tip_$ID>/files`
+* T4 `/tip/<uniq_Tip_$ID>/finalize`
+* T5 `/tip/<uniq_Tip_$ID>/download`
+* T6 `/tip/<uniq_Tip_$ID>/pertinence`
 
 # Description syntax adopted in this document
 
@@ -381,7 +380,7 @@ of the datatype-name, the list and the detailed meaning would be found in:
 
 # Resources
 
-P1 `/node/`
+U1 `/node/`
 
 Returns information on the GlobaLeaks node. This includes submission paramters and how information should be presented by the client side application.
 
@@ -402,7 +401,7 @@ Follow the resource describing Node (uniq instance, opened to all)
               'url_schema': 'string'
              }
 
-P2 `/submission`
+U2 `/submission`
 
     :GET
         This creates an empty submission and returns the ID
@@ -428,7 +427,7 @@ Error handling
         Status Code: 204 (No Content)
         { 'error_code': 'Int', 'error_message': 'submission ID is invalid' }
 
-P3 `/submission/<submission_$ID>/status`
+U3 `/submission/<submission_$ID>/status`
 
 This interface represent the state of the submission. Will show the
 current uploaded data, choosen group, and file uploaded.
@@ -463,7 +462,7 @@ permit to update fields content and group selection.
           If group ID is invalid:
             { 'error_code': 'Int', 'error_message': 'group selected ID is invalid' }
 
-P4 `/submission/<submission_$ID>/finalize`
+U4 `/submission/<submission_$ID>/finalize`
 
     :POST
         checks if all the 'Required' fields are present, then
@@ -504,7 +503,7 @@ P4 `/submission/<submission_$ID>/finalize`
           Status Code: 406 (Not Acceptable)
           { 'error_code': 'Int', 'error_message': 'fields requirement not respected' }
 
-P5 `/submission/<submission_$ID>files`,
+U5 `/submission/<submission_$ID>files`,
 
     XXX
 
