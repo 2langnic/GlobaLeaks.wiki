@@ -4,6 +4,6 @@ GlobaLeaks project inherit [GLClient technology selection](https://github.com/gl
 
 https://github.com/globaleaks/Tor2web-3.0/wiki/
 
-### POT file (localization)
+### APAF
 
-TODO
+https://github.com/globaleaks/APAF
