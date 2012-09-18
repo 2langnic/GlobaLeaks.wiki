@@ -165,7 +165,7 @@ The simplex involved datatype used in this REST specification are:
 
     'Int', a numeric positive value
     'string'
-    'Bool', True|False
+    'Bool', if is "True" the parameter exists, if is "False", the parameter is missing.
 
     { 'key' : 'value' }, a tuple
     [ 'elem1', 'elem2', 'elem3' ] an array of elements
@@ -732,7 +732,7 @@ used in Notification and Delivery modules.
     :POST
         * Request:
           {
-              'create': 'Bool',
+              'put': 'Bool',
               'delete': 'Bool',
               'module': '$moduleDataDict'
           }
@@ -762,7 +762,7 @@ used in Notification and Delivery modules.
     :POST
       * Request
       {
-          'create': 'Bool',
+          'put': 'Bool',
           'delete': 'Bool',
           'example': '$SpecificObject'
       }
@@ -854,7 +854,7 @@ A2 `/admin/contexts/`
         * Request:
           Implements the fallback if PUT and DELETE method do not work
         {
-          'create': 'Bool',
+          'put': 'Bool',
           'delete': 'Bool',
           'context': '$contexDescriptionDict',
         }
@@ -902,7 +902,7 @@ A3 `/admin/receiver/<context_$ID>/`
           works as fallback if PUT or DELETE method are not usable.
             {
               'delete': 'Bool',
-              'create: 'Bool',
+              'put: 'Bool',
               'receiver': '$receiverDescriptionDict'
             }
 
