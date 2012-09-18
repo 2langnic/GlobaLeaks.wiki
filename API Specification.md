@@ -44,7 +44,7 @@ T1 `/tip/<string auth t_id>`
 Returns the content of the submission with the specified Id.
 Inside of the request headers, if supported, the password for accessing the tip can be passed.
 This returns a session token that is then used for all future requests to be authenticated.
-Supports GET (all status data), POST (comment and pertinence)
+Supports GET (all status data), POST (delete, if available as option)
 
 T2 `/tip/<uniq_Tip_$ID>/comment`
 
@@ -107,19 +107,13 @@ A2 `/admin/contexts/`
 List, delete, update or create contexts (GET, POST), obtain all the
 context_$ID, properties, description.
 
-A3 `/admin/groups/<context_$ID>/`
+A3 `/admin/receivers/<group_$ID>/`
 
-Having the context_$ID, list, delete, update or create groups of receiver,
-every group has an extension module configured to manage correctly the
-kind of receiver present.
-
-A4 `/admin/receivers/<group_$ID>/`
-
-Having the group_$ID of a certain group, the admin can perform
-CURD operation over the group. Adding receiver, change properties,
+Having the context_$ID of a certain context, the admin can perform
+CURD operation over the receiver list. Adding receiver, change properties,
 delete and update.
 
-A5 `/admin/modules/<string module_type>/`
+A4 `/admin/modules/<string module_type>/`
 
 as defined in [issue #15](https://github.com/globaleaks/GLBackend/issues/15), there
 are various flexible section of GLBackend configurable and choosable by the
@@ -140,9 +134,8 @@ a remote access.
 
 * A1 `/admin/node/`
 * A2 `/admin/contexts/`
-* A3 `/admin/group/<context_$ID>/`
-* A4 `/admin/receivers/<group_$ID>/`
-* A5 `/admin/modules/<string module_type>/`
+* A3 `/admin/receivers/<context_$ID>/`
+* A4 `/admin/modules/<string module_type>/`
 
 _Note: all the Tip interfaces depends on Tip implementation, the presented interface are the default Tip_
 
@@ -884,56 +877,7 @@ A2 `/admin/contexts/`
         * Response:
           As per **common behaviour in Admin resorces**
 
-A3 `/admin/group/<context_$ID>/`
-
-    Retrive, create, update or delete the target group
-    (the context_$ID or name are supposed previously obtained by `/admin/contexts/`
-    or `/admin/node/`, having every context one or more group, you can access all of
-    them from this interface)
-
-    :GET
-       Returns a json object listing the available group and the available modules
-       * Response:
-            {
-                'groups': '$groupDescriptionDict',
-                'modules_available': [ '$moduleDataDict', { } ]
-            }
-
-        receiver_module need to be specified always, does not exist a group
-        without a module that define how the receiver list has been retrivered.
-        confiuration_type is a string depending from the configured module used to
-        retrive receivers list in the group.
-
-    :POST
-        Implement the fallback in PUT|DELETE method
-       * Request:
-            {
-                'group': '$groupDescriptionDict',
-                'create': 'Bool',
-                'delete': 'Bool',
-            }
-
-    :PUT
-        * Request:
-          Create a new group, same effect of POST with create = True
-            {
-                'group': '$groupDescriptionDict'
-            }
-    :DELETE
-        * Request:
-          Delete the selected group, same effect of POST with delete = True
-            {
-                'group': '$groupDescriptionDict'
-            }
-
-         If group_id is missing, is created a new one
-         If group_id is present, are updated the current data
-
-       * Response:
-          As per **common behaviour in Admin resorces**
-
-
-A4 `/admin/receiver/<group_$ID>/`
+A3 `/admin/receiver/<context_$ID>/`
 
     All the operations, in case of wrong group_$ID, return:
         Error Code 400 (Bad Request)
@@ -989,26 +933,16 @@ A4 `/admin/receiver/<group_$ID>/`
             { 'error_code': 'Int', 'error_message' : 'module error details' }
 
 
-A5 `/admin/modules/<string module_type>/`
+A4 `/admin/modules/<string module_type>/`
 
 These interface permit to list, configure, enable and disasble all the
 available modules.
 The modules are flexible implementation extending a specific part of GLBackend,
-The modules would be part of a restricted group of elements:
+The modules would be part of a restricted group of elemenTO FIT INTO
 
-    TODO PUT HERE THE LIST OF EXTENDABLE ABSTRACT CLASS
-    BECAUSE THEY ARE ALSO THE "TYPES" WHERE A MODULE NEED TO FIT INTO
-
-    and all of those keyword need to be requested in the REST interface,
-    actually are:
-
-    "notification"
-    "delivery"
-    "inputfilter"
-    "tip"
-    "receiver"
-    "filestorage"
-    "databasestorage"
+    Notification
+    Delivery
+    InputFilter
 
     :GET
         * Response:
