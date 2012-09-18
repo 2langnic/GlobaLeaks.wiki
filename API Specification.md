@@ -498,8 +498,7 @@ U4 `/submission/<submission_$ID>/finalize`
 
 U5 `/submission/<submission_$ID>files`,
 
-    XXX
-
+    
     This interface supports resume.
     This interface expose the JQuery FileUploader and the REST/protocol
     implemented on it.
@@ -511,8 +510,6 @@ U5 `/submission/<submission_$ID>files`,
 
 **At the moment is under research:**
 https://docs.google.com/a/apps.globaleaks.org/document/d/17GXsnczhI8LgTNj438oWPRbsoz_Hs3TTSnK7NzY86S4/edit?pli=1
-
-    XXX
 
 
 T1 `/tip/<uniq_Tip_$ID>` (shared between Receiver and WhistleBlower)
