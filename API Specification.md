@@ -163,9 +163,9 @@ possible presence of other elements is represented by " { } " before the array c
 
 The simplex involved datatype used in this REST specification are:
 
-    'Int', a numeric positive value
-    'string'
-    'Bool', if is "True" the parameter exists, if is "False", the parameter is missing.
+    'Int': a numeric positive value
+    'string': would be converted in unicode
+    'Bool': True|False
 
     { 'key' : 'value' }, a tuple
     [ 'elem1', 'elem2', 'elem3' ] an array of elements
