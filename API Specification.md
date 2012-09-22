@@ -930,12 +930,12 @@ A3 `/admin/receiver/<context_$ID>/`
             { 'error_code': 'Int', 'error_message' : 'module error details' }
 
 
-A4 `/admin/modules/<string module_type>/`
+A4 `/admin/<context_$ID>/modules/<string module_type>`
 
 These interface permit to list, configure, enable and disasble all the
 available modules.
 The modules are flexible implementation extending a specific part of GLBackend,
-The modules would be part of a restricted group of elemenTO FIT INTO
+The modules would be part of a restricted group of element to fit into:
 
     Notification
     Delivery
@@ -945,20 +945,18 @@ The modules would be part of a restricted group of elemenTO FIT INTO
         * Response:
         {
           'modules_available': [ '$moduleDataDict', { } ]
-          'context_applied': {
-                      'module_$ID': [ 'context_$ID', 'context_$ID' ],
-                      { } }
+          'needtobereviewed': 'this rest interface'
         }
 
     :POST
         * Request:
         {
           'status': 'Bool',
-          'targetContext': [ 'context_$ID', 'context_$ID' ],
           'module_settings': '$moduleDataDict'
         }
 
         * Response:
+          the same as GET
 
           'status' if is True mean that the module would be activated,
           else, is False, mean that the module would be deactivated.
