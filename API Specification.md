@@ -113,7 +113,7 @@ Having the context_$ID of a certain context, the admin can perform
 CURD operation over the receiver list. Adding receiver, change properties,
 delete and update.
 
-A4 `/admin/modules/<string module_type>/`
+A4 `/admin/modules/<context_$ID>/<string module_type>/`
 
 as defined in [issue #15](https://github.com/globaleaks/GLBackend/issues/15), there
 are various flexible section of GLBackend configurable and choosable by the
@@ -130,12 +130,12 @@ a remote access.
 * U5 `/submission/<submission_$ID>files`
 
 * R1 `/receiver/<string t_id>/overview`
-* R2 `/receiver/<string t_id>/<string module_name>`
+* R2 `/receiver/<string t_id>/<string module_type>`
 
 * A1 `/admin/node/`
 * A2 `/admin/contexts/`
 * A3 `/admin/receivers/<context_$ID>/`
-* A4 `/admin/modules/<string module_type>/`
+* A4 `/admin/modules/<context_$ID>/<string module_type>/`
 
 _Note: all the Tip interfaces depends on Tip implementation, the presented interface are the default Tip_
 
@@ -718,7 +718,7 @@ used in Notification and Delivery modules.
 
     The REST concept is the CURD used in A2,A3,A4
 
-    <module_type> assume, for R2, only two kind of types:
+    <module_type> for the receiver, may assume only two meaning, in lowercase:
     'notification'
     'delivery'
 
@@ -874,7 +874,7 @@ A2 `/admin/contexts/`
         * Response:
           As per **common behaviour in Admin resorces**
 
-A3 `/admin/receiver/<context_$ID>/`
+A3 `/admin/receivers/<context_$ID>/`
 
     All the operations, in case of wrong group_$ID, return:
         Error Code 400 (Bad Request)
@@ -930,29 +930,27 @@ A3 `/admin/receiver/<context_$ID>/`
             { 'error_code': 'Int', 'error_message' : 'module error details' }
 
 
-A4 `/admin/<context_$ID>/modules/<string module_type>`
+A4 `/admin/modules/<context_$ID>/<string module_type>`
 
 These interface permit to list, configure, enable and disasble all the
 available modules.
 The modules are flexible implementation extending a specific part of GLBackend,
-The modules would be part of a restricted group of element to fit into:
 
-    Notification
-    Delivery
-    InputFilter
+    <string module_type> for the administrator, may assume three meaning, in lowercase:
+    'notification'
+    'delivery'
+    'inputfilter'
 
     :GET
         * Response:
         {
           'modules_available': [ '$moduleDataDict', { } ]
-          'needtobereviewed': 'this rest interface'
         }
 
     :POST
         * Request:
         {
-          'status': 'Bool',
-          'module_settings': '$moduleDataDict'
+          'module_settings': [ '$moduleDataDict', { } ]
         }
 
         * Response:
