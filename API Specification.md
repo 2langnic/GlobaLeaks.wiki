@@ -129,7 +129,7 @@ a remote access.
 * U4 `/submission/<submission_$ID>/finalize`
 * U5 `/submission/<submission_$ID>files`
 
-* R1 `/receiver/<string t_id>/overview`
+* R1 `/receiver/<string t_id>/`
 * R2 `/receiver/<string t_id>/<string module_type>`
 
 * A1 `/admin/node/`
@@ -682,7 +682,7 @@ T6 `/tip/<uniq_Tip_$ID>/pertinence` (Receiver only)
 
 # Receiver API
 
-R1 `/receiver/<uniq_Tip_$ID>/overview`
+R1 `/receiver/<uniq_Tip_$ID>/`
 
 This interface expose all the receiver related info, require one valid Tip authentication.
 This interface returns all the options available for the receiver (notification and delivery)
@@ -732,8 +732,7 @@ used in Notification and Delivery modules.
     :POST
         * Request:
           {
-              'put': 'Bool',
-              'delete': 'Bool',
+              'method': 'string',
               'module': '$moduleDataDict'
           }
 
@@ -762,18 +761,17 @@ used in Notification and Delivery modules.
     :POST
       * Request
       {
-          'put': 'Bool',
-          'delete': 'Bool',
+          'method': 'string'
           'example': '$SpecificObject'
       }
 
       * Response
 
-    if 'create' is True,
+    if 'method' is 'put',
         SpecificObjet['id'] is ignored, SpecificObject is copied and a new resource created.
         return as GET
 
-    if 'delete' is True
+    if 'method' is 'delete'
         if SpecificObject['id'] exists
             the context is deleted
             return as GET
@@ -781,8 +779,8 @@ used in Notification and Delivery modules.
             Error Code 400 (Bad Request)
             { 'error_code': 'Int', 'error_message' : 'Invalid $ID in request' }
 
-    if SpecifiedObject['id'] exists
-        if 'create' AND 'delete' are False
+    if 'method' is 'post'
+        if SpecifiedObject['id'] exists
             the context is updated
             return as GET
         else
@@ -854,8 +852,7 @@ A2 `/admin/contexts/`
         * Request:
           Implements the fallback if PUT and DELETE method do not work
         {
-          'put': 'Bool',
-          'delete': 'Bool',
+          'method' : 'string',
           'context': '$contexDescriptionDict',
         }
 
@@ -901,8 +898,7 @@ A3 `/admin/receivers/<context_$ID>/`
           update or create a new receiver (if permitted) in the associated module,
           works as fallback if PUT or DELETE method are not usable.
             {
-              'delete': 'Bool',
-              'put: 'Bool',
+              'method': 'string',
               'receiver': '$receiverDescriptionDict'
             }
 
