@@ -699,10 +699,10 @@ Tip opened for him. This default behaviour would be overrided by modules.
        * Response:
          Stauts Code: 200 (OK)
          {
-             'tips': [ '$tipIndexDict', { } ]
-             'notification-method': [ '$moduleDataDict', { } ],
-             'delivery-method': [ '$moduleDataDict', { }  ],
-             'receiver-properties': '$receiverDescriptionDict'
+             'tips': '$tipIndexDict', 
+             'notification_method': [ '$moduleDataDict', { } ],
+             'delivery_method': [ '$moduleDataDict', { }  ],
+             'receiver_properties': '$receiverDescriptionDict'
          }
 
     :(GET and POST)
