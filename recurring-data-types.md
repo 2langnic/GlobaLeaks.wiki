@@ -9,11 +9,21 @@ The following document details the recurring data format, exchanged between GLCl
 
 ## complex data elements
 
-### need to be updated 26/09/2012
+  * fileDict
+  * receiverDescriptionDict
+  * nodePropertiesDict
+  * adminStatisticsDict
+  * publicStatisticsDict
+  * formFieldsDict
+  * moduleDataDict
+  * contextDescriptionDict
+  * commentDescriptionDict
+  * tipIndexDict
+  * tipSubIndex
+  * tipDetailsDict
+  * localizationDict
 
-they are written in this document with the "$" in front
-of the datatype-name, the list and the detailed meaning would be found in:
-[issue #14](https://github.com/globaleaks/GLBackend/issues/14), this is the reference.
+## old section
 
   * **ID**: Identified, is an unique value amount the same kind of data, and would be
     and integer or a string user choosen. The property of the Id is to be unique.
