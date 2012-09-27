@@ -432,7 +432,7 @@ permit to update fields content and group selection.
         * Response:
           {
             'fields': '$formFieldsDict',
-            'group_matrix': [ '$ID', '$ID' ],
+            'receivers_selected': [ "rID", "rID" ],
             'uploaded_file': [ '$fileDict', {} ]
             'creation_time': 'Time'
           }
@@ -523,8 +523,14 @@ T1 `/tip/<uniq_Tip_$ID>` (shared between Receiver and WhistleBlower)
         the tip can be passed. This returns a session cookie that is then
         used for all future requests to be authenticated.
 
-        * Response:
-          Status Code: 200 (OK)
+        * Response: 
+
+## FIX
+        'tip' : $tipDetailsDict
+         Status Code: 200 (OK)
+
+## instead of the old (need to be aligned)
+
           {
             'fields': '$formFieldsDict',
             'comments': [ { 'author_name': 'string',
