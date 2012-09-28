@@ -6,38 +6,125 @@ The following document details the recurring data format, exchanged between GLCl
   * contextID
   * tipID
   * moduleID
+  * sessionID
 
 ## complex data elements
 
-  * fileDict
+  * fileDict: used to describe every file in GLB, completed and partial
+
+        "filename": "string"
+        "file_description": "string"
+        "size": "int"
+        "content_type": "string"
+        "date": "time"
+        "cleaned_meta_data": "bool"
+
   * receiverDescriptionDict
+
+        "rID": "receiverID"
+        "CanDeleteSubmission": "bool"
+        "CanPostponeExpiration": "bool"
+        "CanConfigureNotification": "bool"
+        "CanConfigureDelivery": "bool"
+        "CanTriggerEscalation": "bool" 
+        "ReceiverLevel": "int" 
+        "receiver_name": "string"
+        "receiver_description": "string"
+        "receiver_tags": "string"
+        "creation_date": "time"
+        "last_update_date": "time" 
+        "LanguageSupported": [ "string" ]
+
   * nodePropertiesDict
+
+        "AnonymousSubmissionOnly": "bool"
+
   * adminStatisticsDict
+
+        "hours_interval": "int"
+        "download_number": "int"
+        "receiver_accesses": "int"
+        "submission_received": "int"
+
   * publicStatisticsDict
+
+        "active_contexts": "int"
+        "active_receivers": "int"
+        "uptime_days": "int"
+
   * formFieldsDict
+
+        "presentation_order": "int"
+        "name": "string"
+        "required": "bool"
+        "field_description": "string"
+        "value": "string"
+        "field_type": "string"
+
   * moduleDataDict
+
+        "mID": "moduleID"
+        "active": "bool"
+        "module_type": "moduleENUM"
+        "name": "string"
+        "module_description": "string"
+        "service_message": "string"
+        "admin_options": [ formFieldsDict ]
+        "user_options": [ formFieldsDict ]
+
   * contextDescriptionDict
+
+        "cID": "contextID"
+        "name": "string"
+        "context_description": "string"
+        "creation_date": "time"
+        "update_date": "time"
+        "fields": [ formFieldsDict ] 
+        "SelectableReceiver": "bool" 
+        "receivers": [ receiverDescriptionDict ]
+        "EscalationTreshold": "int"
+        "LanguageSupported": [ "string" ]
+
   * commentDescriptionDict
+
+        "writtentext": "string"
+        "commenttype": "commentENUM"
+        "author": "string"
+        "date": "time"
+
   * tipIndexDict
+
+         "cID": "contextID"
+         "tiplist": [tipSubIndex ]
+
   * tipSubIndex
+
+        "tID": "tipID"
+        "tip_title": "string"
+        "notification_adopted": "string"
+        "delivery_adopted": "string"
+        "download_limit": "int"
+        "download_performed": "int"
+        "access_limit": "int"
+        "access_performed": "int"
+        "expiration_date": "time"
+        "creation_date": "time"
+        "last_update_date": "time"
+        "comment_number": "int"
+        "folder_number": "int"
+        "overall_pertinence": "int"
+
   * tipDetailsDict
+
+        "tip": tipSubIndex
+        "tip_data": [ formFieldsDict ]
+        "folder": [ fileDict ]
+        "comment": [ commentDescriptionDict ]
+        "receiver_selected": [ receiverDescriptionDict ]
+
   * localizationDict
 
-## old section
-
-  * **ID**: Identified, is an unique value amount the same kind of data, and would be
-    and integer or a string user choosen. The property of the Id is to be unique.
-
-  * **fileDict**: file descriptor element, every file (uploaded or available in download) is
-    represented with this dict:
-
-        {   'filename': 'string',
-            'comment': 'string',
-            'size': 'Int',
-            'content_type': 'string',
-            'date': 'Time',
-            'CleanedMetaData': 'int'
-        }
+## Old description of the same stuff (before the 29/09 update)
 
     CleanedMetaData maybe expanded, actually are 0 (unknow) 1 (cleaned) 2 (not cleaned),
     and is declared by the user.
@@ -186,4 +273,3 @@ The following document details the recurring data format, exchanged between GLCl
             'creation_date': 'Time',
             'update_date': 'Time'
         }
-
