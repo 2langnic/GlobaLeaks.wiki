@@ -4,8 +4,10 @@ The following document details the recurring data format, exchanged between GLCl
 
 using this object as base for the client-server communication, would be much more easy:
 
-  * Maintain the software along the various update 
-  * Have a versioning inside the struct used, so newer client/server may detect and fallback on the previous structure
+  * Maintain and operate in the communication (client-server, server-client) in a more structured way.
+     * external software developer has to develop client handling a limited set of data, recurring in the entire REST specification
+     * patches and update would be applied in a single piece of code, avoiding dependencies from the software complexities 
+     * Provide a version tracked communication system. Along with the objects, also the version of the specific is tracked, therefore newer software may detect and fallback on the old specified formats.
   * Use a validation model based on the data format, so in whatsoever input GLBackend may receive, would be able to perform security checks before accept that input, independently from the media
   * Make no mistake in assigning values to the objects (every elements has a type defined, and is regular expression checked when a new assignment is performed)
 
