@@ -20,7 +20,6 @@ TODO: define and document the precise regular expression used for the **simple d
   * tipID
   * moduleID
   * sessionID
-
   * string
   * int
   * bool
