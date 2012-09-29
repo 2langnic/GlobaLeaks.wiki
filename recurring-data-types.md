@@ -1,6 +1,17 @@
 The following document details the recurring data format, exchanged between GLClient and GLBackend.
 
+# Goal
+
+using this object as base for the client-server communication, would be much more easy:
+
+  * Maintain the software along the various update 
+  * Have a versioning inside the struct used, so newer client/server may detect and fallback on the previous structure
+  * Use a validation model based on the data format, so in whatsoever input GLBackend may receive, would be able to perform security checks before accept that input, independently from the media
+  * Make no mistake in assigning values to the objects (every elements has a type defined, and is regular expression checked when a new assignment is performed)
+
 ## simple data elements
+
+TODO: define and document the precise regular expression used for the **simple data elements**
 
   * receiverID
   * contextID
@@ -8,7 +19,16 @@ The following document details the recurring data format, exchanged between GLCl
   * moduleID
   * sessionID
 
+  * string
+  * int
+  * bool
+  * moduleENUM
+  * commentENUM
+  * time
+
 ## complex data elements
+
+Those elements has a shared prefix **-Dict**.
 
   * fileDict: used to describe every file in GLB, completed and partial
 
@@ -124,7 +144,7 @@ The following document details the recurring data format, exchanged between GLCl
 
   * localizationDict
 
-## Old description of the same stuff (before the 29/09 update)
+## Old description of the same stuff (before the 29/09 update) -- DO NOT READ BELOW
 
     CleanedMetaData maybe expanded, actually are 0 (unknow) 1 (cleaned) 2 (not cleaned),
     and is declared by the user.
