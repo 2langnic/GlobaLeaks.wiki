@@ -78,9 +78,9 @@ Those elements has a shared prefix **-Dict**.
         "presentation_order": "int"
         "name": "string"
         "required": "bool"
-        "field_description": "string"
+        "description": "string"
         "value": "string"
-        "field_type": "string"
+        "type": "string"
 
   * moduleDataDict
 
