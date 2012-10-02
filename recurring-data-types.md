@@ -15,7 +15,7 @@ using this object as base for the client-server communication, would be much mor
 
 TODO: define and document the precise regular expression used for the **simple data elements**
 
-  * receiverID
+  * receiverID: 
   * contextID
   * tipID
   * moduleID
