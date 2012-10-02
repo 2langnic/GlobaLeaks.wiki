@@ -13,6 +13,30 @@ Admin (A)
 
 Followed by an incremental number, this would make easy keep track of which REST has been implemented and, if updated, can be easily address the changed interfaces.
 
+# Synthesis
+
+* U1 `/node/`
+* U2 `/submission`
+* U3 `/submission/<submission_$ID>/status`
+* U4 `/submission/<submission_$ID>/finalize`
+* U5 `/submission/<submission_$ID>/files`
+
+* R1 `/receiver/<string t_id>/`
+* R2 `/receiver/<string t_id>/<string module_type>`
+
+* A1 `/admin/node/`
+* A2 `/admin/contexts/`
+* A3 `/admin/receivers/<context_$ID>/`
+* A4 `/admin/modules/<context_$ID>/<string module_type>/`
+
+* T1 `/tip/<uniq_Tip_$ID>`
+* T2 `/tip/<uniq_Tip_$ID>/comment`
+* T3 `/tip/<uniq_Tip_$ID>/files`
+* T4 `/tip/<uniq_Tip_$ID>/finalize`
+* T5 `/tip/<uniq_Tip_$ID>/download`
+* T6 `/tip/<uniq_Tip_$ID>/pertinence`
+
+
 ### API accessible at all users
 
 U1 `/node/`
@@ -121,28 +145,6 @@ administrator. Here would be listed, selected and configured. Every module
 is a python file present in the running code, update the modules list would require
 a remote access.
 
-# Synthesis
-
-* U1 `/node/`
-* U2 `/submission`
-* U3 `/submission/<submission_$ID>/status`
-* U4 `/submission/<submission_$ID>/finalize`
-* U5 `/submission/<submission_$ID>/files`
-
-* R1 `/receiver/<string t_id>/`
-* R2 `/receiver/<string t_id>/<string module_type>`
-
-* A1 `/admin/node/`
-* A2 `/admin/contexts/`
-* A3 `/admin/receivers/<context_$ID>/`
-* A4 `/admin/modules/<context_$ID>/<string module_type>/`
-
-* T1 `/tip/<uniq_Tip_$ID>`
-* T2 `/tip/<uniq_Tip_$ID>/comment`
-* T3 `/tip/<uniq_Tip_$ID>/files`
-* T4 `/tip/<uniq_Tip_$ID>/finalize`
-* T5 `/tip/<uniq_Tip_$ID>/download`
-* T6 `/tip/<uniq_Tip_$ID>/pertinence`
 
 # Description syntax adopted in this document
 
