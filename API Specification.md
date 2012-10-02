@@ -786,3 +786,18 @@ The modules are flexible implementation extending a specific part of GLBackend,
 
           Otherwise, if request is accepted:
             Status Code 200 (OK)
+
+
+# Incomplete issues
+
+### the localization management
+
+  * need the admin to be able to perform multi language configuration, of a settings/fields/node ? 
+
+### incomplete submissions
+
+  * if a fileDict is completed, but is not finalized, would be show to an administrator
+
+### god mode
+
+  * an admin have the right to see active tip of the others ? (actually not)
