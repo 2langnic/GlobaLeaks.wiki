@@ -790,7 +790,7 @@ The modules are flexible implementation extending a specific part of GLBackend,
             Status Code 200 (OK)
 
 
-# Incomplete issues
+# Incomplete issues & further expansions
 
 ### the localization management
 
@@ -798,8 +798,18 @@ The modules are flexible implementation extending a specific part of GLBackend,
 
 ### incomplete submissions
 
-  * if a fileDict is completed, but is not finalized, would be show to an administrator
+  * if a fileDict is completed, but is not finalized, would be show to an administrator (need a dedicated admin API)
 
 ### god mode
 
   * an admin have the right to see active tip of the others ? (actually not)
+
+### Comments range and delete
+
+   * large number of comments should make Tip slow to be acceded, maybe comments need a separate interface, to be loaded by range
+   * dedicated comments interface, and commentID presence, may enable selective removal of the comments.
+
+### Weird DELETE supports & explanation
+
+   * the DELETE in the CURD here has the (odd) requirement that only with the resource passed, the same resource would be deleted. This is intended to be a guarantee that who is deleting a resource, has the latest available version, and would not be able to delete a resource if has an outdated knowledge of the same resource.
+      * otherwise, delete can works well simply having the ID of the resource.
