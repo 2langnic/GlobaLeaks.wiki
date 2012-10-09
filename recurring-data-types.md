@@ -13,8 +13,6 @@ using this object as base for the client-server communication, would be much mor
 
 ## simple data elements
 
-TODO: define and document the precise regular expression used for the **simple data elements**
-
   * receiverID: 'r_[a-zA-Z]{20,20}$'
   * contextID: 'c_[a-zA-Z]{20,20}$'
   * tipID: 't_[a-zA-Z]{50,50}$'
@@ -22,12 +20,12 @@ TODO: define and document the precise regular expression used for the **simple d
   * submissionID: 's_[a-zA-Z]{50,50}$' 
   * folderID: 'f_[a-zA-Z]{20,20}$'
   * receiptID: '\d{10,10}$'
-  * string
-  * int
-  * bool
-  * moduleENUM
-  * commentENUM
-  * time
+  * string: '\w'
+  * int: '\d'
+  * bool: True or False
+  * moduleENUM: (notification|delivery|inputfilter)
+  * commentENUM: (your|external|whistleblower)
+  * time: **to be defined**
 
 ## complex data elements
 
