@@ -15,12 +15,13 @@ using this object as base for the client-server communication, would be much mor
 
 TODO: define and document the precise regular expression used for the **simple data elements**
 
-  * receiverID: 
-  * contextID
-  * tipID
-  * moduleID
-  * sessionID
-  * folderID
+  * receiverID: 'r_[a-zA-Z]{20,20}$'
+  * contextID: 'c_[a-zA-Z]{20,20}$'
+  * tipID: 't_[a-zA-Z]{50,50}$'
+  * moduleID: 'm_\d{10,10}$'
+  * submissionID: 's_[a-zA-Z]{50,50}$' 
+  * folderID: 'f_[a-zA-Z]{20,20}$'
+  * receiptID: '\d{10,10}$'
   * string
   * int
   * bool
