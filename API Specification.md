@@ -813,3 +813,7 @@ The modules are flexible implementation extending a specific part of GLBackend,
 
    * the DELETE in the CURD here has the (odd) requirement that only with the resource passed, the same resource would be deleted. This is intended to be a guarantee that who is deleting a resource, has the latest available version, and would not be able to delete a resource if has an outdated knowledge of the same resource.
       * otherwise, delete can works well simply having the ID of the resource.
+
+### fileDict hash
+
+   * would be useful implement an hashing mechanism, providing integrity checks, since the client to the downloaded folder. for this reason, need to be recognized an available algorithm shared between OpenPGP.js and PyCrypto.
