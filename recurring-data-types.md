@@ -155,3 +155,12 @@ Those elements has a shared prefix **-Dict**.
   * localizationDict
 
 
+
+# How to upate/change those things:
+
+  * suppose that you need a specific field, the operative sequence to maintain aligned the various code are:
+      * detect with structure you need to modify
+      * goes in recurringtypes and put the "define" properly. If is not part of a recurringtypes, but is part of answers.py or requests.py, change them.
+      * goes in the appropriate dummy file, and update with spurious data
+      * test them using [curteg client](https://github.com/globaleaks/GLBackend/issues/23)
+      * update this file, with a little of description of the field usage (what's are the information source, if not explicit, and if need to be managed in some special way)
