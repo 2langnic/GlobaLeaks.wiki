@@ -86,11 +86,12 @@ Those elements has a shared prefix **-Dict**.
   * formFieldsDict
 
         "presentation_order": "int"
+        "label": "string"
         "name": "string"
         "required": "bool"
-        "description": "string"
-        "value": "string"
+        "hint": "string"
         "type": "string"
+        "value": "string"
 
   * moduleDataDict
 
