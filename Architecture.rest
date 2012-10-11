@@ -1,5 +1,7 @@
 Last update: 13/09/2012 (InputFlow, Context sections expanded)
 
+.. contents:: Table of Contents
+
 Glossary
 ========
 
@@ -411,4 +413,4 @@ Application Packaging
 
 Application Packaging would be provided by the Tor project, sponsored 
 by Google Summer Of Code, called APAF (Anonymous Python Application
-Framework): https://github.com/mmaker/APAF
+Framework): https://github.com/globaleaks/APAF

@@ -6,34 +6,58 @@ This is a breif summary of the REST API specification.
 
 A syntax has been defined to adress the single REST:
 
-Public (P)
+Unauthenticated (U)
 Receiver (R)
 Tip (T)
 Admin (A)
 
 Followed by an incremental number, this would make easy keep track of which REST has been implemented and, if updated, can be easily address the changed interfaces.
 
+# Synthesis
+
+* U1 `/node/`
+* U2 `/submission`
+* U3 `/submission/<submission_$ID>/status`
+* U4 `/submission/<submission_$ID>/finalize`
+* U5 `/submission/<submission_$ID>/files`
+
+* R1 `/receiver/<string t_id>/`
+* R2 `/receiver/<string t_id>/<string module_type>`
+
+* A1 `/admin/node/`
+* A2 `/admin/contexts/`
+* A3 `/admin/receivers/<context_$ID>/`
+* A4 `/admin/modules/<context_$ID>/<string module_type>/`
+
+* T1 `/tip/<uniq_Tip_$ID>`
+* T2 `/tip/<uniq_Tip_$ID>/comment`
+* T3 `/tip/<uniq_Tip_$ID>/files`
+* T4 `/tip/<uniq_Tip_$ID>/finalize`
+* T5 `/tip/<uniq_Tip_$ID>/download`
+* T6 `/tip/<uniq_Tip_$ID>/pertinence`
+
+
 ### API accessible at all users
 
-P1 `/node/`
+U1 `/node/`
 
 Returns information on the GlobaLeaks node. This includes submission paramters and how information should be presented by the client side application.
 
-P2 `/submission`
+U2 `/submission`
 
 This creates an empty submission and returns the Id to be used when referencing it as a whistleblower.
 Id is a random 64bit integer (GET)
 
-P3 `/submission/<submission_id>/status`
+U3 `/submission/<submission_id>/status`
 
 Returns the currently submitted fields and material filenames and size, this is the only interface giving back the complete submission status (GET, POST)
 Awaits for the group matrix selection, awaits for the fields.
 
-P4 `/submission/<submission_id>/finalize`
+U4 `/submission/<submission_id>/finalize`
 
 Completes the submission in progress, **give to the server the receipt secret** and confirm the receipt (or answer with a part of them). settings dependent.  (POST)
 
-P5 `/submission/<submission_id>/files`
+U5 `/submission/<submission_id>/files`
 
 upload a file to the selected submission_id (REST depends from JQueryFileUpload integration, probabily GET, POST, DELETE, PUT)
 
@@ -44,7 +68,7 @@ T1 `/tip/<string auth t_id>`
 Returns the content of the submission with the specified Id.
 Inside of the request headers, if supported, the password for accessing the tip can be passed.
 This returns a session token that is then used for all future requests to be authenticated.
-Supports GET (all status data), POST (comment and pertinence)
+Supports GET (all status data), POST (delete, if available as option)
 
 T2 `/tip/<uniq_Tip_$ID>/comment`
 
@@ -107,19 +131,13 @@ A2 `/admin/contexts/`
 List, delete, update or create contexts (GET, POST), obtain all the
 context_$ID, properties, description.
 
-A3 `/admin/groups/<context_$ID>/`
+A3 `/admin/receivers/<group_$ID>/`
 
-Having the context_$ID, list, delete, update or create groups of receiver,
-every group has an extension module configured to manage correctly the
-kind of receiver present.
-
-A4 `/admin/receivers/<group_$ID>/`
-
-Having the group_$ID of a certain group, the admin can perform
-CURD operation over the group. Adding receiver, change properties,
+Having the context_$ID of a certain context, the admin can perform
+CURD operation over the receiver list. Adding receiver, change properties,
 delete and update.
 
-A5 `/admin/modules/<string module_type>/`
+A4 `/admin/modules/<context_$ID>/<string module_type>/`
 
 as defined in [issue #15](https://github.com/globaleaks/GLBackend/issues/15), there
 are various flexible section of GLBackend configurable and choosable by the
@@ -127,42 +145,17 @@ administrator. Here would be listed, selected and configured. Every module
 is a python file present in the running code, update the modules list would require
 a remote access.
 
-# Synthesis
-
-P1 `/node/`
-
-P2 `/submission`
-P3 `/submission/<submission_$ID>/status`
-P4 `/submission/<submission_$ID>/finalize`
-P5 `/submission/<submission_$ID>files`
-
-R1 `/receiver/<string t_id>/overview`
-R2 `/receiver/<string t_id>/<string module_name>`
-
-A1 `/admin/node/`
-A2 `/admin/contexts/`
-A3 `/admin/group/<context_$ID>/`
-A4 `/admin/receivers/<group_$ID>/`
-A5 `/admin/modules/<string module_type>/`
-
-_Note: all the Tip interfaces depends on Tip implementation, the presented interface are the default Tip_
-
-T1 `/tip/<uniq_Tip_$ID>`
-T2 `/tip/<uniq_Tip_$ID>/comment`
-T3 `/tip/<uniq_Tip_$ID>/files`
-T4 `/tip/<uniq_Tip_$ID>/finalize`
-T5 `/tip/<uniq_Tip_$ID>/download`
-T6 `/tip/<uniq_Tip_$ID>/pertinence`
 
 # Description syntax adopted in this document
 
 In the REST specification, the JSON element are express in python cohernt embeddable list and tuple.
 When this format is used:
 
-     'key': [
-               { 'label1': 'value-one', 'label2' : 'SpecialType-two' },
-               { }
-            ]
+     'listOfkeys': [
+                 { 'label1': 'value-one', 'label2' : 'SpecialType-two' },
+                 { }
+                ]
+      'simplekey': 'type'
 
 Mean that key address an array of elements. The format of the element is reported only once, and the
 possible presence of other elements is represented by " { } " before the array closure.
@@ -171,188 +164,37 @@ possible presence of other elements is represented by " { } " before the array c
 
 The simplex involved datatype used in this REST specification are:
 
-    'Int', a numeric positive value
-    'string'
-    'Bool', True|False
+    'Int': a numeric positive value
+    'string': would be converted in unicode
+    'Bool': True|False
 
     { 'key' : 'value' }, a tuple
     [ 'elem1', 'elem2', 'elem3' ] an array of elements
 
-Exists also some complex datatype, they are written in this document with the "$" in front
-of the datatype-name, the list and the detailed meaning would be found in:
-[issue #14](https://github.com/globaleaks/GLBackend/issues/14), this is the reference.
+Exists also some complex datatype, detailed in a separated page: [recurring data types](https://github.com/globaleaks/GlobaLeaks/wiki/recurring-data-types), its defines the following data structures:
 
-  * **ID**: Identified, is an unique value amount the same kind of data, and would be
-    and integer or a string user choosen. The property of the Id is to be unique.
+  * fileDict
+  * folderDict
+  * receiverDescriptionDict
+  * nodePropertiesDict
+  * adminStatisticsDict
+  * publicStatisticsDict
+  * formFieldsDict
+  * moduleDataDict
+  * contextDescriptionDict
+  * commentDescriptionDict
+  * tipIndexDict
+  * tipSubIndex
+  * tipDetailsDict
+  * localizationDict
 
-  * **fileDict**: file descriptor element, every file (uploaded or available in download) is
-    represented with this dict:
-
-        {   'filename': 'string',
-            'comment': 'string',
-            'size': 'Int',
-            'content_type': 'string',
-            'date': 'Time',
-            'CleanedMetaData': 'int'
-        }
-
-    CleanedMetaData maybe expanded, actually are 0 (unknow) 1 (cleaned) 2 (not cleaned),
-    and is declared by the user.
-
-  * **localizationDict**: the Local Dict is an object used to store localized texts, in example:
-
-        {   'IT' : 'Io mi chiamo Mario.',
-            'EN' : 'Is a me, Mario!!1!',
-            'FR' : "je m'appelle Marìò, pppffff"
-        }
-
-  * **receiverDescriptionDict**, series of tuple with boolean values, expressing the permissions given
-    to a receiver, and series of descriptive data for the single receiver.
-
-    **Those properties list need to be reviewed with the community and the legal team**
-
-        {   'ReceiverID': '$ID',
-            'CanDeleteSubmission': 'Bool',
-            'CanPostponeExpiration': 'Bool',
-            'CanConfigureNotification': 'Bool',
-            'CanConfigureDelivery': 'Bool',
-            'receiver_name': 'string',
-            'receiver_description': 'string',
-            'receiver_tags': 'string',
-            'contact_data': 'string',
-            'creation_date': 'Time',
-            'update_date': 'Time'
-            'module_id': $ID,
-            'module_dependent_data': '$formFieldsDict',
-            'module_dependent_stats': 'Array'
-        }
-
-    This element may contain sensitive data: is exposed only in administrative interfaces
-    and personal management interface (/receivers/...)
-
-
-  * **nodePropertiesDict**, series of tuple with boolean value, expressing the property
-    configured in the node (those property would be in the future linked with the
-    privacy policy of the node, and the security capabilities enforced in the node)
-
-        {   'AnonymousSubmissionOnly': 'Bool',
-            'AdminAreReceivers': 'Bool',
-            'NodeProvideDocsPublication': 'Bool',
-            'FixedCorpusOfReceiver': 'Bool',
-            'ReceiverAreAnonymous': 'Bool'
-        }
-
-    **Those properties list need to be reviewed with the community and the legal team**
-    **Along with the privacy policy and ethics agreement of the receivers**
-
-  * **nodeStatisticsDict**, series of arrays containing the node statistics, _need to
-    be defined_, and their generation would be controlled by the node administrator.
-    Those information goes public.
-
-  * **formFieldsDict**, series of element describing an series of Field using keyword:
-
-        {   'element-name': 'string',
-            'element-type': 'Enum',
-            'default-value': 'string',
-            'required': 'Bool'
-        }
-
-  * **moduleDataDict**, is an generic object used to describe flexible object in GLBackend:
-
-        {   'name': '$ID',
-            'active': 'Bool',
-            'module_type': 'string'
-            'module_name': 'string'
-            'description': 'string',
-            'admin_options': '$formFieldsDict',
-            'user_options': '$formFieldsDict',
-            'service_message': 'string'
-        }
-
-  * **groupDescriptionDict**, is an object used to describe a group of receivers, more than
-     one group can exist in the same context (and more context can exist in the same node)
-     Another way to see a group is an aggregate view of the TAGS used to describe a receiver.
-
-        {   'group_id' : '$ID',
-            'group_name': 'string',
-            'description' : '$localizationDict',
-            'spoken_language': 'Array, list of spoken languages',
-            'group_tags': 'string',
-            'receiver_list': 'Array',
-            'associated_module': '$moduleDataDict',
-            'creation_date': 'Time',
-            'update_date': 'Time'
-        }
-
-  * /tipStatistics/, composite object containing the stats of a single Tip, concept of
-     access and delivery limit need to be supported (or simply unset) inside the
-     different modules.
-
-        {   'tip_access_ID': '$ID',
-            'tip_title': 'string',
-            'last_access': 'Time',
-            'last_comment': 'Time',
-            'notification_msg': 'string',
-            'delivery_msg': 'string',
-            'expiration_date': 'Time',
-            'pertinence_overall': 'Int',
-            'requested_fields': '$formFieldsDict',
-            'context_name': 'string',
-            'group': '$groupDescriptionDict'
-        }
-
-    notification_msg and delivery_msg is the implementation of the old concept
-    expressed with:
-
-        'access_limit': 'Int', 'delivery_limit': 'Int',
-        'access_performed': 'Int', 'delivery_used': 'Int',
-
-    those elements, in spite of being core feature of the Tip, would be overried
-    by specific notification and delivery modules, therefore, also their
-    message likely need to be moven in a flexible approach.
-
-    expiration date instead is a core feature system dependent. would be
-    postponed, the data can be replicated, but this concept would remain.
-
-  * /tipIndexDict/, this is a block of informations for the receiver, and descrive Tip lists
-
-        {   'tip_access_ID': '$ID',
-            'tip_title': 'string',
-            'context_ID': '$ID',
-            'group_ID': '$ID',
-            'notification_adopted': 'string',
-            'notification_msg': 'string',
-            'delivery_adopted': 'string',
-            'delivery_msg': 'string',
-            'expiration_date': 'Time',
-            'creation_date': 'Time',
-            'update_date': 'Time'
-        }
-
-  * /contextDescriptionDict/, this series of field contain the description of a
-    context. Which data is expected by the whistleblower and which group are
-    configured for receive the data. If some module are enabled here and
-    policy, description, public information about a context.
-
-        {   'context_id': '$ID'
-            'name': '$localizationDict',
-            'groups': [ $groupDescriptionDict, {} ],
-            'fields': '$formFieldsDict',
-            'description': 'string',
-            'style': 'string',
-            'creation_date': 'Time',
-            'update_date': 'Time'
-        }
-
-# Details: Requests and Answers
+All of them are frequently addressed in this API specification.
 
 ### Addictional resources:
 
 [Rest specification, issue #3 GLBackend](https://github.com/globaleaks/GLBackend/issues/3)
 
-### GLBackend REST specification
-
-# example of resources format
+## GLBackend REST specification format
 
 `/EXAMPLE/of/RESOURCES/`
 
@@ -379,9 +221,35 @@ of the datatype-name, the list and the detailed meaning would be found in:
         use a POST (with create or delete boolean parameter) as fallback.
 
 
-# Resources
+## POST fallback in complete CURD operation
 
-P1 `/node/`
+CURD operations (Create|Update|Retrieval|Delete) is a common word meaning that a resource supports all four HTTP method (POST = update, PUT = create, GET = retrieval, DELETE = delete) and then a different HTTP method used upon a resource, a different behavior is triggered.
+
+This lexical standard help in avoid complexity, and is frequently used in the administrative API, where the user has the privileges and the duty of get information and perform every kind of operations in them.
+
+POST and GET are commonly the supported methods, and may happen that intermediary proxy do not support DELETE or PUT operations. HTTPS proxy performing man in the middle exists, and for this reason we're using a POST fallback whenever PUT or DELETE operation would not be permitted. Below is show how the method is wrapped by POST:
+
+     :FORBIDDENMETHOD
+     * Request:
+       {
+          'generic': 'dummy'
+          'whatever': 'somedummy'
+       }
+
+     :POST
+     * Request:
+       {
+          'method': 'forbiddenmethod'
+          'generic': 'dummy'
+          'whatever': 'somedummy'
+       }
+
+The GLBackend detecting the 'method' keyword, strip them and call the resource as intended by 'forbiddenmethod'.
+The keyword 'method' in the API is intended as reserved, and is used only when an implemented complete CURD need a fallback over the POST method.
+
+# Resources details
+
+U1 `/node/`
 
 Returns information on the GlobaLeaks node. This includes submission paramters and how information should be presented by the client side application.
 
@@ -402,23 +270,19 @@ Follow the resource describing Node (uniq instance, opened to all)
               'url_schema': 'string'
              }
 
-P2 `/submission`
+U2 `/submission`
 
     :GET
         This creates an empty submission and returns the ID
         to be used when referencing it as a whistleblower.
-        ID is a random 64bit integer
+        sessionID is defined in recurringtypes, and is a 50byte random string.
         * Response:
+          Status Code: 200 (OK)
           {
-              'submission_id': '$ID',
+              'submission_id': 'sessionID',
               'creation_time': 'Time'
           }
           Status code: 201 (Created)
-
-        * Error handling:
-        If configuration REQUIRE anonymous upload, and the WB is not anonymous
-          Status Code: 415 (Unsupported Media Type)
-          { 'error_code': 'Int', 'error_message': 'Anonymity required to perform a submission' }
 
 **common behaviour in /submission/<submission_$ID>**
 
@@ -428,7 +292,11 @@ Error handling
         Status Code: 204 (No Content)
         { 'error_code': 'Int', 'error_message': 'submission ID is invalid' }
 
-P3 `/submission/<submission_$ID>/status`
+    If configuration REQUIRE anonymous upload, and the WB is not anonymous
+        Status Code: 415 (Unsupported Media Type)
+        { 'error_code': 'Int', 'error_message': 'Anonymity required to perform a submission' }
+
+U3 `/submission/<submission_$ID>/status`
 
 This interface represent the state of the submission. Will show the
 current uploaded data, choosen group, and file uploaded.
@@ -439,20 +307,16 @@ permit to update fields content and group selection.
         Returns the currently submitted fields, selected group, and uploaded files.
         * Response:
           {
-            'fields': '$formFieldsDict',
-            'group_matrix': [ '$ID', '$ID' ],
-            'uploaded_file': [ '$fileDict', {} ]
+            'fields': [ '$formFieldsDict' ],
+            'receivers_selected': [ '$receiverDescriptionDict' ],
             'creation_time': 'Time'
           }
-
-          Would be accepted 'fields' with missing 'Required' fields,
-          because the last check is performed in "finalize" interface below.
 
     :POST
         * Request:
           {
-            'fields': '$formFieldsDict',
-            'group_matrix': [ '$ID', '$ID' ]
+            'fields': [ '$formFieldsDict' ]
+            'receiver_selected': [ 'receiverID', 'receiverID' ]
           }
 
         * Response:
@@ -460,10 +324,17 @@ permit to update fields content and group selection.
 
         * Error handling:
           As per "common behaviour in /submission/<submission_$ID/*"
-          If group ID is invalid:
-            { 'error_code': 'Int', 'error_message': 'group selected ID is invalid' }
+          If receiver ID is invalid:
+            { 'error_code': 'Int', 'error_message': 'receiver selected ID is invalid' }
+          a receiver ID is invalid if: 
+            . receiver do not match in the context
+          If the property of "receiver selection" is not set, the receiver_selected value
+          is IGNORED.
 
-P4 `/submission/<submission_$ID>/finalize`
+U4 `/submission/<submission_$ID>/finalize`
+
+    uploaded files are collected in a folder. The various uploaded file are part of a Folder, and the 
+    WB may set a name and a description for that folder.
 
     :POST
         checks if all the 'Required' fields are present, then
@@ -474,7 +345,13 @@ P4 `/submission/<submission_$ID>/finalize`
         * Request (optional, see "Rensponse Variant" below):
           {
             'proposed-receipt': 'string'
+            'folder_name': 'string'
+            'folder_description': 'string'
           }
+
+        * Response (HTTP code 412, Precondition Failed):
+          If one of the fileDict is not complete, the finalize can't be performed.
+          { 'error_code': 'Int', 'error_message': 'The upload appears not yet complete' }
 
         * Response (HTTP code 200):
           If the receipt is acceptable with the node requisite (minimum length
@@ -504,9 +381,7 @@ P4 `/submission/<submission_$ID>/finalize`
           Status Code: 406 (Not Acceptable)
           { 'error_code': 'Int', 'error_message': 'fields requirement not respected' }
 
-P5 `/submission/<submission_$ID>files`,
-
-    XXX
+U5 `/submission/<submission_$ID>/files`,
 
     This interface supports resume.
     This interface expose the JQuery FileUploader and the REST/protocol
@@ -520,7 +395,18 @@ P5 `/submission/<submission_$ID>files`,
 **At the moment is under research:**
 https://docs.google.com/a/apps.globaleaks.org/document/d/17GXsnczhI8LgTNj438oWPRbsoz_Hs3TTSnK7NzY86S4/edit?pli=1
 
-    XXX
+    :GET
+        need to return the uploaded files for the session, in fileDict. fileDict
+        contain also the actual size and if the file is completed or not.
+        differents fileDict may exists for the same session_id, and the filename works
+        as unique idetified (then, may not be uploaded two different file with the same filename)
+    :PUT
+        sent the fileDict information and the chunks of the file. Appending of previously started
+        upload is linked to the incomplete file, looking for the same filename.
+    :DELETE
+        delete a file, from a filename, and the temporary fileDict informations
+    :POST
+        update a filedict struct, based on the filename.
 
 
 T1 `/tip/<uniq_Tip_$ID>` (shared between Receiver and WhistleBlower)
@@ -534,29 +420,16 @@ T1 `/tip/<uniq_Tip_$ID>` (shared between Receiver and WhistleBlower)
         the tip can be passed. This returns a session cookie that is then
         used for all future requests to be authenticated.
 
-        * Response:
-          Status Code: 200 (OK)
+        * Response: 
+          The response is composed by the complex element tipDetailDict alone:
           {
-            'fields': '$formFieldsDict',
-            'comments': [ { 'author_name': 'string',
-                            'date': 'Time',
-                            'comment': 'string' },
-                          { }
-                        ],
-
-            'delivery_method': 'string',
-            'delivery_data': 'string',
-            'notification_method': 'string',
-            'notification_data': 'string',
-
-            'folders': [ { 'id': 'Int' ,
-                           'data': 'Time',
-                           'description': 'string',
-                           'delivery_way' : 'string' },
-                         { }
-                       ],
-            'statistics': '$tipStatistics',
-          }
+            "tip": "$tipSubIndex"
+            "tip_data": [ $formFieldsDict ]
+            "folder": [ $folderDict ]
+            "comment": [ $commentDescriptionDict ]
+            "receiver_selected": [ $receiverDescriptionDict ]
+           }
+         Status Code: 200 (OK)
 
         * Error handling:
           If Tip $ID invalid
@@ -572,17 +445,17 @@ T1 `/tip/<uniq_Tip_$ID>` (shared between Receiver and WhistleBlower)
 
         * Request:
         {
-            'personal-delete': 'Bool',
+            'personal-delete': 'Bool'
             'submission-delete': 'Bool'
+            'escalate': 'Bool'
         }
 
         * Response:
-          If the user has right permissions:
-          the requested content is deleted and:
+          If the user has right permissions and the node support that requests:
           Status Code: 200 (OK)
 
           If the user has not permission:
-          Status Code: 204 (No Content)
+          Status Code: 403 (Operation Forbidden)
           { 'error_code': 'Int', 'error_message': 'Operation forbidden' }
 
 
@@ -594,7 +467,7 @@ T2 `/tip/<uniq_Tip_$ID>/comment` (shared between Receiver and WhistleBlowe)
     :POST
         * Request:
             {
-                'comment': 'string'
+                'comment': '$commentDescriptionDict'
             }
 
         * Response:
@@ -608,31 +481,12 @@ T2 `/tip/<uniq_Tip_$ID>/comment` (shared between Receiver and WhistleBlowe)
           as per `GET /tip/<uniq_Tip_$ID>/`
 
 
-T3 `/tip/<uniq_Tip_$ID>/files` (WhistleBlower only)
+T3 `/tip/<uniq_Tip_$ID>/files` (WhistleBlower)
 
     perform update operations. If a Material Set has been started, the file is appended
     in the same pack. A Material Set is closed when the `finalize` is called.
 
-    This interface is implemented using (jQueryFileUploader) in the same way of P7
-
-    :GET
-        return the unfinalized elements accumulated by the whistleblower. The unfinalized
-        material are promoted as 'Set' if the WB do not finalize them before a configurable
-        timeout.
-
-        * Request: /
-        * Response:
-        every object is repeated for every "NOT YET finalized Material Set":
-        {
-          'finalized-material-date': 'Time',
-          'description': 'string',
-          'uploaded': [ $fileDict, {} ],
-        }
-
-     :POST
-
-        This interface need to be reviewed when jQuery FileUploader,
-        and expose the same interface of file
+    This interface is implemented using (jQueryFileUploader) in the same way of U5
 
        * Error handling:
          As per jQueryFileUploader
@@ -641,20 +495,17 @@ T3 `/tip/<uniq_Tip_$ID>/files` (WhistleBlower only)
 
 T4 `/tip/<uniq_Tip_$ID>/finalize` (WhistleBlowing)
 
-    Used to add description in the Material set not yet completed (optional)
-    Used to complete the files upload, completing the Material Set.
+    Used to complete the files upload, completing the Folder with a name and a description. Has the same effect and check ofs of U4.
 
     :POST
         * Request:
-        { 'description': 'string' }
-
-        Field description is optional
+        { 'folder_name': 'string',
+          'folder_description': 'string'
+        }
 
         * Response:
-            if files are available to be finalized:
-            Status Code: 202 (Accepted)
-
-        * Error handling as per `/tip/<uniq_Tip_$ID>/`
+          HTTP code 200
+        * Error handling as per `/tip/<uniq_Tip_$ID>/finalize`
 
 
 T5 `/tip/<uniq_Tip_$ID>/download` (Receiver - **Delivery module dependent**)
@@ -665,14 +516,17 @@ T5 `/tip/<uniq_Tip_$ID>/download` (Receiver - **Delivery module dependent**)
     to permit a limited amount of download, an then invalidate itself.
 
     Used to download the material from the
-    submission. Can only be requested if the user is a Receiver and the
-    relative download count is < max_downloads.
+    submission. Can only be requested if the user is a Receiver and the download_counter
+    is less than the configured threshold of maximum_download.
+    download counter stay in the single fileDict (maybe in further version, file would be
+    downloaded separately)
 
     :GET
         * Request:
-             { 'folder_ID': '$ID' }
+             { 'fID': 'folderID' }
 
         * Response:
+             download the file 
              Status Code: 200 (OK)
 
 
@@ -693,7 +547,7 @@ T6 `/tip/<uniq_Tip_$ID>/pertinence` (Receiver only)
 
 # Receiver API
 
-R1 `/receiver/<uniq_Tip_$ID>/overview`
+R1 `/receiver/<uniq_Tip_$ID>/`
 
 This interface expose all the receiver related info, require one valid Tip authentication.
 This interface returns all the options available for the receiver (notification and delivery)
@@ -710,10 +564,10 @@ Tip opened for him. This default behaviour would be overrided by modules.
        * Response:
          Stauts Code: 200 (OK)
          {
-             'tips': [ '$tipIndexDict', { } ]
-             'notification-method': [ '$moduleDataDict', { } ],
-             'delivery-method': [ '$moduleDataDict', { }  ],
-             'receiver-properties': '$receiverDescriptionDict'
+             'tips': '$tipIndexDict', 
+             'notification_method': [ '$moduleDataDict', { } ],
+             'delivery_method': [ '$moduleDataDict', { }  ],
+             'receiver_properties': '$receiverDescriptionDict'
          }
 
     :(GET and POST)
@@ -729,7 +583,7 @@ used in Notification and Delivery modules.
 
     The REST concept is the CURD used in A2,A3,A4
 
-    <module_type> assume, for R2, only two kind of types:
+    <module_type> for the receiver, may assume only two meaning, in lowercase:
     'notification'
     'delivery'
 
@@ -743,8 +597,7 @@ used in Notification and Delivery modules.
     :POST
         * Request:
           {
-              'create': 'Bool',
-              'delete': 'Bool',
+              'method': 'string',
               'module': '$moduleDataDict'
           }
 
@@ -762,45 +615,6 @@ used in Notification and Delivery modules.
 
 # Admin API
 
-**common behaviour in Admin resorces**
-
-    The following API has a shared element: they have a GET, that return
-    the list of the resource data, and a POST, that await for a single
-    instance of a data, and two optional boolean 'create' and 'delete'.
-    Every instance of data has an $ID inside, the identify in an unique
-    way the object.
-
-    :POST
-      * Request
-      {
-          'create': 'Bool',
-          'delete': 'Bool',
-          'example': '$SpecificObject'
-      }
-
-      * Response
-
-    if 'create' is True,
-        SpecificObjet['id'] is ignored, SpecificObject is copied and a new resource created.
-        return as GET
-
-    if 'delete' is True
-        if SpecificObject['id'] exists
-            the context is deleted
-            return as GET
-        else
-            Error Code 400 (Bad Request)
-            { 'error_code': 'Int', 'error_message' : 'Invalid $ID in request' }
-
-    if SpecifiedObject['id'] exists
-        if 'create' AND 'delete' are False
-            the context is updated
-            return as GET
-        else
-            Error Code 400 (Bad Request)
-            { 'error_code': 'Int', 'error_message' : 'Invalid $ID in request' }
-
-
 A1 `/admin/node`
 
     The Get interface is thinked as first blob of data able to present the node,
@@ -814,36 +628,34 @@ A1 `/admin/node`
             Status Code: 200 (OK)
             {
               'name': 'string',
-              'statistics': '$nodeStatisticsDict',
-              'private_stats': { },
+              'admin_statistics': '$adminStatisticsDict',
+              'public_stats': '$publicStatisticsDict,
               'node_properties': '$nodePropertiesDict',
               'contexts': [ '$contextDescriptionDict', { }, ],
-              'description': '$localizationDict',
+              'node_description': '$localizationDict',
               'public_site': 'string',
               'hidden_service': 'string',
               'url_schema': 'string'
              }
-
-        'private_stats' need do be defined, along with $nodeStatisticsDict.
 
     :POST
         Changes the node public node configuration settings
         * Request:
             {
               'name': 'string',
-              'node_properties': '$nodePropertiesDict',
+              'admin_statistics_ratio', 'int',
+              'public_statistics_ratio', 'int',
               'description': '$localizationDict',
               'public_site': 'string',
               'hidden_service': 'string',
               'url_schema': 'string'
-
-              'enable_stats': [ ],
               'do_leakdirectory_update': 'Bool',
               'new_admin_password': 'string',
-
              }
 
-        'enable_stats' need to be defined along with $nodeStatisticsDict.
+    The two "_ratio" variables, mean the minutes interval for collect statistics,
+    because the stats are collection of the node status made over periodic time,
+    here shall be configured.
 
     This interface does not return an error, except as wrong authentication,
     need to be readed: http://twistedmatrix.com/documents/10.1.0/web/howto/web-in-60/http-auth.html
@@ -865,8 +677,7 @@ A2 `/admin/contexts/`
         * Request:
           Implements the fallback if PUT and DELETE method do not work
         {
-          'create': 'Bool',
-          'delete': 'Bool',
+          'method' : 'string',
           'context': '$contexDescriptionDict',
         }
 
@@ -885,56 +696,7 @@ A2 `/admin/contexts/`
         * Response:
           As per **common behaviour in Admin resorces**
 
-A3 `/admin/group/<context_$ID>/`
-
-    Retrive, create, update or delete the target group
-    (the context_$ID or name are supposed previously obtained by `/admin/contexts/`
-    or `/admin/node/`, having every context one or more group, you can access all of
-    them from this interface)
-
-    :GET
-       Returns a json object listing the available group and the available modules
-       * Response:
-            {
-                'groups': '$groupDescriptionDict',
-                'modules_available': [ '$moduleDataDict', { } ]
-            }
-
-        receiver_module need to be specified always, does not exist a group
-        without a module that define how the receiver list has been retrivered.
-        confiuration_type is a string depending from the configured module used to
-        retrive receivers list in the group.
-
-    :POST
-        Implement the fallback in PUT|DELETE method
-       * Request:
-            {
-                'group': '$groupDescriptionDict',
-                'create': 'Bool',
-                'delete': 'Bool',
-            }
-
-    :PUT
-        * Request:
-          Create a new group, same effect of POST with create = True
-            {
-                'group': '$groupDescriptionDict'
-            }
-    :DELETE
-        * Request:
-          Delete the selected group, same effect of POST with delete = True
-            {
-                'group': '$groupDescriptionDict'
-            }
-
-         If group_id is missing, is created a new one
-         If group_id is present, are updated the current data
-
-       * Response:
-          As per **common behaviour in Admin resorces**
-
-
-A4 `/admin/receiver/<group_$ID>/`
+A3 `/admin/receivers/<context_$ID>/`
 
     All the operations, in case of wrong group_$ID, return:
         Error Code 400 (Bad Request)
@@ -961,8 +723,7 @@ A4 `/admin/receiver/<group_$ID>/`
           update or create a new receiver (if permitted) in the associated module,
           works as fallback if PUT or DELETE method are not usable.
             {
-              'delete': 'Bool',
-              'create: 'Bool',
+              'method': 'string',
               'receiver': '$receiverDescriptionDict'
             }
 
@@ -990,45 +751,31 @@ A4 `/admin/receiver/<group_$ID>/`
             { 'error_code': 'Int', 'error_message' : 'module error details' }
 
 
-A5 `/admin/modules/<string module_type>/`
+A4 `/admin/modules/<context_$ID>/<string module_type>`
 
 These interface permit to list, configure, enable and disasble all the
 available modules.
 The modules are flexible implementation extending a specific part of GLBackend,
-The modules would be part of a restricted group of elements:
 
-    TODO PUT HERE THE LIST OF EXTENDABLE ABSTRACT CLASS
-    BECAUSE THEY ARE ALSO THE "TYPES" WHERE A MODULE NEED TO FIT INTO
-
-    and all of those keyword need to be requested in the REST interface,
-    actually are:
-
-    "notification"
-    "delivery"
-    "inputfilter"
-    "tip"
-    "receiver"
-    "filestorage"
-    "databasestorage"
+    <string module_type> for the administrator, may assume three meaning, in lowercase:
+    'notification'
+    'delivery'
+    'inputfilter'
 
     :GET
         * Response:
         {
           'modules_available': [ '$moduleDataDict', { } ]
-          'context_applied': {
-                      'module_$ID': [ 'context_$ID', 'context_$ID' ],
-                      { } }
         }
 
     :POST
         * Request:
         {
-          'status': 'Bool',
-          'targetContext': [ 'context_$ID', 'context_$ID' ],
-          'module_settings': '$moduleDataDict'
+          'module_settings': [ '$moduleDataDict', { } ]
         }
 
         * Response:
+          the same as GET
 
           'status' if is True mean that the module would be activated,
           else, is False, mean that the module would be deactivated.
@@ -1041,3 +788,32 @@ The modules would be part of a restricted group of elements:
 
           Otherwise, if request is accepted:
             Status Code 200 (OK)
+
+
+# Incomplete issues & further expansions
+
+### the localization management
+
+  * need the admin to be able to perform multi language configuration, of a settings/fields/node ? 
+
+### incomplete submissions
+
+  * if a fileDict is completed, but is not finalized, would be show to an administrator (need a dedicated admin API)
+
+### god mode
+
+  * an admin have the right to see active tip of the others ? (actually not)
+
+### Comments range and delete
+
+   * large number of comments should make Tip slow to be acceded, maybe comments need a separate interface, to be loaded by range
+   * dedicated comments interface, and commentID presence, may enable selective removal of the comments.
+
+### Weird DELETE supports & explanation
+
+   * the DELETE in the CURD here has the (odd) requirement that only with the resource passed, the same resource would be deleted. This is intended to be a guarantee that who is deleting a resource, has the latest available version, and would not be able to delete a resource if has an outdated knowledge of the same resource.
+      * otherwise, delete can works well simply having the ID of the resource.
+
+### fileDict hash
+
+   * would be useful implement an hashing mechanism, providing integrity checks, since the client to the downloaded folder. for this reason, need to be recognized an available algorithm shared between OpenPGP.js and PyCrypto.
