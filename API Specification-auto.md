@@ -1,4 +1,4 @@
-Path /home/x/code/GL/GLClient/www
+Serving GLClient from /home/x/code/GL/GLClient/www
 ## Summary of API
 * `/node`
 
@@ -38,8 +38,31 @@ Path /home/x/code/GL/GLClient/www
 
 ## Detailed specification
 ### /node
-_Undocumented_
-see <https://github.com/globaleaks/GlobaLeaks/wiki/API-Specification>
+
+Returns information on the GlobaLeaks node. This includes submission
+paramters and how information should be presented by the client side
+application.
+
+Follow the resource describing Node (uniq instance, opened to all)
+
+
+
+#### get
+
+Returns a json object containing all the information of the node.
+* Response:
+Status Code: 200 (OK)
+{
+'name': 'string',
+'statistics': '$nodeStatisticsDict',
+'node_properties': '$nodePropertiesDict',
+'contexts': [ '$contextDescriptionDict', { }, ],
+'description': '$localizationDict',
+'public_site': 'string',
+'hidden_service': 'string',
+'url_schema': 'string'
+}
+
 
 
 ### /submission
