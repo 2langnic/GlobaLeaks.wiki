@@ -5,4 +5,5 @@ Some update during the development need to be written.
 
   * the admin receiver do not take a context_gus as URL parameter, but a receiver_gus (is an operation over a specific receiver resources)
 
+  * the submission new (U2) need to take the context in the URL: /submission/<context_unique_string>/new.
 
