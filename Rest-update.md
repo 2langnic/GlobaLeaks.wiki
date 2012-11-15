@@ -18,7 +18,7 @@ https://github.com/globaleaks/GLClient/commit/d54089005fc5d937ab106d2dfd97ccef13
 
 
 
-# DONE
+# OLD changes
 
 Some update during the development need to be written.
 
