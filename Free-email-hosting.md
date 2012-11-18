@@ -100,6 +100,27 @@ Outbound email test: ok
 Attachments: does not work from web gui
 
 
+## privatdemail
+
+url: https://mail.privatdemail.net/cgi-bin/en/newuser.cgi
+
+### Tests
+
+   * account creation (over Tor): **not tested**, requires email confirmation (18/11/2012)
+
+   * receives email: **not tested**
+
+   * sending of email via web GUI (over Tor): **not tested**
+
+   * sending of email with attachments from GUI (over Tor): **not tested**
+
+   * sending of email via SMTPS (over Tor): **not tested**
+
+   * receive email via IMAP (over Tor): **not tested**
+
+   * receive email via POP (over Tor): **not tested**
+
+
 ## Guerrilla Mail
 
 url: https://www.guerrillamail.com
