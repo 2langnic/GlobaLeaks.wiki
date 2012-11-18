@@ -1,10 +1,10 @@
-# Lavabit
+## Lavabit
 
 url: http://lavabit.com/
 
 protocols supported: web gui (Squirrel mail), IMAP, SMTP, POP3
 
-## Tests
+### Tests
 
    * account creation (over Tor): yes (18/11/2012)
 
@@ -18,20 +18,20 @@ protocols supported: web gui (Squirrel mail), IMAP, SMTP, POP3
 
    * receive email via POP (over Tor): **not tested**
 
-## Quotas
+### Quotas
 
    * Incoming Message Limit: 1024 messages/day
 
    * Outgoing Message Limit: 256 messages/day
 
-## Notes
+### Notes
 
 Message Size Limit: 32 MB 	64 MB
 Storage: 	128 MB 	1,024 MB
 
 The bigger storage version is on the account supported by ads.
 
-# Vmail
+## Vmail
 
 url: https://www.vmail.me
 
@@ -40,7 +40,7 @@ protocols supported: web GUI (roundcube), IMAP, POP, SMTP
 ports: 993 (IMAP) 995 (POP) 465 (SMTP)
 
 
-## Tests
+### Tests
 
    * account creation (over Tor): yes (18/11/2012)
 
@@ -54,7 +54,7 @@ ports: 993 (IMAP) 995 (POP) 465 (SMTP)
 
    * receive email via POP (over Tor): **not tested**
 
-## Notes
+### Notes
 
 Protocol	IMAP or POP & SMTP
 Server	vmail.me
@@ -69,14 +69,14 @@ Unable to connect to the database!
 Please contact your server-administrator.
 
 
-# Email.is
+## Email.is
 
 url: http://email.is/
 
 protocols supported: web GUI, IMAP, POP, SMTP
 
 
-## Tests
+### Tests
 
    * account creation (over Tor): yes, requires email confirmation (guerrilla email works) (18/11/2012)
 
@@ -100,7 +100,7 @@ Outbound email test: ok
 Attachments: does not work from web gui
 
 
-# Guerrilla Mail
+## Guerrilla Mail
 
 url: https://www.guerrillamail.com
 protocols supported: web GUI, HTTP based API
