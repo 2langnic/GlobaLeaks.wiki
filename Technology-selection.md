@@ -3,7 +3,3 @@ GlobaLeaks project inherit [GLClient technology selection](https://github.com/gl
 ### APAF
 
 https://github.com/globaleaks/APAF
-
-### Tor2Web (3.0)
-
-https://github.com/globaleaks/Tor2web-3.0/wiki/
