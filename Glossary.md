@@ -4,16 +4,25 @@ This is a list of jargon that is used inside of the GlobaLeaks software. Here we
 Thi is the name of our project; GlobaLeaks is a FLOSS security focused and flexible whistleblowing platform.
 
 ### GLBackend
-The server-side component of GlobaLeaks. It handles communication between Receivers and GlobaLeaks's Clients through a RESTful API.
+The server-side component of GlobaLeaks.
 
 ### GLClient
-The client-side component of GlobaLeaks. It acts as the user interface for the GLBackend allowing Whistleblowers to submit data anonymously, Receivers to access the data submitted by the Whistleblower and NodeAdmins to configure the node.
+The client-side component of GlobaLeaks.
+
+### GLAPI
+the REST interface defined for communication between GLBackend and GLClient.
+
+### User
+the genaralized user of the GlobaLeaks application indipendently of his specific role.
+
+### User Type (or User Role)
+on Globaleaks multiple specific roles exist and Users are charecterized by a type. (e.g., NodeAdmins, Whistleblowers and Receivers)
 
 ### Node (or GlobaLeaks Node)
 A single GlobaLeaks installation, configured to handle submissions and to notify the reception to the receivers.
 
 ### NodeAdmin
-The entity that is running the GlobaLeaks Node.
+The user that is running the GlobaLeaks Node.
 
 ### Whistleblower
 The user that submits an anonymous Tip through the GlobaLeaks Node.
