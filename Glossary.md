@@ -4,7 +4,7 @@ This is a list of jargon that is used inside of the GlobaLeaks software. Here we
 Thi is the name of our project; GlobaLeaks is a FLOSS security focused and flexible whistleblowing platform.
 
 ### GLBackend
-The serverside component of GlobaLeaks. It handles communication between Receivers and GlobaLeaks Clients through a RESTful API.
+The serverside component of GlobaLeaks. It handles communication between Receivers and GlobaLeaks's Clients through a RESTful API.
 
 ### GlClient
 The default means of interacting with a GlobaLeaks Node. This is the user interface that speaks to the GLBackend Restful API to allow Whistleblowers to submit data anonymously, Receivers to access the data submitted by the Whistleblower and NodeAdmins to configure the node.
