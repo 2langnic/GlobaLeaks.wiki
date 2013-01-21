@@ -16,7 +16,7 @@ the REST interface defined for communication between GLBackend and GLClient.
 the genaralized user of the GlobaLeaks application indipendently of his specific role.
 
 ### User Type (or User Role)
-on Globaleaks multiple specific roles exist and Users are charecterized by a type. (e.g., NodeAdmins, Whistleblowers and Receivers)
+on Globaleaks multiple specific roles exist and Users are charecterized by a type e.g., NodeAdmins, Whistleblowers and Receivers.
 
 ### Node (or GlobaLeaks Node)
 A single GlobaLeaks installation, configured to handle submissions and to notify the reception to the receivers.
