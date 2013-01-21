@@ -12,7 +12,7 @@ Then to get a birdseye view of what to expect from the GlobaLeaks internals the
 To get a deeper understanding of GlobaLeaks you should read the
 [Architecture Document](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture), for a general understanding of the project, you can read the [Project Plan](http://globaleaks.org/ProjectPlan.pdf)(.pdf)
 
-In this project is used a wide varieties of third party free software technologies, in [[Technology selection]] is descript the reason behind their choose.
+In this project is used a wide varieties of third party free software technologies; reasons of their choose can be found in section [[Technology selection]].
 
 ## GLBackend
 
