@@ -1,7 +1,7 @@
 This is a list of jargon that is used inside of the GlobaLeaks software. Here we define it in a way to be unambiguous and uniform across all of their references.
 
 ### GlobaLeaks
-Thi is the name of our project, FLOSS, security focused, flexible whistleblowing platform.
+Thi is the name of our project; GlobaLeaks is a FLOSS security focused and flexible whistleblowing platform.
 
 ### GLBackend
 The serverside component of GlobaLeaks. It handles communication between Receivers and GlobaLeaks Clients through a RESTful API.
