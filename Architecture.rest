@@ -1,4 +1,4 @@
-Last update: 21/01/2013 (Work in progress)
+Last update: 24/01/2013 (Work in progress)
 
 .. contents:: Table of Contents
 
@@ -27,10 +27,10 @@ The GLBackend handles the interaction with all the other sub-components.
 
 Node
 ----
-An instance of the GLBackend is called *Node*.  
+An instance of the GLBackend is called Node.  
 In a Node, three different user roles exists and three Users type exist: the WhistleBlowers, Receivers and NodeAdmin.
 
-**Node code flow**
+Node code flow
 Node aims are the following: it exposes a RESTfull interface, it wait for Submissions of some material by some user and it further notify submission to configured recipients.
 Users who submit materials are called Whistleblowers while recipients are called Receivers.
 A submission is composed by Fields and Folders.
@@ -174,8 +174,8 @@ The user configuration related to an available SystemSetting. In example, the Re
 Notification
 ------------
 
-Notification is the procedure of notify to a `Receivers`_ that a new `Tip`_ is available.
-Also update of the `Tip`_ status may be notified (new comment, new folder, tip soon to expire,
+Notification is the procedure of notify to a Receivers that a new Tip is available.
+Also update of the Tip status may be notified (new comment, new folder, tip soon to expire,
 etc)
 Notification by default is an email sent by GLBackend, for support this system node
 administrator need to configure a SMTP server in the notification module.
@@ -192,7 +192,7 @@ In example: the public GPG key, if the receiver is requesting for encrypted noti
 Delivery
 --------
 
-Delivery is the procedure, operated by the Node, of shipping of the Tips Fields and Attached Files to Receivers. The default delivery is the *local delivery* that means that the system generates Tips (one for each receiver) and than notifies the Tip to each respective Receiver.
+Delivery is the procedure, operated by the Node, of shipping of the Tips Fields and Attached Files to Receivers. The default delivery is the "local delivery" that means that the system generates Tips (one for each receiver) and than notifies the Tip to each respective Receiver.
 
 Additional Delivery method can be configured by enabling different plugins e.g, remote copy of the cleartext files, remote copy of encrypted files
 
