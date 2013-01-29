@@ -134,7 +134,7 @@ context_$ID, properties, description.
 A3 `/admin/receivers/<group_$ID>/`
 
 Having the context_$ID of a certain context, the admin can perform
-CURD operation over the receiver list. Adding receiver, change properties,
+CRUD operation over the receiver list. Adding receiver, change properties,
 delete and update.
 
 A4 `/admin/modules/<context_$ID>/<string module_type>/`
@@ -221,9 +221,9 @@ All of them are frequently addressed in this API specification.
         use a POST (with create or delete boolean parameter) as fallback.
 
 
-## POST fallback in complete CURD operation
+## POST fallback in complete CRUD operation
 
-CURD operations (Create|Update|Retrieval|Delete) is a common word meaning that a resource supports all four HTTP method (POST = update, PUT = create, GET = retrieval, DELETE = delete) and then a different HTTP method used upon a resource, a different behavior is triggered.
+CRUD operations (Create|Update|Retrieval|Delete) is a common word meaning that a resource supports all four HTTP method (POST = update, PUT = create, GET = retrieval, DELETE = delete) and then a different HTTP method used upon a resource, a different behavior is triggered.
 
 This lexical standard help in avoid complexity, and is frequently used in the administrative API, where the user has the privileges and the duty of get information and perform every kind of operations in them.
 
@@ -245,7 +245,7 @@ POST and GET are commonly the supported methods, and may happen that intermediar
        }
 
 The GLBackend detecting the 'method' keyword, strip them and call the resource as intended by 'forbiddenmethod'.
-The keyword 'method' in the API is intended as reserved, and is used only when an implemented complete CURD need a fallback over the POST method.
+The keyword 'method' in the API is intended as reserved, and is used only when an implemented complete CRUD need a fallback over the POST method.
 
 # Resources details
 
@@ -581,7 +581,7 @@ R2 `/receiver/<string t_id>/<string module_type>`
 Every module need a way to specify a personal interface where receive preferences, this would be
 used in Notification and Delivery modules.
 
-    The REST concept is the CURD used in A2,A3,A4
+    The REST concept is the CRUD used in A2,A3,A4
 
     <module_type> for the receiver, may assume only two meaning, in lowercase:
     'notification'
@@ -811,7 +811,7 @@ The modules are flexible implementation extending a specific part of GLBackend,
 
 ### Weird DELETE supports & explanation
 
-   * the DELETE in the CURD here has the (odd) requirement that only with the resource passed, the same resource would be deleted. This is intended to be a guarantee that who is deleting a resource, has the latest available version, and would not be able to delete a resource if has an outdated knowledge of the same resource.
+   * the DELETE in the CRUD here has the (odd) requirement that only with the resource passed, the same resource would be deleted. This is intended to be a guarantee that who is deleting a resource, has the latest available version, and would not be able to delete a resource if has an outdated knowledge of the same resource.
       * otherwise, delete can works well simply having the ID of the resource.
 
 ### fileDict hash
