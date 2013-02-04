@@ -36,7 +36,7 @@ Public Website
 
 This is the public website of the initiative. It will be through such website that the Whistleblower will discover of the initiative, get directions on how to stay safe and get delivered a copy of GLClient software.
 
-Definitions
+Components
 ===========
 
 GlobaLeaks
