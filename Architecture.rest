@@ -1,4 +1,4 @@
-Last update: 24/01/2013 (Work in progress)
+Last update: 4/02/2013 (Work in progress)
 
 .. contents:: Table of Contents
 
@@ -7,8 +7,37 @@ Glossary
 
 The following text makes use of `Globaleaks Glossary <https://github.com/globaleaks/GlobaLeaks/wiki/Glossary>`_.
 
-Overview
-========
+High level overview
+===================
+
+.. image:: http://globaleaks.org/Architecture.png
+
+
+GlobaLeaks Node
+---------------
+
+This is the machine that is running GLBackend software. Such machine will be exposed to the internet as a Tor Hidden Service and all outgoing connections will be proxied over Tor. This means that this server will have location anonymity.
+
+It will be the responsibility of such machine to process the incoming submissions from whistleblowers and notify the receivers of said submissions.
+
+The submitted data will be stored on this node for a configurable amount of time.
+
+Tor2web Node
+------------
+
+A user of GlobaLeaks interested in being anonymous will access it through it's Tor Hidden Service address. The person running a GlobaLeaks node can optionally setup their own Tor2web instance or use the publicly available tor2web nodes.
+
+If you decide to run your own instance you will need to acquire an SSL certificate.
+
+The user of GlobaLeaks that accesses it through a tor2web node will not be anonymous, unless they are protecting themselves through other means. This means that the Tor2web node knows the IP address of the client.
+
+Public Website
+--------------
+
+This is the public website of the initiative. It will be through such website that the Whistleblower will discover of the initiative, get directions on how to stay safe and get delivered a copy of GLClient software.
+
+Definitions
+===========
 
 GlobaLeaks
 ----------
@@ -19,11 +48,22 @@ whistleblowing platform. Concepts at the basis of GL are flexibility, security a
 
 GL should be flexible enough to fits most use cases and must be able to be extended and upgraded by means of pluggable additions called Plugins.
 
+GlobaLeaks is made up of two main software components: GLBackend and GLClient. Such components are respectively the server side aspect and the client interface to the backend.
+
 GLBackend
 ---------
-At the basis of the software is a backend system called GLBackend. This component offers a RESTful interface that enable communication between Wistleblowers and Receivers. The specifies Restful API permits the definition of different Client applications (e.g. traditional Client Applications for PC, Web 2.0 Mobile Applications for handheld devices or eventually M2M Applications).
-Multiple configurations and extension modules may exists and could be enabled by the Globaleaks Node Administrator (NodeAdmin).
-The GLBackend handles the interaction with all the other sub-components.
+This component exposes an HTTP API interface that enables communication between Wistleblowers and Receivers.
+
+Here is where we have the logic for handling new submissions from Whistleblowers, the notification of such submission to the Receivers and the interaction between Receivers and Whistleblowers.
+
+The Node Administrator is also able to configure their GlobaLeaks node via such HTTP API.
+
+GLBackend will expose such server as a Tor Hidden Service and will communicate only through Tor, guaranteeing such service location anonymity.
+
+GLClient
+--------
+
+This is the client interface to GlobaLeaks. It is a client side web application that talks to GLBackend by means of HTTP requests. This is the default user interface for Whistleblowers, Receivers and Node Administrators to interact with GlobaLeaks.
 
 Node
 ----
@@ -31,6 +71,7 @@ An instance of the GLBackend is called Node.
 In a Node, three different user roles exists and three Users type exist: the WhistleBlowers, Receivers and NodeAdmin.
 
 Node code flow
+
 Node aims are the following: it exposes a RESTfull interface, it wait for Submissions of some material by some user and it further notify submission to configured recipients.
 Users who submit materials are called Whistleblowers while recipients are called Receivers.
 A submission is composed by Fields and Folders.
@@ -42,7 +83,7 @@ Context
 A Node can be configured with one or more Context. Every Context has different internal configurations, associated statistics, and a list of receiver. A Context represents the logical description of the topic managed by the Receiver corpus. Usually the NodeAdmin chooses a Context (e.g., "corruption in New York city" or "enviromental pollution in Shanghai city"), provides a description that identifies the initiative, configures the expected data format (a combo like: "headline-description-location-date", defines if a submissions requires a file attachment, if a specific file attachment is expected (e.g. pdf or images), and configure the Receiver list. The NodeAdmin also sets some property for the Context, like the Notification method available to Receivers, the expiration time for the Tip, and the kind of data/files expected.
 
 User Roles and Types
-=========
+====================
 
 Whistleblower
 -------------
@@ -78,7 +119,7 @@ We believe it's important choose Receiver recognized for their knowledge in the 
 GLBackend
 =========
 
-GLBackend is the backedn system of GL. It expose a REST interface that allows any
+GLBackend is the backend system of GL. It expose a REST interface that allows any
 application to interact with it.
 The functionality of Submission, Storage, Status Page
 and Notification and Delivery should be highly modularized.
