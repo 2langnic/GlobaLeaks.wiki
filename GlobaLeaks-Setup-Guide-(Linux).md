@@ -19,4 +19,5 @@ As Globaleaks is composed by a Backend and by a Client some dependencies are nee
 <code></code>
 
 === Start GlobaLeaks ===
+
 <code>cd GlobaLeaks/GLBackend</code>
