@@ -28,10 +28,9 @@ In this project is used a wide varieties of third party free software technologi
    * [Code structure](https://github.com/globaleaks/GLClient/wiki/Code-structure)
    * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
 
-## Setup guide
+## GlobaLeaks Setup guide
  * Quick install guide
   * [[Linux]] Ubuntu 12.04 LTS Howto
-  * [[Mac OSX]] Howto
 
 ## GlobaLeaks Howto
 Below is the documentation for the setup of a GlobaLeaks Whistleblowing Site with a Tor/Tor2web architecture.
