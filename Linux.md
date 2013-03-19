@@ -54,6 +54,6 @@ https://raw.github.com/globaleaks/GlobaLeaks/master/contrib/debian/globaleaks.in
 
 
 To setup it follow this guidelines:
-'''
+```
 wget "https://raw.github.com/globaleaks/GlobaLeaks/master/contrib/debian/globaleaks.init" -o /etc/init.d/globaleaks
 ```
