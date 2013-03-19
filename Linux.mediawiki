@@ -1,4 +1,6 @@
-Basic installation guide of GlobaLeaks from sources on Linux Ubuntu 12.04
+The following guidelines show how to install and run a GlobaLeaks on a Linux system
+
+this guide has been tested on Linux Ubuntu 12.04
 
 === Install Python and Git ===
 
