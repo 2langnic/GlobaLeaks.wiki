@@ -53,7 +53,7 @@ To run GlobaLeaks software automagically the following script can be used:
 https://raw.github.com/globaleaks/GlobaLeaks/master/contrib/debian/globaleaks.init
 
 
-To setup it and start GlobaLeaks with default argument follow this guidelines:
+To setup it and start GlobaLeaks with default argument follow these guidelines:
 ```
 wget "https://raw.github.com/globaleaks/GlobaLeaks/master/contrib/debian/globaleaks.init"
 mv globaleaks.init /etc/init.d/globaleaks
@@ -72,4 +72,38 @@ GLENV=${GLDIR}/glenv/bin/activate
 GLBACKEND_DAEMON=${GLBACKENDDIR}/bin/startglobaleaks
 TMPDIR=${GLDIR}/temp
 # End of Configurable Arguments
+```
+
+GlobaLeaks can be automatically started at boot time by executing:
+
+```
+update-rc.d tor defaults
+```
+
+==== Run GlobaLeaks using a Tor Hidden Service ====
+
+GlobaLeaks interface can be exposed on a Tor Hidden Service (HS).
+
+To install Tor software:
+```
+apt-get install tor
+```
+
+To configure Tor HS you must write a torrc file inside /etc/tor/torrc as following:
+```
+HiddenServiceDir /usr/local/var/lib/globalekshs/
+HiddenServicePort 80 127.0.0.1:8082
+```
+
+Than you will have to start Tor by creating some working dirs and using its init script:
+
+```
+mkdir /usr/local/var/lib/globalekshs/
+/etc/init.d/tor start
+```
+
+Tor can be automatically started at boot time by executing:
+
+```
+update-rc.d tor defaults
 ```
