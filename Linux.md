@@ -77,7 +77,7 @@ TMPDIR=${GLDIR}/temp
 GlobaLeaks can be automatically started at boot time by executing:
 
 ```
-update-rc.d tor defaults
+update-rc.d globaleaks defaults
 ```
 
 ==== Run GlobaLeaks using a Tor Hidden Service ====
