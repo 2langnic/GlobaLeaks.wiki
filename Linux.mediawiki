@@ -4,7 +4,7 @@ Basic installation guide of GlobaLeaks from sources on Linux Ubuntu 12.04
 
 <code>apt-get install python-setuptools python-pip git-core </code>
 
-=== Install Globaleaks Platform ===
+=== Install and Run Globaleaks Platform ===
 
 <code>git clone --recursive https://github.com/globaleaks/GlobaLeaks</code>
 
@@ -19,7 +19,7 @@ $ source glenv/bin/activate
 $ export PYTHONPATH=`pwd`
 ```
 
-=== Start GlobaLeaks ===
+==== Start GlobaLeaks ====
 
 ```
 cd GlobaLeaks/GLBackend
@@ -80,7 +80,7 @@ GlobaLeaks can be automatically started at boot time by executing:
 update-rc.d globaleaks defaults
 ```
 
-==== Run GlobaLeaks using a Tor Hidden Service ====
+=== Run GlobaLeaks using a Tor Hidden Service ===
 
 GlobaLeaks interface can be exposed on a Tor Hidden Service (HS).
 
@@ -120,7 +120,7 @@ The GlobaLeaks installation will be then accessible at the following URI:
 http://2rwejhgkn3c2z56g.onion
 ```
 
-==== Access GlobaLeaks Hidden Service through Tor2Web proxy ====
+=== Access GlobaLeaks Hidden Service through Tor2Web proxy ===
 If configured as Hidden Service (HS) Globaleaks will be also accessible through Tor2web at the following URI:
 
 ```
