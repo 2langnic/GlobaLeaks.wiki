@@ -12,11 +12,12 @@ As Globaleaks is composed by a Backend and by a Client some dependencies are nee
 
 ==== Install GLBackend Dependencies Setup ====
 
-<code></code>
-
-==== Install GLClient Dependencies Setup ====
-
-<code></code>
+```
+$ virtualenv -p python2.7 glenv
+$ source glenv/bin/activate
+(glenv)$ pip install -r requirements.txt
+$ export PYTHONPATH=`pwd`
+```
 
 === Start GlobaLeaks ===
 
