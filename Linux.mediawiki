@@ -57,7 +57,6 @@ To setup it and start GlobaLeaks with default argument follow these guidelines:
 ```
 wget "https://raw.github.com/globaleaks/GlobaLeaks/master/contrib/debian/globaleaks.init"
 mv globaleaks.init /etc/init.d/globaleaks
-/etc/init.d/globaleaks
 ```
 
 Some parametes of Globaleaks can be configured inside of the init script, for example:
