@@ -53,7 +53,23 @@ To run GlobaLeaks software automagically the following script can be used:
 https://raw.github.com/globaleaks/GlobaLeaks/master/contrib/debian/globaleaks.init
 
 
-To setup it follow this guidelines:
+To setup it and start GlobaLeaks with default argument follow this guidelines:
 ```
-wget "https://raw.github.com/globaleaks/GlobaLeaks/master/contrib/debian/globaleaks.init" -o /etc/init.d/globaleaks
+wget "https://raw.github.com/globaleaks/GlobaLeaks/master/contrib/debian/globaleaks.init"
+mv globaleaks.init /etc/init.d/globaleaks
+/etc/init.d/globaleaks
+```
+
+Some parametes of Globaleaks can be configured inside of the init script, for example:
+```
+# Start of Configurable Arguments
+HOSTSLIST=127.0.0.1,localhost,dev.globaleaks.org
+LISTENINGPORT=8082
+GLDIR=/data/globaleaks/dev
+GLBACKENDDIR=${GLDIR}/GLBackend
+GLCLIENTDIR=${GLDIR}/GLClient
+GLENV=${GLDIR}/glenv/bin/activate
+GLBACKEND_DAEMON=${GLBACKENDDIR}/bin/startglobaleaks
+TMPDIR=${GLDIR}/temp
+# End of Configurable Arguments
 ```
