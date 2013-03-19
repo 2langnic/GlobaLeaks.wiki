@@ -45,3 +45,15 @@ Starting GlobaLeaks
 2013-03-19 22:43:43+0100 [-] Visit http://127.0.0.1:8082 to interact with me
 2013-03-19 22:43:43+0100 [-] Visit http://localhost:8082 to interact with me
 ```
+
+==== Install Debian/Ubuntu init.d script ====
+
+To run GlobaLeaks software automagically the following script can be used:
+
+https://raw.github.com/globaleaks/GlobaLeaks/master/contrib/debian/globaleaks.init
+
+
+To setup it follow this guidelines:
+'''
+wget "https://raw.github.com/globaleaks/GlobaLeaks/master/contrib/debian/globaleaks.init" -o /etc/init.d/globaleaks
+```
