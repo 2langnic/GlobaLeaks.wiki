@@ -4,7 +4,7 @@ this guide has been tested on Linux Ubuntu 12.04
 
 === Install Python and Git ===
 
-<code>apt-get install python-setuptools python-pip git-core libjpeg-dev</code>
+<code>apt-get install python-setuptools python-pip git-core libjpeg-dev python-dev</code>
 
 === Install and Run Globaleaks Platform ===
 
