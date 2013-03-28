@@ -50,36 +50,9 @@ Starting GlobaLeaks
 
 ==== Install Debian/Ubuntu init.d script ====
 
-To run GlobaLeaks software automagically the following script can be used:
+With Globlaekas is provided a Debian/Ubuntu init.d script that automagically permits to start/stop/restart it.
 
-https://raw.github.com/globaleaks/GlobaLeaks/master/contrib/debian/globaleaks.init
-
-
-To setup it and start GlobaLeaks with default argument follow these guidelines:
-```
-wget "https://raw.github.com/globaleaks/GlobaLeaks/master/contrib/debian/globaleaks.init"
-mv globaleaks.init /etc/init.d/globaleaks
-```
-
-Some parametes of Globaleaks can be configured inside of the init script, for example:
-```
-# Start of Configurable Arguments
-HOSTSLIST=127.0.0.1,localhost,www.example.org
-LISTENINGPORT=8082
-GLDIR=/data/globaleaks/dev
-GLBACKENDDIR=${GLDIR}/GLBackend
-GLCLIENTDIR=${GLDIR}/GLClient
-GLENV=${GLDIR}/glenv/bin/activate
-GLBACKEND_DAEMON=${GLBACKENDDIR}/bin/startglobaleaks
-TMPDIR=${GLDIR}/temp
-# End of Configurable Arguments
-```
-
-GlobaLeaks can be automatically started at boot time by executing:
-
-```
-update-rc.d globaleaks defaults
-```
+For its configuration please refer to the following guidelines: [[Linux Init Script]]
 
 === Run GlobaLeaks using a Tor Hidden Service ===
 
