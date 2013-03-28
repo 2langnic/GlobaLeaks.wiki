@@ -31,6 +31,7 @@ In this project is used a wide varieties of third party free software technologi
 ## GlobaLeaks Setup guide
  * Quick install guide
   * [[Linux]] Ubuntu 12.04 LTS Howto
+  * [[Linux Init Script]] and its configuration
 
 ## GlobaLeaks Howto
 Below is the documentation for the setup of a GlobaLeaks Whistleblowing Site with a Tor/Tor2web architecture.
