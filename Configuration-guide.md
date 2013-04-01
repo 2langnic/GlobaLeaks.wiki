@@ -1,10 +1,3 @@
-
 # Node Administration via web interface
 
-### customize access
-
-# Command line options
-
-# Default settings
-
-# Init scripts
+"This document must show all the sequences, procedures and actions that the node admin admin must follow in order to have a successfully installed globaleaks node."
