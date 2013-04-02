@@ -14,9 +14,8 @@ To Install and Run Globaleaks you need to:
 
 To this aim the following commands can be issued:
 ```
-$ mkdir GlobaLeaks
-$ cd GlobaLeaks
 $ git clone --recursive https://github.com/globaleaks/GlobaLeaks
+$ cd GlobaLeaks
 $ virtualenv -p python2.7 glenv
 $ source glenv/bin/activate
 (glenv)$ pip install -r GLBackend/requirements.txt
