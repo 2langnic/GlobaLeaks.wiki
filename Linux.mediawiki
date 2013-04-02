@@ -7,17 +7,18 @@ this guide has been tested on Linux Ubuntu 12.04
 <code>apt-get install python-setuptools python-pip git-core libjpeg-dev python-dev</code>
 
 === Install and Run Globaleaks Platform ===
-
-<code>git clone --recursive https://github.com/globaleaks/GlobaLeaks</code>
-
-As Globaleaks is composed by a Backend and by a Client some dependencies are needed
-
-==== Install GLBackend Dependencies Setup ====
+To do this:
+ - a GlobaLeaks directory must be created;
+ - the GlobaLeaks git repository must be cloned;
+ - GLBackend debendencies must be installed
 
 ```
+$ mkdir GlobaLeaks
+$ cd GlobaLeaks
+$ git clone --recursive https://github.com/globaleaks/GlobaLeaks
 $ virtualenv -p python2.7 glenv
 $ source glenv/bin/activate
-(glenv)$ pip install -r requirements.txt
+(glenv)$ pip install -r GLBackend/requirements.txt
 $ export PYTHONPATH=`pwd`
 ```
 
