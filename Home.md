@@ -1,4 +1,18 @@
-## Getting Started with GlobaLeaks development
+# GlobaLeaks Documentation
+
+# GlobaLeaks Setup guide
+Below you can find the documentation for the setup of a GlobaLeaks Whistleblowing Site.
+
+ * How to Install the software
+  * [[Linux]] Ubuntu 12.04 LTS Howto on technical installation and setup
+  * [[Linux Init Script]] and its configuration
+ * [[Configuration Guide]] on how to configure GlobaLeaks
+ * [[Troubleshooting Guide]] on how to debug GlobaLeaks if something doesn't work
+ * [[Customization Guide]] on how to customize GlobaLeaks's interfaces to adjust for your whistleblowing site
+ * [[Architecture]] - Overall description of Technical architecture
+ 
+# Getting Started with GlobaLeaks development
+In the next sections you can find details and information on getting started with GlobaLeaks Development.
 
 GlobaLeaks 0.2 development is split into two repositories: [GLClient](https://github.com/globaleaks/GLClient.git) and
 [GLBackend](https://github.com/globaleaks/GLBackend.git).
@@ -14,14 +28,6 @@ To get a deeper understanding of GlobaLeaks you should read the
 
 In this project is used a wide varieties of third party free software technologies; reasons of their choose can be found in section [[Technology selection]].
 
-## GlobaLeaks Setup guide
- * Quick install guide
-  * [[Linux]] Ubuntu 12.04 LTS Howto
-  * [[Linux Init Script]] and its configuration
- * [[Configuration Guide]]
- * [[Troubleshooting Guide]]
- * [[Customization Guide]]
-
 ## GLBackend
 
  * [GLBackend documentation wiki](https://github.com/globaleaks/GLBackend/wiki)
@@ -36,10 +42,6 @@ In this project is used a wide varieties of third party free software technologi
    * [Code structure](https://github.com/globaleaks/GLClient/wiki/Code-structure)
    * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
 
-## GlobaLeaks Howto
-Below is the documentation for the setup of a GlobaLeaks Whistleblowing Site with a Tor/Tor2web architecture.
+## GlobaLeaks Release 
 
-  * [[Architecture]]
-  * [[Tor Installation]]
-  * [[Tor2web Installation]]
-  * [[GlobaLeaks Installation]]
+TODO: 
