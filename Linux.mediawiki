@@ -7,11 +7,12 @@ this guide has been tested on Linux Ubuntu 12.04
 <code>apt-get install python-setuptools python-pip git-core libjpeg-dev python-dev</code>
 
 === Install and Run Globaleaks Platform ===
-To do this:
+To Install and Run Globaleaks you need to:
  - a GlobaLeaks directory must be created;
  - the GlobaLeaks git repository must be cloned;
  - GLBackend debendencies must be installed
 
+To this aim the following commands can be issued:
 ```
 $ mkdir GlobaLeaks
 $ cd GlobaLeaks
