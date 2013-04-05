@@ -13,9 +13,13 @@ mv globaleaks.init /etc/init.d/globaleaks
 Some parametes of Globaleaks can be configured inside of the init script, for example:
 ```
 
-# USER = [username]
-#   permits to configure the runing user of the globaleaks process
+# USER = [user_name]
+#   permits to configure the USER privileges of the globaleaks process
 USER=www-data
+
+# GROUP = [group_name]
+#   permits to configure the GROUP privileges of the globaleaks process
+GROUP=www-data
  
 # HOST = [ip_address, hostname, other_hostname]
 #   permits to configure a list of hosts at which globaleaks will be reachable
@@ -28,6 +32,10 @@ LISTENINGPORT=8082
 # GLDIR = [directory_path]
 #   must be configured with the path at which globaleaks install resides
 GLDIR=/data/globaleaks/dev
+
+# WORKING_DIR
+#   must be configured with the daemon working directory
+WORKING_DIR=${GLDIR}/working_dir
 ```
 
 GlobaLeaks can be automatically started at boot time by executing:
