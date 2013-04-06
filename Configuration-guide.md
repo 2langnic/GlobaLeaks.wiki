@@ -21,7 +21,7 @@ Some assumed default values, can be changed with command line options:
 
 Options:
   -h, --help            show this help message and exit
-  -n, --nodaemon        don\'t daemonize [default: False]
+  -n, --nodaemon        don't daemonize [default: False]
   -s, --storm           enable storm debugging [default: False]
   -p PORT, --port=PORT  TCP port used for listening (default: 8082)
   -l LOGLEVEL, --loglevel=LOGLEVEL
