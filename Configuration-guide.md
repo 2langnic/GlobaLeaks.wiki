@@ -30,8 +30,8 @@ Options:
   -l LOGLEVEL,                set log level
   --loglevel=LOGLEVEL
 
-  -i IO                       enable JSON I/O logging limiting number of
-  --io=IO                     Request/Response (-1=disabled, 0=unlimited)
+  -i IO                       enable JSON I/O logging and limits number of
+  --io=IO                     logged Requests/Responses (-1=disabled, 0=unlimited)
 
   -a HOST_LIST                set the list comma separated of hostname acceptable
   --accept-host=HOST_LIST     by thehe HTTP server. If some hosts
