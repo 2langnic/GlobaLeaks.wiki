@@ -7,15 +7,12 @@ This document show all the sequences, procedures and actions that the node admin
 ./bin/startglobaleaks
 ```
 
-## Node Administration via web interface
+## Node Administration via Web interface
 ```
 http://127.0.0.1:8082/login
 ```
 
 ## Command Line Options
-
-Some assumed default values, can be changed with command line options:
-
 ```
 Options:
   -h                          show this help message and exit
@@ -110,4 +107,3 @@ Options:
   -k KILL                     [if not specified sends 0 signal]
   --kill=KILL
 ```
-## Init scripts
