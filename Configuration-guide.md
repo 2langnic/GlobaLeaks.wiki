@@ -21,14 +21,13 @@ Some assumed default values, can be changed with command line options:
 
 Options:
   -h, --help            show this help message and exit
-  -n, --nodaemon        don't daemonize [default: False]
+  -n, --nodaemon        don\'t daemonize [default: False]
   -s, --storm           enable storm debugging [default: False]
   -p PORT, --port=PORT  TCP port used for listening (default: 8082)
   -l LOGLEVEL, --loglevel=LOGLEVEL
                         set log level: [default: CRITICAL]
   -i IO, --io=IO        enable JSON I/O logging limiting number of
-                        Request/Response (-1=disabled, 0=unlimited) [default:
-                        -1]
+                        Request/Response (-1=disabled, 0=unlimited) [default: -1]
   -a HOST_LIST, --accept-host=HOST_LIST
                         specify a list comma separated of hostname acceptable
                         by the HTTP server[127.0.0.1,localhost] If some hosts
@@ -47,8 +46,7 @@ Options:
                         define the glbackend working directory [default:
                         /data/devel/GlobaLeaks/GLBackend/working_dir]
   -c, --start-clean     start a clean globaleks install [default: False]
-  -k KILL, --kill=KILL  signal to send to the current twisted.pid process (if
-                        exists), [default: don't kill]
+  -k KILL, --kill=KILL  signal to send to the current twisted.pid process (if exists), [default: don't kill]
 ```
 
 ## Default settings
