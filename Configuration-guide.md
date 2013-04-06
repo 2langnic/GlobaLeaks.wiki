@@ -36,7 +36,7 @@ Options:
   -i IO                       enable JSON I/O logging limiting number of
   --io=IO                     Request/Response (-1=disabled, 0=unlimited)
 
-  -a HOST_LIST                set a list comma separated of hostname acceptable
+  -a HOST_LIST                set the list comma separated of hostname acceptable
   --accept-host=HOST_LIST     by thehe HTTP server. If some hosts
                               are specified, defaults are not more included in the
                               allowed list)
@@ -63,23 +63,51 @@ Options:
   --start-clean
 
   -k KILL                     send specified signal to the current twisted.pid process (if exists)
-  --kill=KILL  
+  --kill=KILL 
 ```
-## Default settings
+## Default Settings
 ```
-Options Default Values:
-  -n, --nodaemon        [default: False]
-  -s, --storm           [default: False]
-  -p PORT, --port=PORT  [default: 8082]
-  -l LOGLEVEL, --loglevel=LOGLEVEL [default: -1]
-  -a HOST_LIST, --accept-host=HOST_LIST [127.0.0.1,localhost]
-  -o SOCKS_HOST, --socks-host=SOCKS_HOST [default: 127.0.0.1]
-  -P SOCKS_PORT, --socks-port=SOCKS_PORT [default: 9050]
-  -d, --disable-tor-socks [default: False]
-  -u USER, --user=USER  [default: current_user]
-  -g GROUP, --group=GROUP [default: current_user]
-  -w WORKING_PATH, --working-path=WORKING_PATH [default: /data/devel/GlobaLeaks/GLBackend/working_dir]
-  -c, --start-clean     [default: False]
-  -k KILL, --kill=KILL  [default: don't kill]
+  -n                          False
+  --nodaemon
+
+  -s,                         False
+  --storm
+
+  -p PORT                     8082
+  --port=PORT
+
+  -l LOGLEVEL,                -1
+  --loglevel=LOGLEVEL
+
+  -i IO                       CRITICAL
+  --io=IO
+
+  -a HOST_LIST                127.0.0.1,localhost
+  --accept-host=HOST_LIST
+
+
+  -o SOCKS_HOST               127.0.0.1
+  --socks-host=SOCKS_HOST 
+
+  -P SOCKS_PORT               9050
+  --socks-port=SOCKS_PORT
+
+  -d                          True
+  --disable-tor-socks
+
+  -u USER                     [if not specified runs as current user]
+  --user=USER
+
+  -g GROUP                    [if not specified runs as current user]
+  --group=GROUP
+
+  -w WORKING_PATH             /GLBackend/working_dir
+  --working-path=WORKING_PATH
+
+  -c                          [if not specified restores previos globaleaks installation]
+  --start-clean
+
+  -k KILL                     [if not specified sends 0 signal]
+  --kill=KILL
 ```
 ## Init scripts
