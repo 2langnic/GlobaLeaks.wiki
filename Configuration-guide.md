@@ -12,7 +12,7 @@ This document show all the sequences, procedures and actions that the node admin
 http://127.0.0.1:8082/login
 ```
 
-## Command line options
+## Command Line Options
 
 Some assumed default values, can be changed with command line options:
 
@@ -65,7 +65,7 @@ Options:
   -k KILL                     send specified signal to the current twisted.pid process (if exists)
   --kill=KILL 
 ```
-## Default Settings
+## Command Line Options (Default Settings)
 ```
   -n                          False
   --nodaemon
