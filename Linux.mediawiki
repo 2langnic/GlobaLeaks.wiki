@@ -26,13 +26,13 @@ $ export PYTHONPATH=`pwd`
 
 ```
 cd GlobaLeaks/GLBackend
-./bin/startglobaleaks
+./bin/globaleaks
 ```
 
 After this the command line output will look like this:
 
 ```
-root@globaleaks:/data/GlobaLeaks/GLBackend# ./bin/startglobaleaks 
+root@globaleaks:/data/GlobaLeaks/GLBackend# ./bin/globaleaks 
 
 Welcome to GlobaLeaks
 Please handle with extreme care.Actually, you should not even be running this thing. WTF are you doing?
