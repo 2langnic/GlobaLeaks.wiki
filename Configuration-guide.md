@@ -5,7 +5,7 @@ This document show all the sequences, procedures and actions that the node admin
 ## Starting GlobaLeaks
 
 ```
-
+aaa
 ```
 
 ## Node Administration via web interface
