@@ -44,7 +44,7 @@ Options:
   -P SOCKS_PORT               set Socks port to use for Tor
   --socks-port=SOCKS_PORT
 
-  -d                          enable Tor Socks for notification
+  -d                          enable Tor Socks for notifications
   --disable-tor-socks
 
   -u USER                     set the user to run as
