@@ -10,6 +10,24 @@ This document show all the sequences, procedures and actions that the node admin
 http://127.0.0.1:8082/login
 ```
 
+Defaults credentials to log on are:
+login: admin
+password: globaleaks
+
+Once logged you will see a screenshot like this:
+![Once logon screenshot](http://www.delirandom.net/__files/globaleaks/once-logon.png)
+
+The menu on the left represents the administative subsections.
+
+### Content Settings
+### Receivers Configuration
+### Contexts Configuration
+### Mail Configuration
+### Advanced Configuration
+
+### Users Overview
+### Tips Overview
+
 ## Command Line Options
 ```
 Options:
