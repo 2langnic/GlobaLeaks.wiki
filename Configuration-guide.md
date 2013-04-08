@@ -61,12 +61,25 @@ Optionally can be modified the Notification Template. They are text with variabl
     Best Regards,
     Your GlobaLeaks node.
 
+And this kind of template, would produce an email like that:
 
+![Notification Received](http://www.delirandom.net/__files/globaleaks/NotificationReceived.png)
 
 ### Advanced Configuration
 
+This entry permit the admin to:
+
+  * **Change the node password**.
+  * and declare the hidden service name and public name (if supported) of the node. These value are used in Notification template, for create the direct link for the 
+
 ### Users Overview
+
+This section show the database informations concerning the users, maybe used to verify that all of your users are using the node, or detect anomalies.
+
 ### Tips Overview
+
+This section show the activity of the submission. Their status, context, amount of comments and files. Would help the node admin to understand which kind of activity happen in the node.
+
 
 ## Command Line Options
 ```
