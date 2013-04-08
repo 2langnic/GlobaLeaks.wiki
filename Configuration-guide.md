@@ -1,4 +1,4 @@
-This document show all the sequences, procedures and actions that the node admin admin must follow in order to have a successfully installed globaleaks node.
+This document show all the sequences, procedures and actions that the node admin admin must follow in order to have a successfully installed globaleaks node. GlobaLeaks is on **alpha release, therefore your feedback, expectation or supports is welcomed**
 
 ## Starting GlobaLeaks
 ```
@@ -20,9 +20,49 @@ Once logged you will see a screenshot like this:
 The menu on the left represents the administative subsections.
 
 ### Content Settings
+
+Its the main GlobaLeaks configuration, the information put on this interface impact directly with the presentation of the pages (title, description, subtitle, logo). This interface can be expanded based on how the adopters ask to us to enhance appearance flexibility.
+
 ### Receivers Configuration
+
+Here an user can be registered, deleted, configured. The essential elements in this alpha release are:
+
+  * name (would be show publicly by the node)
+  * username (a working email address usable by the admin, to receive notification)
+  * password (choosen by the admin and communicated to the receiver)
+
+Optionally the Admin can setup an image portrait for the user.
+
 ### Contexts Configuration
+
+The contexts are the core of the submission mechanism in GlobaLeaks. A *Context describe* a Contextualized kind of material that shall be submitted by the Whistleblower. A Context is something like "Corruption in GreyHawk" or "Whistleblowers of Public Company Water&Gas". A Context is composed by:
+
+  * a Name (can't exist contexts with the same name) used to recognize the Context.
+  * a Description (some lines able to make clear which kind of documents are expected, which kind of behaviours are under attention and, if available, some example of good whistleblows). **The goal of the description is to avoid to overload the job of the receivers**, you need to ask yourself, when planning a context: "Am I able to describe what's I want to obtain with clear words ?" If the answer is not, please plan your context better, because the man-time of the receivers is limited and has not to be wasted with every useless stuff that anonymous whistleblowers can supply.
+  * the **submission fields** is the sequence of boxes that a whistleblower may or has to fill in order to complete the submission. The details requested in these fields helps in make to a whistleblower clear if the submission attemped fit in fact with the receivers are expecting for.
+
 ### Mail Configuration
+
+Mail is  configuration to permit your node to send email to the Receivers (they receive a notification every time a new submission is present to one of them).
+
+To configure an email system, the admin has to fill:
+
+   * SMTP server address (It need to supports SMTP/TLS connection), and SMTP server port
+   * username/password concerning you email address account on the SMTP server
+
+Optionally can be modified the Notification Template. They are text with variables like:
+
+    Hi, in %NodeName%, in %ContextName%
+
+    You (%ReceiverName%) had received in %EventTime%, a Tip!
+    1) %TipTorURL%
+    2) %TipT2WURL%
+
+    Best Regards,
+    Your GlobaLeaks node.
+
+
+
 ### Advanced Configuration
 
 ### Users Overview
