@@ -1,4 +1,7 @@
-This document show all the sequences, procedures and actions that the node admin admin must follow in order to have a successfully installed globaleaks node. GlobaLeaks is on **alpha release, therefore your feedback, expectation or supports is welcomed**
+This document shows all the sequences, procedures and actions that the node
+admin must follow in order to complete a successful globaleaks installation.
+This version of GlobaLeaks (0.2) is currently released as **alpha quality**
+software, therefore your feedback, expectations and support is encouraged.
 
 ## Starting GlobaLeaks
 ```
@@ -10,47 +13,82 @@ This document show all the sequences, procedures and actions that the node admin
 http://127.0.0.1:8082/login
 ```
 
-Defaults credentials to log on are:
-login: admin
-password: globaleaks
+Defaults credentials to log in are:
 
-Once logged you will see a screenshot like this:
-![Once logon screenshot](http://www.delirandom.net/__files/globaleaks/once-logon.png)
+**login**: admin
+**password**: globaleaks
 
-The menu on the left represents the administative subsections.
+Once logged in will be presented with the following screen:
+![Logged in screenshot XXX move to github or https hosted site](http://www.delirandom.net/__files/globaleaks/once-logon.png)
+
+The menu on the left represents the administrative subsections.
 
 ### Content Settings
 
-Its the main GlobaLeaks configuration, the information put on this interface impact directly with the presentation of the pages (title, description, subtitle, logo). This interface can be expanded based on how the adopters ask to us to enhance appearance flexibility.
+This is the main GlobaLeaks configuration, the information that is put in this
+interface will impact directly the presentation of the pages (title,
+description, subtitle, logo).
 
-### Receivers Configuration
+Note: we are very open to expanding this interface with your need. So don't
+hesitate to ask for some extra customization :).
 
-Here an user can be registered, deleted, configured. The essential elements in this alpha release are:
+### Receiver Configuration
 
-  * name (would be show publicly by the node)
-  * username (a working email address usable by the admin, to receive notification)
-  * password (choosen by the admin and communicated to the receiver)
+Here a receiver can be registered, deleted, configured. The essential elements in
+this alpha release are:
 
-Optionally the Admin can setup an image portrait for the user.
+  * name: will be shown publicly by the node
+  * username: a working email address that can be used by the receiver to
+    receive notification. This will also be used by the receiver as a username
+    for logging in.
+
+  * password: choosen by the admin and communicated to the receiver. The
+    receiver will then be able to change their password by logging in.
+
+  * profile picture: (optional) the profile picture for the receiver. This is
+    currently only configurable by the node administrator.
 
 ### Contexts Configuration
 
-The contexts are the core of the submission mechanism in GlobaLeaks. A *Context describe* a Contextualized kind of material that shall be submitted by the Whistleblower. A Context is something like "Corruption in GreyHawk" or "Whistleblowers of Public Company Water&Gas". A Context is composed by:
+The contexts are central to the GlobaLeaks submission mechanism. A *Context*
+identifies the topic of the whistleblowers submission. Examples of a context
+could be "Corruption in GreyHawk" or "Whistleblowers of Public Company
+Water&Gas".
 
-  * a Name (can't exist contexts with the same name) used to recognize the Context.
-  * a Description (some lines able to make clear which kind of documents are expected, which kind of behaviours are under attention and, if available, some example of good whistleblows). **The goal of the description is to avoid to overload the job of the receivers**, you need to ask yourself, when planning a context: "Am I able to describe what's I want to obtain with clear words ?" If the answer is not, please plan your context better, because the man-time of the receivers is limited and has not to be wasted with every useless stuff that anonymous whistleblowers can supply.
-  * the **submission fields** is the sequence of boxes that a whistleblower may or has to fill in order to complete the submission. The details requested in these fields helps in make to a whistleblower clear if the submission attemped fit in fact with the receivers are expecting for.
+A Context is composed by:
+
+  * a name: this is used to identify and recognize the context in question.
+    Note: there can't be two contexts with the same name
+
+  * a description: this describes under which circumstances the whistleblower
+    should select this context, what documents are to be expected from a
+    submission to such context. The goal of the description is to avoid
+    overloading receivers of such context with information that is not related
+    to the context in question.
+    You should do your best to describe what you expect to obtain in clear
+    words. This is very important as it helps reduce the workload placed on
+    receivers.
+
+  * submission fields: is the form to be presented to the whistleblower and
+    that they are reuqired to complete in order to complete a submission.
+    These fields help the receiver get answers to common questions they wish to
+    obtain from whistleblowers. It also assists the whistleblower in
+    understanding if the context they have selected is indeed the right one for
+    their submission.
 
 ### Mail Configuration
 
-Mail is  configuration to permit your node to send email to the Receivers (they receive a notification every time a new submission is present to one of them).
+A mail server is required to allow your node to send emails to receivers.
+Receivers will get a notification every time a new submission is created on the
+node.
 
-To configure an email system, the admin has to fill:
+To configure an email system, the admin has to fill in:
 
-   * SMTP server address (It need to supports SMTP/TLS connection), and SMTP server port
-   * username/password concerning you email address account on the SMTP server
+  * SMTP server address (It need to supports SMTP/TLS connection), and an SMTP server port.
+  * a username/password pair that will work with the above SMTP server.
 
-Optionally can be modified the Notification Template. They are text with variables like:
+Optionally the admin may modify the Notification Template. Such template includes variables.
+Here is an example template:
 
     Hi, in %NodeName%, in %ContextName%
 
@@ -61,25 +99,29 @@ Optionally can be modified the Notification Template. They are text with variabl
     Best Regards,
     Your GlobaLeaks node.
 
-And this kind of template, would produce an email like that:
+This template will produce an email like the following:
 
-![Notification Received](http://www.delirandom.net/__files/globaleaks/NotificationReceived.png)
+![Notification Received XXX move to https hosted site or gh](http://www.delirandom.net/__files/globaleaks/NotificationReceived.png)
 
 ### Advanced Configuration
 
-This entry permit the admin to:
+This allows the admin to:
 
   * **Change the node password**.
-  * and declare the hidden service name and public name (if supported) of the node. These value are used in Notification template, for create the direct link for the 
+  * Declare the hidden service name and public name (if supported) of the
+    node. These value are used in Notification template, for create the direct
+    link for the tip.
 
 ### Users Overview
 
-This section show the database informations concerning the users, maybe used to verify that all of your users are using the node, or detect anomalies.
+This section shows the database informations concerning the users, maybe used to
+verify that all of your users are using the node, or detect anomalies.
 
 ### Tips Overview
 
-This section show the activity of the submission. Their status, context, amount of comments and files. Would help the node admin to understand which kind of activity happen in the node.
-
+This section shows the activity of the submission. Their status, context, amount
+of comments and files. This helps the node admin understand which kind of
+activity is happening on the node.
 
 ## Command Line Options
 ```
