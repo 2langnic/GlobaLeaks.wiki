@@ -22,6 +22,12 @@ $ source glenv/bin/activate
 $ export PYTHONPATH=`pwd`
 ```
 
+==== Automatic Script for Secure Globaleaks Deployment ====
+
+Actually we are also deploying and testing an automatic script to allow secure GlobaLeaks deployment in automatic fashion. Users feedback is welcome.
+
+Included in GlobaLeaks main tree, the script can be download at https://raw.github.com/globaleaks/GlobaLeaks/master/install.sh
+
 ==== Start GlobaLeaks ====
 
 ```
@@ -52,6 +58,8 @@ Starting GlobaLeaks
 ==== Install Debian/Ubuntu init.d script ====
 
 With Globlaekas is provided a Debian/Ubuntu init.d script that automagically permits to start/stop/restart it.
+
+Included in GlobaLeaks main tree, the script can be download at https://raw.github.com/globaleaks/GlobaLeaks/master/contrib/debian/globaleaks.init
 
 For its configuration please refer to the following guidelines: [[Linux Init Script]]
 
