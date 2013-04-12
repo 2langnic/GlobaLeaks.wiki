@@ -1,2 +1,4 @@
-* This is an header in _Header.md
+[LuaBlog](/luablog/)
+====================
+[page](/luablog/page)
 
