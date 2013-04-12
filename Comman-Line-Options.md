@@ -46,7 +46,11 @@ Options:
   --start-clean
 
   -k KILL                     send specified signal to the current twisted.pid process (if exists)
-  --kill=KILL 
+  --kill=KILL
+
+  -v                          show the version of the software
+  --version
+
 ```
 ## Command Line Options (Default Settings)
 ```
@@ -59,10 +63,10 @@ Options:
   -p PORT                     8082
   --port=PORT
 
-  -l LOGLEVEL,                -1
+  -l LOGLEVEL,                NONE
   --loglevel=LOGLEVEL
 
-  -i IO                       CRITICAL
+  -i IO                       -1
   --io=IO
 
   -a HOST_LIST                127.0.0.1,localhost
