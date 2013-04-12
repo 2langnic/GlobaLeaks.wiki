@@ -3,9 +3,7 @@
 # GlobaLeaks Setup guide
 Below you can find the documentation for the setup of a GlobaLeaks Whistleblowing Site.
 
- * Securely Setup Globaleaks
-  * [[Linux]] Ubuntu 12.04 LTS Howto on technical installation and setup
-  * [[Linux Init Script]] and its configuration
+ * [[Installation Guide]] on how securely setup Globaleaks
  * [[Configuration Guide]] on how to configure GlobaLeaks
  * [[Troubleshooting Guide]] on how to debug GlobaLeaks if something doesn't work
  * [[Customization Guide]] on how to customize GlobaLeaks's interfaces to adjust for your whistleblowing site
