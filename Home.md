@@ -44,4 +44,4 @@ In this project is used a wide varieties of third party free software technologi
 
 ## GlobaLeaks Release 
 
-[[Release Procedure]] on how to prepare and release a globaleaks version
+ * [[Release Procedure]] on how to prepare and release a globaleaks version
