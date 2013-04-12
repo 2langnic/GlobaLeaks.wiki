@@ -1,6 +1,2 @@
-[[_TOC_]]
-
-[LuaBlog](/luablog/)
-====================
-[page](/luablog/page)
+* This is a _Header.md file
 
