@@ -129,3 +129,7 @@ verify that all of your users are using the node, or detect anomalies.
 This section shows the activity of the submission. Their status, context, amount
 of comments and files. This helps the node admin understand which kind of
 activity is happening on the node.
+
+### Command Line Options
+
+A full list and description of GlobaLeaks command line options can be found at: [[Comman-Line-Options]]
