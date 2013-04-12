@@ -9,35 +9,28 @@ Below you can find the documentation for the setup of a GlobaLeaks Whistleblowin
  * [[Architecture]] - Overall description of Technical architecture
 
 
-## GlobaLeaks development
-In the next sections you can find details and information on getting started with GlobaLeaks Development.
-
+## Software Development
 GlobaLeaks 0.2 development is split into two repositories: [GLClient](https://github.com/globaleaks/GLClient.git) and
 [GLBackend](https://github.com/globaleaks/GLBackend.git).
 
 The first thing to look at in order to understand the jargon used across the
 project is the [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
-
 Then to get a birdseye view of what to expect from the GlobaLeaks internals the
 [API Specifcation](https://github.com/globaleaks/GlobaLeaks/wiki/API-Specification)
-
 To get a deeper understanding of GlobaLeaks you should read the
 [Architecture Document](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture), for a general understanding of the project, you can read the [Project Plan](http://globaleaks.org/ProjectPlan.pdf)(.pdf)
 
 ### GLobaLeaks Backend
-
  * [GLBackend documentation wiki](https://github.com/globaleaks/GLBackend/wiki)
    * [Setting up a development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
    * [Code structure](https://github.com/globaleaks/GLBackend/wiki/Code-structure)
    * [Code styling guidelines](https://github.com/globaleaks/GLBackend/wiki/Code-styling-guidelines)
 
 ### GLobaleaks Client
-
  * [GLClient documentation wiki](https://github.com/globaleaks/GLClient/wiki)
    * [Setting up a development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment)
    * [Code structure](https://github.com/globaleaks/GLClient/wiki/Code-structure)
    * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
 
 ### GlobaLeaks Release 
-
- * [[Release Procedure]] on how to prepare and release a globaleaks version
+ * [Release Procedure] on how to prepare and release a globaleaks version
