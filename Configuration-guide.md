@@ -3,10 +3,15 @@ admin must follow in order to complete a successful globaleaks installation.
 This version of GlobaLeaks (0.2) is currently released as **alpha quality**
 software, therefore your feedback, expectations and support is encouraged.
 
-## Starting GlobaLeaks
-```
-./bin/globaleaks
-```
+## Quick configuration GlobaLeaks
+
+### Create your first context
+
+### Create your first receiver
+
+### Configure email
+
+### Test submission
 
 ## Node Administration via Web interface
 ```
