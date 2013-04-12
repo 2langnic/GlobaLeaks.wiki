@@ -1,6 +1,5 @@
-# GlobaLeaks Documentation
 
-# Setup guide
+## Setup guide
 Below you can find the documentation for the setup of a GlobaLeaks Whistleblowing Site.
 
  * [[Installation Guide]] on how securely setup Globaleaks
@@ -10,7 +9,7 @@ Below you can find the documentation for the setup of a GlobaLeaks Whistleblowin
  * [[Architecture]] - Overall description of Technical architecture
 
 
-# GlobaLeaks development
+## GlobaLeaks development
 In the next sections you can find details and information on getting started with GlobaLeaks Development.
 
 GlobaLeaks 0.2 development is split into two repositories: [GLClient](https://github.com/globaleaks/GLClient.git) and
