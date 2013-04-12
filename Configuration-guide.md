@@ -3,6 +3,8 @@ admin must follow in order to complete a successful globaleaks installation.
 This version of GlobaLeaks (0.2) is currently released as **alpha quality**
 software, therefore your feedback, expectations and support is encouraged.
 
+## First step: change your admin password
+
 ## Quick configuration GlobaLeaks
 
 ### Create your first context
