@@ -1,6 +1,6 @@
 # GlobaLeaks Documentation
 
-# GlobaLeaks Setup guide
+# Setup guide
 Below you can find the documentation for the setup of a GlobaLeaks Whistleblowing Site.
 
  * [[Installation Guide]] on how securely setup Globaleaks
@@ -9,7 +9,8 @@ Below you can find the documentation for the setup of a GlobaLeaks Whistleblowin
  * [[Customization Guide]] on how to customize GlobaLeaks's interfaces to adjust for your whistleblowing site
  * [[Architecture]] - Overall description of Technical architecture
 
-# Getting Started with GlobaLeaks development
+
+# GlobaLeaks development
 In the next sections you can find details and information on getting started with GlobaLeaks Development.
 
 GlobaLeaks 0.2 development is split into two repositories: [GLClient](https://github.com/globaleaks/GLClient.git) and
@@ -26,20 +27,20 @@ To get a deeper understanding of GlobaLeaks you should read the
 
 In this project is used a wide varieties of third party free software technologies; reasons of their choose can be found in section [[Technology selection]].
 
-## GLBackend
+### GLobaLeaks Backend
 
  * [GLBackend documentation wiki](https://github.com/globaleaks/GLBackend/wiki)
    * [Setting up a development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
    * [Code structure](https://github.com/globaleaks/GLBackend/wiki/Code-structure)
    * [Code styling guidelines](https://github.com/globaleaks/GLBackend/wiki/Code-styling-guidelines)
 
-## GLClient
+### GLobaleaks Client
 
  * [GLClient documentation wiki](https://github.com/globaleaks/GLClient/wiki)
    * [Setting up a development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment)
    * [Code structure](https://github.com/globaleaks/GLClient/wiki/Code-structure)
    * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
 
-## GlobaLeaks Release 
+### GlobaLeaks Release 
 
  * [[Release Procedure]] on how to prepare and release a globaleaks version
