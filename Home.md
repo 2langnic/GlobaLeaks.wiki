@@ -10,7 +10,7 @@ Below you can find the documentation for the setup of a GlobaLeaks Whistleblowin
  * [[Troubleshooting Guide]] on how to debug GlobaLeaks if something doesn't work
  * [[Customization Guide]] on how to customize GlobaLeaks's interfaces to adjust for your whistleblowing site
  * [[Architecture]] - Overall description of Technical architecture
- 
+
 # Getting Started with GlobaLeaks development
 In the next sections you can find details and information on getting started with GlobaLeaks Development.
 
@@ -44,4 +44,4 @@ In this project is used a wide varieties of third party free software technologi
 
 ## GlobaLeaks Release 
 
-TODO: 
+[[Release Procedure]] on how to prepare and release a globaleaks version
