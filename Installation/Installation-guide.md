@@ -2,15 +2,15 @@ The following guidelines show how to install and run a GlobaLeaks on a Linux sys
 
 this guide has been tested on Linux Ubuntu 12.04
 
-=== Install Python and Git ===
+# Install Python and Git
 
 <code>apt-get install python-setuptools python-pip git-core libjpeg-dev python-dev</code>
 
-=== Install and Run Globaleaks Platform ===
+# Install and Run Globaleaks Platform
 To Install and Run Globaleaks you need to:
- - a GlobaLeaks directory must be created;
- - the GlobaLeaks git repository must be cloned;
- - GLBackend debendencies must be installed
+ * a GlobaLeaks directory must be created;
+ * the GlobaLeaks git repository must be cloned;
+ * GLBackend debendencies must be installed
 
 To this aim the following commands can be issued:
 ```
@@ -22,13 +22,13 @@ $ source glenv/bin/activate
 $ export PYTHONPATH=`pwd`
 ```
 
-==== Automatic Script for Secure Globaleaks Deployment ====
+## Automatic Script for Secure Globaleaks Deployment
 
 Actually we are also deploying and testing an automatic script to allow secure GlobaLeaks deployment in automatic fashion. Users feedback is welcome.
 
 Included in GlobaLeaks main tree, the script can be download at https://raw.github.com/globaleaks/GlobaLeaks/master/install.sh
 
-==== Start GlobaLeaks ====
+## Start GlobaLeaks
 
 ```
 cd GlobaLeaks/GLBackend
@@ -55,7 +55,7 @@ Starting GlobaLeaks
 2013-03-19 22:43:43+0100 [-] Visit http://localhost:8082 to interact with me
 ```
 
-==== Install Debian/Ubuntu init.d script ====
+## Install Debian/Ubuntu init.d script
 
 With Globlaekas is provided a Debian/Ubuntu init.d script that automagically permits to start/stop/restart it.
 
@@ -63,7 +63,7 @@ Included in GlobaLeaks main tree, the script can be download at https://raw.gith
 
 For its configuration please refer to the following guidelines: [[Linux Init Script]]
 
-=== Run GlobaLeaks using a Tor Hidden Service ===
+# Run GlobaLeaks using a Tor Hidden Service
 
 GlobaLeaks interface can be exposed on a Tor Hidden Service (HS).
 
@@ -103,7 +103,7 @@ The GlobaLeaks installation will be then accessible at the following URI:
 http://2rwejhgkn3c2z56g.onion
 ```
 
-=== Access GlobaLeaks Hidden Service through Tor2Web proxy ===
+# Access GlobaLeaks Hidden Service through Tor2Web proxy
 If configured as Hidden Service (HS) Globaleaks will be also accessible through Tor2web at the following URI:
 
 ```
