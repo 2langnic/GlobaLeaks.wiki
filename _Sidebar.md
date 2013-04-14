@@ -1,3 +1,3 @@
-[[_TOC_]]
-* This is a Sidebar in _Sidebar.md
- * This is a way to indent the sidebar
+[GLBackend](https://github.com/globaleaks/GlobaLeaks/wiki/Home#GLBackend)
+
+[GLClient](https://github.com/globaleaks/GlobaLeaks/wiki/Home#GLClient)
