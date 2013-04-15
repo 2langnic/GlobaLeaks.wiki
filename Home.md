@@ -23,7 +23,8 @@ project is the [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary
 Then to get a birdseye view of what to expect from the GlobaLeaks internals the
 [API Specifcation](https://github.com/globaleaks/GlobaLeaks/wiki/API-Specification)
 To get a deeper understanding of GlobaLeaks you should read the
-[Architecture Document](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture), for a general understanding of the project, you can read the [Project Plan](http://globaleaks.org/ProjectPlan.pdf)(.pdf)
+[Architecture Document](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture).
+For a general understanding of the project at large, you can read the [GlobaLeaks Project Plan](https://docs.google.com/document/d/1vJDGwebP8GOavZ6EniAnKeAwBBc6lHkMJ-ux1AHxCc8/pub)
 
 ### GLobaLeaks Backend
  * [GLBackend documentation wiki](https://github.com/globaleaks/GLBackend/wiki)
