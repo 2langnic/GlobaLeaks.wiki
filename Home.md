@@ -1,10 +1,10 @@
 ## GlobaLeaks Software
 
- * [[Changelog]] of GlobaLeaks Software
  * [Guidelines for Whistleblowing Initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) with GlobaLeaks 0.2
  * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks with overall security consideration
  * [Application Security Design and Details](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks
  * [[Architecture]] - Overall description of GlobaLeaks architecture
+ * [[Changelog]] of GlobaLeaks Software
  
 ## Setup guide
 Below you can find the documentation for the setup of a GlobaLeaks Whistleblowing Site.
