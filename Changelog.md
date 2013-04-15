@@ -2,22 +2,19 @@
 
 First release of GlobaLeaks 0.2.
 
-- **Anonymous Whistleblowing**
+- **Whistleblowing**
     - Secure submission of files and form fields
     - Whistleblower can log-in with Submission's Receipt at a later stage to add new material
     - Receivers get notification of new tip available and access them securely
-- **Security**
+    - Multiple Context support to collect Tips on different topic
+    - Multiple and Selectable Receivers to let Whistleblower choose to who submit to
+- **Security and Anonymity**
     - Secure Linux Installation
     - Anonymous publishing communications over Tor Hidden Service with no ability to know Whistleblower's IP
     - Outbound communications anonymized trough Tor
     - Prevent leaks with strict network sandboxing
     - Strict data-retention policy with self-cleaning of submission data at expiry
-    - Privacy enforced logging
-- **Flexibility**
-    - Multiple Context support to collect tip on different topic
-- **Transparency**
-    - Whistleblower and Receivers can see all receiver's activity (access/download of tip)
-    - Whistleblower can send submission to a specific receiver
+    - Privacy enforced logging (no ip address or sensitive data)
 - **Management** 
     - Web Administration interface over Tor Hidden Service
      - Add/Modify/Remove/Assign Multiple Context
@@ -30,3 +27,5 @@ First release of GlobaLeaks 0.2.
 - **Misc**
   - Advanced configurations on settings file
   - Notification of receiver of new tip/comment via email
+  - Whistleblower and Receivers can see all receiver's activity (access/download of tip)
+  - Whistleblower can send submission to a specific receiver
