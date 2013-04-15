@@ -1,1 +1,1 @@
-This is a subdir
+This is sidebar of installation guide

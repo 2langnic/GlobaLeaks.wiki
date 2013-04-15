@@ -1,1 +1,1 @@
-* This is a footer in _Footer.md
+* This is a Global footer in _Footer.md
