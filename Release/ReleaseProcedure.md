@@ -16,13 +16,19 @@ TODO: write here the steps to be done for the release of a new updated version
 ### STEP 1 - Tag Github release
 TODO: Describe how to tag GLC and GLB release
 
-### STEP X - Create updated debian package
+### STEP X - Build GlobaLeaks Package
+cmdline
+
+### STEP X - Publish GlobaLeaks to Pip
+cmdline
+
+### STEP X - Create debian package
 cmdline
 
 ### STEP X - Digitally sign with PGP the package
 cmdline
 
-### STEP X - Publish the file
+### STEP X - Publish the file to deb.globaleaks.org
 cmdline
 
 ### STEP X - Update Changelog
