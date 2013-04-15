@@ -32,4 +32,4 @@ To get a deeper understanding of GlobaLeaks you should read the
    * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
 
 ### GlobaLeaks Release 
- * [[Release Procedure]] on how to prepare and release a globaleaks version
+ * [[ReleaseProcedure]] on how to prepare and release a globaleaks version
