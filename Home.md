@@ -1,8 +1,7 @@
 ## GlobaLeaks Software
 GlobaLeaks is a project aimed at creating a secure and anonymous Whistleblowing platform.
 
-Below you can find t
- * [Guidelines for Whistleblowing Initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) with GlobaLeaks 0.2. 
+You can read our [Guidelines for Whistleblowing Initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) for GlobaLeaks 0.2 adopters. 
  * [[Architecture]] - Overall description of GlobaLeaks architecture
  * [[Changelog]] of GlobaLeaks Software Changes
  
