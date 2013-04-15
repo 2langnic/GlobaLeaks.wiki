@@ -1,6 +1,6 @@
 ## GlobaLeaks Software
 
- * [Guidelines for Whistleblowing Initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) with GlobaLeaks 0.2
+ * [Guidelines for Whistleblowing Initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) with GlobaLeaks 0.2. 
  * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks with overall security consideration
  * [Application Security Design and Details](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks
  * [[Architecture]] - Overall description of GlobaLeaks architecture
