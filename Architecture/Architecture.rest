@@ -164,41 +164,6 @@ the view and download counters are incremented. It is possible to
 interrogate to get a list of views for every Receivers from any
 authenticated Receivers Tip page.
 
-Delete
-------
-A Receiver is able to delete each Tip associated with his profile. This event is notified with a system comment to other Receivers.
-
-Total Delete
-------------
-A Receiver with special privileges may delete a Tip from the Node. This action definitely deletes the submitted material, and after that, access to that data is no longer possible.
-
-Pertinence
-----------
-A Receiver may express a positive or negative vote of pertinence about a Tip. This vote does not represent the subjective like/dislike of the Tip content. 
-
-Escalation
-----------
-An escalation is an event that happens when a Tip has received enough positive pertinence votes.
-
-Escalation Threshold
---------------------
-When the Tip receives a certain amount of positive votes, it may escalate and can be forwarded to a second group of Receivers that have not received the Tip before the first-group verification.
-
-Plugins
-=======
-All the modules that are present in the code base of GLBackend need to be enabled by the
-administrator and may require some detailed configuration.
-
-Modules are self contained operations and they provide extension of basic GLBackend operations.
-Some default modules are provided in the base configuration.
-
-The Modules described below cover the four section of GLBackend that require more different
-supports in different whistleblowing environment. They are: Notification and Delivery,
-and FileFilter.
-
-Every module may require some specific setting to run properly, and may be provided by the
-NodeAdmin (and by a Receiver in rare cases). Modules have a series of fields that
-would be printed in the appropriate page to be configured before their activation.
 
 SystemSetting
 -------------
@@ -217,32 +182,8 @@ Notification is the procedure of notifying a Receiver that a new Tip is availabl
 The update of the Tip status may also be notified (new comment, new folder, tip soon to expire,
 etc).
 Notification by default is an email sent by GLBackend, so to support this, the node
-administrator need to configure a SMTP server in the notification module.
+administrator need to configure a SMTP server with a username and password in the notification module.
 Every notification module may support different communication systems.
-
-<REVIEW>This method used to notify a receiver that a resource associated to him/her, is happen</REVIEW>. A new Tip, a new file uploaded in an opened Tip, or a new comment in a Tip. Every receiver has one notification method configurable for every context (or simply, can keep the same notification settings for all the context subscribed). Examples are Encrypted E-Mail, Twitter, GSM text message notification.
-
-Notification plugins enabled by the administrator create a list of SystemSettings. Example: the email server, password, and maximum amount of emails per day.
-
-Notification plugins also define which kind of fields are expected by the ReceiverSetting.
-In example: the public GPG key, if the receiver is requesting for encrypted notification.
-
-
-Delivery
---------
-
-Delivery is the procedure, operated by the Node, of shipping the Tips, Fields, and Attached Files to Receivers. The default delivery is the "local delivery", which means that the system generates Tips (one for each receiver) and then notifies the Tip to each respective Receiver.
-
-Additional Delivery method can be configured by enabling different plugins. E.g., remote copy of the cleartext files, or remote copy of encrypted files.
-
-<REVIEW>A Plugin can permit to Receiver to have the Tip remotely delivered. This mean that the Tip is not generated locally and that way the Receiver the data is not stored on the Node for further acces by the receiver.</REVIEW> Example of additional Delivery modules that could be implemented are submission forward to another GLBackend, submission forward to a ticketing system, or submission forward to a Wordpress system.
-
-As decribed for Notification, Delivery implements different degrees of configuration too: Admin configure the SystemSetting, and Receiver configure the ReceiverSetting.
-
-FileFilter
-----------
-FileFilter is a layer of filtering performed by the Node when a file is attached by the Whisleblower to the submission. Filters are implemented by means of Plugins and permit various analysis (e.g., antivirus check, content-type validation). The output of this Layer is just a True/False response (that acts as Accept or Reject action) and does not perform any other activity on the files. This layer is configured (enabled / disabled) by the NodeAdmin.
-
 
 GLClient
 ========
@@ -252,7 +193,3 @@ The main UI will be developed in JavaScript and it will allow for Whistleblowing
 The client automatically handles mandatory Fields checking and submission, acting as interface between the User and the Node.
 
 Localized texts are provided by the Node and the language is then selected in the client side.
-
-Application Packaging
-=====================
-Application Packaging would be provided by the Tor project, sponsored by Google Summer Of Code, called APAF (Anonymous Python Application Framework): https://github.com/globaleaks/APAF
