@@ -19,7 +19,7 @@ First release of GlobaLeaks 0.2.
     - Whistleblower and Receivers can see all receiver's activity (access/download of tip)
     - Whistleblower can send submission to a specific receiver
 - **Management** 
-    - **Web Administration interface** over Tor Hidden Service
+    - Web Administration interface over Tor Hidden Service
      - Add/Modify/Remove/Assign Multiple Context
      - Add/Modify/Remove Multiple Receiver
      - Configure Tor Hidden Service
@@ -27,5 +27,6 @@ First release of GlobaLeaks 0.2.
      - Tip Overview to view how a tip behave
      - Configure email account to be used for notification
      - Customize email notification templates
+- **Misc**
   - Advanced configurations on settings file
-
+  - Notification of receiver of new tip/comment via email
