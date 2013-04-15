@@ -1,9 +1,11 @@
-## GlobaLeaks
-Welcome to the GlobaLeaks Project's wiki
+## GlobaLeaks Software
 
  * [[Features]] overview of GlobaLeaks
  * [[Changelog]] of GlobaLeaks
-
+ * [[Architecture]] - Overall description of Technical architecture
+ * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks with overall security consideration
+ * [Application Security Design and Details](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks
+ 
 ## Setup guide
 Below you can find the documentation for the setup of a GlobaLeaks Whistleblowing Site.
 
@@ -11,7 +13,6 @@ Below you can find the documentation for the setup of a GlobaLeaks Whistleblowin
  * [[Configuration Guide]] on how to configure GlobaLeaks
  * [[Troubleshooting Guide]] on how to debug GlobaLeaks if something doesn't work
  * [[Customization Guide]] on how to customize GlobaLeaks's interfaces to adjust for your whistleblowing site
- * [[Architecture]] - Overall description of Technical architecture
 
 ## Software Development
 GlobaLeaks 0.2 development is split into two repositories: [GLClient](https://github.com/globaleaks/GLClient.git) and
