@@ -1,18 +1,21 @@
 ## GlobaLeaks Software
 
  * [Guidelines for Whistleblowing Initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) with GlobaLeaks 0.2. 
- * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks with overall security consideration
- * [Application Security Design and Details](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks
  * [[Architecture]] - Overall description of GlobaLeaks architecture
  * [[Changelog]] of GlobaLeaks Software
  
 ## Setup guide
-Below you can find the documentation for the setup of a GlobaLeaks Whistleblowing Site.
-
+Below you can find the technical and operational documentation for the setup of a GlobaLeaks Whistleblowing Site by a Linux person.
+ * [[Technical Requirements]] to setup GlobaLeaks
  * [[Installation Guide]] on how securely setup Globaleaks
  * [[Configuration Guide]] on how to configure GlobaLeaks
  * [[Troubleshooting Guide]] on how to debug GlobaLeaks if something doesn't work
  * [[Customization Guide]] on how to customize GlobaLeaks's interfaces to adjust for your whistleblowing site
+
+## Security
+Below you can find the documents relevant to the GlobaLeaks security and anonymity protection
+ * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks with overall security consideration
+ * [Application Security Design and Details](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks
 
 ## Software Development
 GlobaLeaks 0.2 development is split into two repositories: [GLClient](https://github.com/globaleaks/GLClient.git) and
