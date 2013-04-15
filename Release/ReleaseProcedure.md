@@ -1,11 +1,8 @@
-This is the release procedure 
+# Release procedure
+
+This is the procedure to release a software version
 
 Reference Ticket: https://github.com/globaleaks/GlobaLeaks/issues/95
-
-Notes for release procedure
-
-## How it works
-TODO: Write here a description on how we maintain the released files
 
 ## Security consideration
 TODO: write here security consideration about release process
