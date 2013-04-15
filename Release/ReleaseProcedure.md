@@ -22,5 +22,5 @@ cmdline
 ### STEP 3 - do this
 cmdline
 
-### STEP 4 - do this
-
+### STEP X - Update Changelog
+You should update the [[Changelog]] file with a description of all the changes of the software
