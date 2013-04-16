@@ -5,6 +5,13 @@ software, therefore your feedback, expectations and support is encouraged.
 
 ## First step: change your admin password
 
+### Adjust advanced settings
+
+#### Error Reporting Email
+Change error reporting email from GlobaLeaks Project default email to your own.
+
+TODO: List here all the advanced settings
+
 ## Quick configuration GlobaLeaks
 
 ### Create your first context
