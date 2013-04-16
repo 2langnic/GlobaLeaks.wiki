@@ -5,6 +5,54 @@ Before starting installing be sure to have read and satisfied the [[Technical Re
 
 NOTICE OF 16 APRIL 2013: THIS GUIDE IS OUTDATED AND IS GOING TO BE REWORKED (Delivery to be done with Debian Package in progress)
 
+### STEP X - Install Tor
+You must install Tor to properly expose GlobaLeaks as a Tor Hidden Service (HS)
+
+To install it read the procedure for [Tor Debian](https://www.torproject.org/docs/debian) installation howto or shortly (replacing DISTRIBUTION with your Debian distribution):
+
+```
+echo "deb http://deb.torproject.org/torproject.org <DISTRIBUTION> main" >> /etc/apt/sources.list
+gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x886DDD89
+gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
+apt-get update
+apt-get install tor tor-geoipdb
+update-rc.d tor defaults # Set tor to automatically start on-boot
+```
+
+### STEP X - Configure Tor
+You must configure Tor to make GlobaLeaks working properly
+
+Add configuration to support our Network Sandboxing configuration:
+```
+wget -O /tmp/torrc https://github.com/globaleaks/GLBackend/raw/master/staticdata/torrc
+cat /tmp/torrc >> /etc/tor/torrc
+```
+
+### STEP X - Create Your Tor Hidden Service
+To configure Tor HS you must:
+* Add to /etc/tor/torrc two additional configuration line 
+```
+echo "HiddenServiceDir TODO:Replace-with-default-datadir/" >> /etc/tor/torrc
+echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
+```
+* Restart Tor
+```
+/etc/init.d/tor restart
+```
+* Read a file containing your Tor HS hostname (that's a Tor generated files upon restart)
+```
+cat TODO:Replace-with-default-datadir/hostname
+2rwejhgkn3c2z56g.onion
+```
+*Write it down your Tor Hidden Service hostname*, as you will need to configure it on GlobaLeaks software.
+
+### STEP X - Start configuring globaleaks
+
+Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
+
+===================
+FROM BELOW IS THE OLD INSTALLATION PROCEDURE
+
 ## Install Python and Git
 
 <code>apt-get install python-setuptools python-pip git-core libjpeg-dev python-dev</code>
@@ -66,48 +114,3 @@ Included in GlobaLeaks main tree, the script can be download at https://raw.gith
 
 For its configuration please refer to the following guidelines: [[Linux Init Script]]
 
-
-### STEP X - Install Tor
-You must install Tor to properly expose GlobaLeaks as a Tor Hidden Service (HS)
-
-To install it read the procedure for [Tor Debian](https://www.torproject.org/docs/debian) installation howto or shortly (replacing DISTRIBUTION with your Debian distribution):
-
-```
-echo "deb http://deb.torproject.org/torproject.org <DISTRIBUTION> main" >> /etc/apt/sources.list
-gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x886DDD89
-gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
-apt-get update
-apt-get install tor tor-geoipdb
-update-rc.d tor defaults # Set tor to automatically start on-boot
-```
-
-### STEP X - Configure Tor
-You must configure Tor to make GlobaLeaks working properly
-
-Add configuration to support our Network Sandboxing configuration:
-```
-wget -O /tmp/torrc https://github.com/globaleaks/GLBackend/raw/master/staticdata/torrc
-cat /tmp/torrc >> /etc/tor/torrc
-```
-
-### STEP X - Create Your Tor Hidden Service
-To configure Tor HS you must:
-* Add to /etc/tor/torrc two additional configuration line 
-```
-echo "HiddenServiceDir TODO:Replace-with-default-datadir/" >> /etc/tor/torrc
-echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
-```
-* Restart Tor
-```
-/etc/init.d/tor restart
-```
-* Read a file containing your Tor HS hostname (that's a Tor generated files upon restart)
-```
-cat TODO:Replace-with-default-datadir/hostname
-2rwejhgkn3c2z56g.onion
-```
-*Write it down your Tor Hidden Service hostname*, as you will need to configure it on GlobaLeaks software.
-
-### STEP X - Start configuring globaleaks
-
-Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
