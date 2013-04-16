@@ -43,16 +43,17 @@ TODO: Replace the command below with filesystem and remove the one above
 cat /tmp/torrc >> /etc/tor/torrc
 ```
 This step will enable Tor listening on:
-* 9050/tcp for Socks (where globaleaks will use Socks Client to anonymize connections)
-* 9040/tcp for TransPort (where iptables's driven network sandbox will redirect all possible connection leaks of globaleaks)
-* 5353/udp for DNS query (where iptables's driven network sandbox will redirect all dns query of globaleaks)
+* **9050/tcp** for Socks (where globaleaks will use Socks Client to anonymize connections)
+* **9040/tcp** for TransPort (where iptables's driven network sandbox will redirect all possible connection leaks of globaleaks)
+* **5353/udp** for DNS query (where iptables's driven network sandbox will redirect all dns query of globaleaks)
  
 ### STEP X - Create Your Tor Hidden Service
 To configure Tor HS you must:
 * Add to /etc/tor/torrc two additional configuration line 
 ```
-echo "HiddenServiceDir TODO:Replace-with-default-datadir/" >> /etc/tor/torrc
+echo "HiddenServiceDir /var/globaleaks/torhs/" >> /etc/tor/torrc
 echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
+chgrp TODO
 ```
 * Restart Tor
 ```
@@ -60,7 +61,7 @@ echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
 ```
 * Read a file containing your Tor HS hostname (that's a Tor generated files upon restart)
 ```
-cat TODO:Replace-with-default-datadir/hostname
+cat /var/globaleaks/torhs/hostname
 2rwejhgkn3c2z56g.onion
 ```
 *Write it down your Tor Hidden Service hostname, as you will need to configure it on GlobaLeaks software*.
