@@ -85,6 +85,8 @@ You can modify error reporting as documented on [Troubleshooting guide](https://
 
 ## Command Line Options
 
+GlobaLeaks can be started with many different settings, several useful for debugging while others useful to override particular way of using it.
+
 ### Options
 Below all the Command Line Options to start globaleaks
 
