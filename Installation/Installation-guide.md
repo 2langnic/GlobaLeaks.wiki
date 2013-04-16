@@ -2,19 +2,6 @@ The following guidelines show how to install and run a GlobaLeaks on a Linux sys
 
 Before starting installing be sure to have read and satisfied the [[Technical Requirements]] .
 
-### STEP X - Install GlobaLeaks
-Now you are going to install globaleaks, all of the operations must be run as root.
-
-To install it follow the procedure below:
-```
-echo "deb http://deb.globaleaks.org/ unstable/" >> /etc/apt/sources.list
-gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x24045008
-gpg --export gpg --export B353922AE4457748559E777832E6792624045008 | sudo apt-key add -
-apt-get update
-apt-get install globaleaks
-update-rc.d globaleaks defaults # Set globaleaks to automatically start on-boot
-```
-
 ### STEP X - Install Tor
 You must install Tor to properly expose GlobaLeaks as a Tor Hidden Service (HS)
 
@@ -25,8 +12,23 @@ echo "deb http://deb.torproject.org/torproject.org <DISTRIBUTION> main" >> /etc/
 gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x886DDD89
 gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
 apt-get update
-apt-get install tor tor-geoipdb
+apt-get install tor tor-geoipdb torsocks
 update-rc.d tor defaults # Set tor to automatically start on-boot
+```
+
+### STEP X - Install GlobaLeaks
+Now you are going to install globaleaks, all of the operations must be run as root.
+
+The installation procedure is anonymized trough Tor.
+
+To install it follow the procedure below:
+```
+echo "deb http://deb.globaleaks.org/ unstable/" >> /etc/apt/sources.list
+torsocks gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x24045008
+torsocks gpg --export gpg --export B353922AE4457748559E777832E6792624045008 | sudo apt-key add -
+torsocks apt-get update
+torsocks apt-get install globaleaks
+update-rc.d globaleaks defaults # Set globaleaks to automatically start on-boot
 ```
 
 ### STEP X - Configure Tor
@@ -35,9 +37,9 @@ You must configure Tor to make GlobaLeaks working properly
 Add configuration to support our Network Sandboxing configuration:
 ```
 wget -O /tmp/torrc https://github.com/globaleaks/GLBackend/raw/master/staticdata/torrc
+TODO: Replace the command below with filesystem and remove the one above 
 cat /tmp/torrc >> /etc/tor/torrc
 ```
-
 ### STEP X - Create Your Tor Hidden Service
 To configure Tor HS you must:
 * Add to /etc/tor/torrc two additional configuration line 
@@ -57,10 +59,14 @@ cat TODO:Replace-with-default-datadir/hostname
 *Write it down your Tor Hidden Service hostname, as you will need to configure it on GlobaLeaks software*.
 
 ### STEP X - Start globaleaks
-Now start globaleaks and check in the output that the application is starting properly
+Now start globaleaks and check in the output that the application is starting properly.
 ```
 /etc/init.d/globaleaks start
 ```
+
+Please note that starting up globaleaks, will enforce with iptables:
+* network sandboxing for user "globaleaks" to 
+* firewall rules for listening port of globaleaks 8082/tcp
 
 ### STEP X - Start configuring globaleaks
 Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
