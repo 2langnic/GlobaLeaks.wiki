@@ -112,3 +112,8 @@ If configured as Hidden Service (HS) Globaleaks will be also accessible through 
 ```
 https://2rwejhgkn3c2z56g.tor2web.org
 ```
+
+
+## STEP X - Start configuring globaleaks
+
+Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
