@@ -14,6 +14,7 @@ Below you can find the technical and operational documentation for the setup of 
  * [[Configuration Guide]] on how to configure GlobaLeaks
  * [[Troubleshooting Guide]] on how to debug GlobaLeaks if something doesn't work
  * [[Customization Guide]] on how to customize GlobaLeaks's interfaces to adjust for your whistleblowing site
+ * [[Advanced Configuration]] on how to tweak deeply how globaleaks works (settings.py, commandline, init script)
 
 ## Security
 Below you can find the documents relevant to the GlobaLeaks security and anonymity protection
