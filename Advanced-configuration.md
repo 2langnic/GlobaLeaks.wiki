@@ -74,7 +74,7 @@ Options:
 | --accept-host | 127.0.0.1,localhost      |  
 | --socks-host | 127.0.0.1      |  
 | --socks-port | 9050      |  
-| --disable-tor-socks | TODO:CHECK      |  
+| --disable-tor-socks | False      |  
 | --user | if not specified runs as current user      |  
 | --group | if not specified runs as current user      |  
 | --working-path | TODO      |  
