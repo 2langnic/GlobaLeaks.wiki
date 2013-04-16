@@ -20,13 +20,17 @@ First release of GlobaLeaks 0.2.
      - Add/Modify/Remove/Assign Multiple Context
      - Add/Modify/Remove Multiple Receiver
      - Configure Tor Hidden Service
-     - System Overview
-     - Tip Overview to view how a tip behave
+     - User, System, Tip Overview to check operation status
      - Configure email account to be used for notification
      - Customize email notification templates
 - **Misc**
+  - Distributed as a Debian package (Easier installation / maintenance)
   - Advanced configurations on settings file
   - Notification of receiver of new tip/comment via email
   - Whistleblower and Receivers can see all receiver's activity (access/download of tip)
   - Whistleblower can send submission to a specific receiver
   - Unhanded Stack exception are sent via email to Node Admin (as an automatic error reporting system)
+
+- **Limitations**
+   - Interface is english language only (internationalization is missing)
+   - The maximum file size that can be uploaded is limited by the server RAM size
