@@ -66,53 +66,47 @@ Included in GlobaLeaks main tree, the script can be download at https://raw.gith
 
 For its configuration please refer to the following guidelines: [[Linux Init Script]]
 
-## Run GlobaLeaks using a Tor Hidden Service
 
-GlobaLeaks interface can be exposed on a Tor Hidden Service (HS).
+### STEP X - Install Tor
+You must install Tor to properly expose GlobaLeaks as a Tor Hidden Service (HS)
 
-To install Tor software:
-```
-apt-get install tor
-```
-
-To configure Tor HS you must write a torrc file inside /etc/tor/torrc as following:
-```
-HiddenServiceDir /usr/local/var/lib/globalekshs/
-HiddenServicePort 80 127.0.0.1:8082
-```
-
-Than you will have to start Tor by creating some working dirs and using its init script:
+To install it read the procedure for [Tor Debian](https://www.torproject.org/docs/debian) installation howto or shortly (replacing DISTRIBUTION with your Debian distribution):
 
 ```
-mkdir /usr/local/var/lib/globaleakshs/
-/etc/init.d/tor start
+echo "deb http://deb.torproject.org/torproject.org <DISTRIBUTION> main" >> /etc/apt/sources.list
+gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x886DDD89
+gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
+apt-get update
+apt-get install tor tor-geoipdb
+update-rc.d tor defaults # Set tor to automatically start on-boot
 ```
 
-After executing these command a Tor HS will be instantiated and it's url will be readable running:
+### STEP X - Configure Tor
+You must configure Tor to make GlobaLeaks working properly
 
+Add configuration to support our Network Sandboxing configuration:
 ```
-cat /usr/local/var/lib/globaleakshs/hostname
+wget -O /tmp/torrc https://github.com/globaleaks/GLBackend/raw/master/staticdata/torrc
+cat /tmp/torrc >> /etc/tor/torrc
+```
+
+### STEP X - Create Your Tor Hidden Service
+To configure Tor HS you must:
+* Add to /etc/tor/torrc two additional configuration line 
+```
+echo "HiddenServiceDir TODO:Replace-with-default-datadir/" >> /etc/tor/torrc
+echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
+```
+* Restart Tor
+```
+/etc/init.d/tor restart
+```
+* Read a file containing your Tor HS hostname (that's a Tor generated files upon restart)
+```
+cat TODO:Replace-with-default-datadir/hostname
 2rwejhgkn3c2z56g.onion
 ```
-
-Tor can be automatically started at boot time by executing:
-
-```
-update-rc.d tor defaults
-```
-
-The GlobaLeaks installation will be then accessible at the following URI:
-```
-http://2rwejhgkn3c2z56g.onion
-```
-
-## Access GlobaLeaks Hidden Service through Tor2Web proxy
-If configured as Hidden Service (HS) Globaleaks will be also accessible through Tor2web at the following URI:
-
-```
-https://2rwejhgkn3c2z56g.tor2web.org
-```
-
+*Write it down your Tor Hidden Service hostname*, as you will need to configure it on GlobaLeaks software.
 
 ### STEP X - Start configuring globaleaks
 
