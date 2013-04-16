@@ -1,7 +1,12 @@
- * Advanced Settings
+ * [Advanced Settings](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#advanced-settings)
     * [Editing Warning](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#editing-warning)
     * [Find your settings.py](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#find-your-settingspy)
     * [Maximum file size](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#maximum-file-size)
     * [Data Retention Policy](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#data-retention-policy)
- * [[Example]]
-    * [GLBackend](https://github.com/globaleaks/GlobaLeaks/wiki/Home#GLBackend)
+    * [Tor2web Access Policy](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#tor2web-access-policy)
+    * [Brute Force Detection](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#bruteforce-detection)
+    * [Error Reporting](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#error-reporting)
+ * [Command Line]
+    * [Options](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#options)
+    * [Default Settings](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#default-settings)
+ * [Init Script](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#init-script)
