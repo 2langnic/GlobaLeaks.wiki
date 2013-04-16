@@ -45,7 +45,7 @@ Some error information are presented also in twistd.log
 
 Using the option:
 
-    --cyclone-debug=$NUMBER_MAJOR_THAN_ZERO (or -i)
+    --jsondump=$NUMBER_MAJOR_THAN_ZERO (or -j)
 
 you enable an extremely verbose logging activity, and inside the directory, you can found a
 different file for every HTTP path contacted in the REST communications, with their requests
