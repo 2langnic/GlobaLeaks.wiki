@@ -5,7 +5,7 @@ Before starting installing be sure to have read and satisfied the [[Technical Re
 ### STEP X - Install GlobaLeaks
 Now you are going to install globaleaks, all of the operations must be run as root.
 
-To install it read the procedure replacing DISTRIBUTION with your Debian distribution:
+To install it follow the procedure below:
 ```
 echo "deb http://deb.globaleaks.org/ unstable/" >> /etc/apt/sources.list
 gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x24045008
