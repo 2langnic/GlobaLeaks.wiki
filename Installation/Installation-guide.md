@@ -2,16 +2,12 @@ The following guidelines show how to install and run a GlobaLeaks on a Linux sys
 
 Before starting installing be sure to have read and satisfied the [[Technical Requirements]] .
 
-
-NOTICE OF 16 APRIL 2013: THIS GUIDE IS OUTDATED AND IS GOING TO BE REWORKED (Delivery to be done with Debian Package in progress)
-
 ### STEP X - Install GlobaLeaks
-Now you are going to install globaleaks
+Now you are going to install globaleaks, all of the operations must be run as root.
 
 To install it read the procedure replacing DISTRIBUTION with your Debian distribution:
-
 ```
-echo "deb http://deb.globaleaks.org/ <DISTRIBUTION> main" >> /etc/apt/sources.list
+echo "deb http://deb.globaleaks.org/ unstable/" >> /etc/apt/sources.list
 gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x24045008
 gpg --export gpg --export B353922AE4457748559E777832E6792624045008 | sudo apt-key add -
 apt-get update
@@ -60,9 +56,15 @@ cat TODO:Replace-with-default-datadir/hostname
 ```
 *Write it down your Tor Hidden Service hostname*, as you will need to configure it on GlobaLeaks software.
 
-### STEP X - Start configuring globaleaks
+### STEP X - Start globaleaks
+Now start globaleaks and check in the output that the application is starting properly
+```
+/etc/init.d/globaleaks start
+```
 
+### STEP X - Start configuring globaleaks
 Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
+
 
 ===================
 FROM BELOW IS THE OLD INSTALLATION PROCEDURE
