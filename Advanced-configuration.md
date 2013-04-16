@@ -6,8 +6,10 @@ There are advanced settings that can be tweaked by modifying the file settings.p
 
 ### Editing warning
 Currently to edit advanced settings you should do something "hackish", by tweaking directly the code of settings.py
+
 WARNING: All the changes done on settings.py, will not survive a software upgrade of globaleaks.
 Additionally consider that with command line is possible to override many settings, as explained below.
+
 We are working on making all [Advanced Configuration configurable from UI](https://github.com/globaleaks/GlobaLeaks/issues/143) in upcoming release.
 
 
