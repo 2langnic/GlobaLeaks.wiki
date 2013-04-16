@@ -13,7 +13,7 @@ GlobaLeaks does have different kind of log files and logging priority to facilit
 
 The log files are stored in the working dir, under the "log" directory, as follow:
  * globaleaks.log - Main application log
- * twisted.log - Logging/debugging HTTP requests and Twisted related issue
+ * twistd.log - Logging/debugging HTTP requests and Twisted related issue
  * jsondump/ - Log of json I/O of each request into this directory
 
 ### GlobaLeaks Log
@@ -36,17 +36,10 @@ in a stable production.
 
 maybe enabled the twisted logging, using via command line the option:
 
-    -t (or --twistd_log)
+    --twistd_log (or -t)
 
 twistd.log contain the HTTP requests, with HTTP code and time of service. 
 Some error information are presented also in twistd.log
-
-twistd.log is now saved in a file, but starting the application without the init script, and
-using the option:
-
-    -n (or --nodaemon)
-
-you can run globaleaks in foreground, and start stop easily the application.
 
 ### Json I/O Log
 
@@ -62,16 +55,27 @@ the $NUMBER_MAJOR_THAN_ZERO passed to the option, specify the amount of requeste
 that would be logged before the option deactiate.
 
 ## Error Reporting (via Email)
-GlobaLeaks does support a method to catch all Python/Twisted language exception that represent software bugs, sending that via email as a way to preemptive detect issues.
+
+GlobaLeaks does support a method to catch all Python/Twisted language exception that represent 
+software bugs, sending that via email as a way to preemptive detect issues.
 
 By default this is enabled on globaleaks 0.2 and send application errors to the GlobaLeaks Project.
-Tt's strongly advised to change the email for error reporting from settings.py at the line
-error_reporting_email = your_email_address@domain.com
-TODO: Add other configuration
+We strongly advised to change the email for error reporting from settings.py at the line.
+
+Different changes may be done on GlobaLeaks, this line need to be update to specify your email
+address, if you want receive unexpected and unhandled exception, via mail.
+
+    self.error_reporting_destmail = your_email_address@domain.com
+
+These informations are filled with some spare (not guarantee working) settings, a login
+password server able do send SMTP mails.
+
+    self.error_reporting_username = smtp@address.tld
+    self.error_reporting_password = mysafepassword
+    self.error_reporting_server = a.smtp.server.address.tld
+    self.error_reporting_port = 12345
 
 ## General overview 
-
-TODO: Rewrite this section to make it easy to be understood after trying it via web
 
 From the Administrator panel there are three *overview* option, they permit a general overview
 of the database content and node usage. some anomalies may be spotted from this point of
@@ -80,7 +84,37 @@ on the DB and eventually inconsistency with files stored but not recorded on the
 that can happen normally, but if the db is removed from a running node, the files related
 would remain stored).
 
+### Tip overview
+
+  * status: is usually **first**, and mean that the InternalTip has been delivered the
+    first time to the receiver.
+  * creation_date: aligned with the timezone of the server, the creation date mean the time
+    when whistleblower has accessed to the submission interface.
+  * wb_last_access: its a relative date showing if the wb has come back with the receipt
+  * internalfiles: size, filename and content-type to the submitted files.
+  * receivertips: the status of the users tips, **notified** mean that they have already 
+    received an email with the new Tip notification.
+  * expiration_date: the absolute time of when the tip, related files and comment, would
+    be deleted by the system (check customization guide to change it, search for "timetolive")
+  * context: name to the context which the submission belongs to.
+  * comments: comments authors and timing.
+
+### User overview
+
+  * User: name and link to the Receiver 
+  * failed login: number of failed login since the last successful access.
+  * Receiver Tips: a list containing the status of the available receivertip (notified,
+    commonly), and the notification date, if available.
+  * Files and download: list of available files and the number of download performed.
+
+### Files overview
+
+  * Name: Original filename, interntip (ID) which belog to, date of submission and path on the disk
+  * Info: content-type declared by the whistleblowers browser.
+  * Size: in byte.
+  * References: number of ReceiverTips associated to that file.
 
 ## User Interface troubleshooting (GLClient)
+
 TODO: Write here how to debug GLClient issue and how to report them
 
