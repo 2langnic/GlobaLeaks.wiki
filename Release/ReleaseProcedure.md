@@ -13,14 +13,19 @@ TODO: write here the steps to be done for the release of a new updated version
 ### STEP 1 - Tag Github release
 TODO: Describe how to tag GLC and GLB release
 
-### STEP 2 - Setup Build Environment
-TODO: Describe how to setup del build environment for GLB+GLC
+### STEP 2 - Setup Development Environment
+Install GlobaLeaks Client development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment) .
+
+Install GlobaLeaks Backend development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
+
+### STEP 3 - Install GLBackend Build Environment
+git clone https://github.com/globaleaks/GlobaLeaks.git
+
+TODO: Next Step
 
 ### STEP X - Build GlobaLeaks Package
-cmdline
 
-### STEP X - Publish GlobaLeaks to Pip
-cmdline
+TODO: How to build the package
 
 ### STEP X - Create debian package
 cmdline
