@@ -13,7 +13,7 @@ GlobaLeaks does have different kind of log files and logging priority to facilit
 
 The log files are stored in the working dir, under the "log" directory, as follow:
  * globaleaks.log - Main application log
- * twisted.log -Logging/debugging HTTP requests and Twisted related issue
+ * twisted.log - Logging/debugging HTTP requests and Twisted related issue
  * jsondump/ - Log of json I/O of each request into this directory
 
 ### GlobaLeaks Log
