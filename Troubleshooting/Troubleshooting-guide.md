@@ -7,13 +7,6 @@ If you encounter installation issue and you are not able to successfully access 
 
 If those procedure didn't worked, write us or come on irc.oftc.net #globaleaks looking around for help.
 
-## Error Reporting
-GlobaLeaks does support a method to catch all Python/Twisted language exception that represent software bugs, sending that via email as a way to preemptive detect issues.
-
-By default this is enabled on globaleaks 0.2 and send application errors to the GlobaLeaks Project.
-Tt's strongly advised to change the email for error reporting from settings.py at the line
-error_reporting_email = your_email_address@domain.com
-
 ## Log files 
 
 GlobaLeaks does have different kind of log files and logging priority to facilitate the debugging at various level.
@@ -68,8 +61,17 @@ and response logged.
 the $NUMBER_MAJOR_THAN_ZERO passed to the option, specify the amount of requestes/responses
 that would be logged before the option deactiate.
 
+## Error Reporting (via Email)
+GlobaLeaks does support a method to catch all Python/Twisted language exception that represent software bugs, sending that via email as a way to preemptive detect issues.
 
-## Admin Interface -> Overview
+By default this is enabled on globaleaks 0.2 and send application errors to the GlobaLeaks Project.
+Tt's strongly advised to change the email for error reporting from settings.py at the line
+error_reporting_email = your_email_address@domain.com
+TODO: Add other configuration
+
+## General overview 
+
+TODO: Rewrite this section to make it easy to be understood after trying it via web
 
 From the Administrator panel there are three *overview* option, they permit a general overview
 of the database content and node usage. some anomalies may be spotted from this point of
@@ -79,4 +81,6 @@ that can happen normally, but if the db is removed from a running node, the file
 would remain stored).
 
 
-## GLClient troubleshooting
+## User Interface troubleshooting (GLClient)
+TODO: Write here how to debug GLClient issue and how to report them
+
