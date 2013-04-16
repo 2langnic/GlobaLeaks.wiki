@@ -48,13 +48,20 @@ This step will enable Tor listening on:
 * **5353/udp** for DNS query (where iptables's driven network sandbox will redirect all dns query of globaleaks)
  
 ### STEP X - Create Your Tor Hidden Service
+
 To configure Tor HS you must:
 * Add to /etc/tor/torrc two additional configuration line 
 ```
 echo "HiddenServiceDir /var/globaleaks/torhs/" >> /etc/tor/torrc
 echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
-chgrp TODO
 ```
+
+* Create directory to hold TorHS key
+```
+chgrp debian-tor /var/globaleaks/torhs/
+chmod g+rwx /var/globaleaks/torhs/
+```
+
 * Restart Tor
 ```
 /etc/init.d/tor restart
