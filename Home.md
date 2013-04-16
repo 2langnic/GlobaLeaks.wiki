@@ -5,7 +5,7 @@ You can read our [Guidelines for Whistleblowing Initiatives](https://docs.google
 
 It's possible to read about the functional and technical [[Architecture]] of GlobaLeaks.
 
-Here the you can access the [[Changelog]] of GlobaLeaks Software Changes.
+Here the you can access the [[Changelog]] detailing Feature improvements and bugfixes.
  
 ## Setup guide
 Below you can find the technical and operational documentation for the setup of a GlobaLeaks Whistleblowing Site by a Linux person.
