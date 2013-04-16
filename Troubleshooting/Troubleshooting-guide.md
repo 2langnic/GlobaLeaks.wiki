@@ -16,16 +16,16 @@ the command line option --working-dir, and you can enhance the log verbosity usi
 
 This will increase the amount of the event reported.
 
-**Privacy Note**: some log entry of DEBUG and ERROR level, contain information abou the users
+**Privacy Note**: some log entry of DEBUG and ERROR level, may contain information about the users
 and about the file. This option is likely better if used only while troubleshooting and not 
 in a stable production.
 
 ### working_dir/twistd.log and the foreground running
 
-twistd.log contain the HTTP requests, with HTTP code and time of service. Some error
-information are presented also in twisted.log
+twistd.log contain the HTTP requests, with HTTP code and time of service. 
+Some error information are presented also in twisted.log
 
-twisted.log is now saved in a file, but starting the application without the init script, and
+twistd.log is now saved in a file, but starting the application without the init script, and
 using the option:
 
     --nodaemon
