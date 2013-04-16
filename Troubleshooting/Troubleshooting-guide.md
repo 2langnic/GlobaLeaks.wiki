@@ -11,7 +11,7 @@ If those procedure didn't worked, write us or come on irc.oftc.net #globaleaks l
 
 GlobaLeaks does have different kind of log files and logging priority to facilitate the debugging at various level.
 
-The log files are stored in the working dir, under the "log" directory, as follow:
+The log files are stored in the working dir (by default /var/globaleaks), under the "log" directory, as follow:
  * globaleaks.log - Main application log
  * twistd.log - Logging/debugging HTTP requests and Twisted related issue
  * jsondump/ - Log of json I/O of each request into this directory
@@ -116,5 +116,5 @@ would remain stored).
 
 ## User Interface troubleshooting (GLClient)
 
-TODO: Write here how to debug GLClient issue and how to report them
+TODO: Write here how to debug GLClient issue (for example by using browser tools to enable advanced debug view and making screenshots) and how to report them
 
