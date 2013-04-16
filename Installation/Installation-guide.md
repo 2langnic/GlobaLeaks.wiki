@@ -31,7 +31,7 @@ torsocks apt-get install globaleaks
 update-rc.d globaleaks defaults # Set globaleaks to automatically start on-boot
 ```
 
-Now GlobaLeaks is installed and all it's own data (db, files, logs) are written in /var/globaleaks directory.
+Now GlobaLeaks is installed and all it's own data (db, files, logs) are written in **/var/globaleaks directory**.
 
 ### STEP X - Configure Tor
 You must configure Tor to make GlobaLeaks working properly
