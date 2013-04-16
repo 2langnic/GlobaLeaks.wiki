@@ -5,6 +5,20 @@ Before starting installing be sure to have read and satisfied the [[Technical Re
 
 NOTICE OF 16 APRIL 2013: THIS GUIDE IS OUTDATED AND IS GOING TO BE REWORKED (Delivery to be done with Debian Package in progress)
 
+### STEP X - Install GlobaLeaks
+Now you are going to install globaleaks
+
+To install it read the procedure replacing DISTRIBUTION with your Debian distribution:
+
+```
+echo "deb http://deb.globaleaks.org/ <DISTRIBUTION> main" >> /etc/apt/sources.list
+gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x24045008
+gpg --export gpg --export B353922AE4457748559E777832E6792624045008 | sudo apt-key add -
+apt-get update
+apt-get install globaleaks
+update-rc.d globaleaks defaults # Set globaleaks to automatically start on-boot
+```
+
 ### STEP X - Install Tor
 You must install Tor to properly expose GlobaLeaks as a Tor Hidden Service (HS)
 
@@ -113,4 +127,3 @@ With Globlaekas is provided a Debian/Ubuntu init.d script that automagically per
 Included in GlobaLeaks main tree, the script can be download at https://raw.github.com/globaleaks/GlobaLeaks/master/contrib/debian/globaleaks.init
 
 For its configuration please refer to the following guidelines: [[Linux Init Script]]
-
