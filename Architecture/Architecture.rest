@@ -10,9 +10,6 @@ The following text makes use of `Globaleaks Glossary <https://github.com/globale
 High level overview
 ===================
 
-.. image:: http://globaleaks.org/Architecture.png
-
-
 GlobaLeaks Node
 ---------------
 
