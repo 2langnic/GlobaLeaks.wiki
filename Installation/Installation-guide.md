@@ -40,6 +40,11 @@ wget -O /tmp/torrc https://github.com/globaleaks/GLBackend/raw/master/staticdata
 TODO: Replace the command below with filesystem and remove the one above 
 cat /tmp/torrc >> /etc/tor/torrc
 ```
+This step will enable Tor listening on:
+* 9050/tcp for Socks (where globaleaks will use Socks Client to anonymize connections)
+* 9040/tcp for TransPort (where iptables's driven network sandbox will redirect all possible connection leaks of globaleaks)
+* 5353/udp for DNS query (where iptables's driven network sandbox will redirect all dns query of globaleaks)
+ 
 ### STEP X - Create Your Tor Hidden Service
 To configure Tor HS you must:
 * Add to /etc/tor/torrc two additional configuration line 
@@ -65,7 +70,7 @@ Now start globaleaks and check in the output that the application is starting pr
 ```
 
 Please note that starting up globaleaks, will enforce with iptables:
-* network sandboxing for user "globaleaks" to 
+* network sandboxing for user "globaleaks" (all process's connections established by software running as user "globaleaks" are forced to go trough Tor)
 * firewall rules for listening port of globaleaks 8082/tcp
 
 ### STEP X - Start configuring globaleaks
