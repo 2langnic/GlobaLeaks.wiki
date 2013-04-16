@@ -4,11 +4,6 @@ This section let advanced users to tweak deeply how globaleaks works.
 
 Certain settings
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
 
 ## Command Line Options
 
@@ -68,47 +63,20 @@ Options:
 
 ```
 ## Command Line Options (Default Settings)
-```
-  -n                          False
-  --nodaemon
 
-  -s,                         False
-  --storm
-
-  -p PORT                     8082
-  --port=PORT
-
-  -l LOGLEVEL,                NONE
-  --loglevel=LOGLEVEL
-
-  -i IO                       -1
-  --io=IO
-
-  -a HOST_LIST                127.0.0.1,localhost
-  --accept-host=HOST_LIST
-
-
-  -o SOCKS_HOST               127.0.0.1
-  --socks-host=SOCKS_HOST 
-
-  -P SOCKS_PORT               9050
-  --socks-port=SOCKS_PORT
-
-  -d                          True
-  --disable-tor-socks
-
-  -u USER                     [if not specified runs as current user]
-  --user=USER
-
-  -g GROUP                    [if not specified runs as current user]
-  --group=GROUP
-
-  -w WORKING_PATH             /GLBackend/working_dir
-  --working-path=WORKING_PATH
-
-  -c                          [if not specified restores previos globaleaks installation]
-  --start-clean
-
-  -k KILL                     [if not specified sends 0 signal]
-  --kill=KILL
-```
+| Commandline   | Default  |
+| ------------- |:-------------:| 
+| --nodaemon   | False | 
+| --storm      | False      |  
+| --port | 8082      |   
+| --loglevel | NONE      |  
+| --jsondump | -1 (disabled)     |  
+| --accept-host | 127.0.0.1,localhost      |  
+| --socks-host | 127.0.0.1      |  
+| --socks-port | 9050      |  
+| --disable-tor-socks | TODO:CHECK      |  
+| --user | if not specified runs as current user      |  
+| --group | if not specified runs as current user      |  
+| --working-path | TODO      |  
+| --start-clean | Cleanup data of globaleaks installation      |  
+| --kill | if not specified sends 0 signal      |  
