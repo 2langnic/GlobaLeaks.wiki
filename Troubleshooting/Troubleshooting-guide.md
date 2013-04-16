@@ -18,14 +18,14 @@ error_reporting_email = your_email_address@domain.com
 
 GlobaLeaks does have different kind of log files and logging priority to facilitate the debugging at various level.
 
-The log files are stored in the working dir as follow:
+The log files are stored in the working dir, under the "log" directory, as follow:
  * globaleaks.log - Main application log
  * twisted.log -Logging/debugging HTTP requests and Twisted related issue
- * jsondump - Dump of json I/O of each request into this directory
+ * jsondump/ - Log of json I/O of each request into this directory
 
-### GlobaLeaks log
+### GlobaLeaks Log
 
-glbackend.log contain the applicative log of GlobaLeaks. You can choose the working_dir using
+globaleaks.log contain the applicative log of GlobaLeaks. You can choose the working_dir using
 the command line option --working-dir, and you can enhance the log verbosity using:
 
     --loglevel DEBUG
