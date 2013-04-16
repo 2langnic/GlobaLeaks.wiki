@@ -4,7 +4,7 @@ Troubleshooting has the goal to enhance your GlobaLeaks administration skill, in
 
 The resource in GLBackend to investigate in the system are four, someone need to be enable at start
 
-### working_dir/_gldata/glbackend.log
+### Understand working_dir/_gldata/glbackend.log
 
 glbackend.log contain the applicative log of GlobaLeaks. You can choose the working_dir using
 the command line option --working-dir, and you can enhance the log verbosity using:
@@ -20,23 +20,27 @@ This will increase the amount of the event reported.
 and about the file. This option is likely better if used only while troubleshooting and not 
 in a stable production.
 
-### working_dir/twistd.log and the foreground running
+### Enabling working_dir/twistd.log 
+
+maybe enabled the twisted logging, using via command line the option:
+
+    -t (or --twistd_log)
 
 twistd.log contain the HTTP requests, with HTTP code and time of service. 
-Some error information are presented also in twisted.log
+Some error information are presented also in twistd.log
 
 twistd.log is now saved in a file, but starting the application without the init script, and
 using the option:
 
-    --nodaemon
+    -n (or --nodaemon)
 
 you can run globaleaks in foreground, and start stop easily the application.
 
-### working_dir/_gldata/cyclone_debug
+### Collect I/O in working_dir/_gldata/cyclone_debug
 
 Using the option:
 
-    --cyclone-debug $NUMBER_MAJOR_THAN_ZERO
+    --cyclone-debug=$NUMBER_MAJOR_THAN_ZERO (or -i)
 
 you enable an extremely verbose logging activity, and inside the directory, you can found a
 different file for every HTTP path contacted in the REST communications, with their requests
