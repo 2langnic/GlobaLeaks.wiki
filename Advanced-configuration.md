@@ -3,6 +3,58 @@ This section let advanced users to tweak deeply how globaleaks works.
 ## Advanced Settings
 There are advanced settings that can be tweaked by creating modifying the file settings.py, that by default is stored in TODO: Where is settings.py? by default?
 
+### Maximum file size
+
+```
+self.max_file_size = (30 * 1024 * 1024) # 30 Mb
+```
+
+### Data Retention Policy
+GlobaLeaks by default does cleanup 
+You can configure a data retention policy that automatically does
+
+15 giorni
+        self.tip_seconds_of_life = (3600 * 24) * 15
+
+1 giorno
+        self.submission_seconds_of_life = (3600 * 24) * 1
+        # enhancement: supports "extended settings in GLCLient"
+
+### Tor2web Access Policy
+A GlobaLeaks node, by running over Tor Hidden Service, is reachable also trough Tor2web by all it's different users.
+
+GlobaLeaks allow setting up a fine tuned Tor2web access policy to enable or disable access by various users of the system (whistleblower, receiver, admin).
+
+The access policy can be setup by modifying the settings as follow:
+
+```
+        # transport security defaults
+        self.tor2web_permitted_ops = {
+            'admin': False,
+            'submission': False,
+            'tip': False,
+            'receiver': False,
+            'unauth': True
+        }
+```
+
+* admin: Access admin interface
+* submission: Whistleblower submissions
+* tip: Access to Tip (both Whistleblower and Receiver)
+* receiver: Access Receiver Preferences and Tip List
+* unauth: Access main page and submission page with no ability to apply for it.
+
+### Bruteforce detection
+Globaleaks does implement early brute force detection features, that log brute force attempt to Receiver and report into the log files 
+
+        # Number of failed login enough to generate an alarm
+```
+        self.failed_login_alarm = 5
+```
+
+This will further improve in upcoming release.
+
+
 ### Error Reporting
 You can modify error reporting as documented on [Troubleshooting guide](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide#error-reporting-via-email)
 
