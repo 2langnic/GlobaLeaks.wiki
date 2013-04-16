@@ -1,24 +1,55 @@
-This section let advanced users to tweak deeply how globaleaks works.
+This section lets advanced users to tweak deeply how globaleaks works.
+
 
 ## Advanced Settings
-There are advanced settings that can be tweaked by creating modifying the file settings.py, that by default is stored in TODO: Where is settings.py? by default?
+There are advanced settings that can be tweaked by modifying the file settings.py of the software that's stored by default in 
+
+### Editing warning
+Currently to edit advanced settings you should do something "hackish", by tweaking directly the code of settings.py
+
+We are working on making all (Advanced Configuration configurable from UI](https://github.com/globaleaks/GlobaLeaks/issues/143) in upcoming release.
+
+WARNING: All the changes done on settings.py, will not survive a software upgrade of globaleaks.
+
+Additionally consider that with command line is possible to override many settings, as explained below.
+
+
+### Find your settings.py
+Settings.py contain the configuration.
+This file sit in different places depending on the linux distribution. To find out where globaleaks settings.py has been installed execute:
+```
+find /usr/share -name settings.py
+```
+
+That's the file you should edit.
+
+, that by default is stored in TODO: Where is settings.py? by default?
 
 ### Maximum file size
-
+This is the maximum file size that user is allowed to upload.
+By default the maximum file size allowed is 30Mb .
 ```
 self.max_file_size = (30 * 1024 * 1024) # 30 Mb
 ```
 
 ### Data Retention Policy
-GlobaLeaks by default does cleanup 
-You can configure a data retention policy that automatically does
+GlobaLeaks by default does automatic cleanup of all data that cross trough it's system.
 
-15 giorni
+This means that all data associated with a Submission stored in a Tip will be deleted when it will expire.
+
+The expiration date of a Tip is very important to define for how much time you are going to keep those data live in your globaleaks node.
+
+By default this is configured to automatically delete all submissions's data older than 15 days.
+
+You can tweak this value by indicating the amount of days with this setting:
+```
         self.tip_seconds_of_life = (3600 * 24) * 15
+```
 
-1 giorno
-        self.submission_seconds_of_life = (3600 * 24) * 1
-        # enhancement: supports "extended settings in GLCLient"
+Additionally you can further finely tune after how much time you want to delete submission that has been created by whistleblower, but still not confirmed/finalzed. By default this value is 3 days.
+```
+        self.submission_seconds_of_life = (3600 * 24) * 3
+```
 
 ### Tor2web Access Policy
 A GlobaLeaks node, by running over Tor Hidden Service, is reachable also trough Tor2web by all it's different users.
@@ -45,15 +76,10 @@ The access policy can be setup by modifying the settings as follow:
 * unauth: Access main page and submission page with no ability to apply for it.
 
 ### Bruteforce detection
-Globaleaks does implement early brute force detection features, that log brute force attempt to Receiver and report into the log files 
-
-        # Number of failed login enough to generate an alarm
+Globaleaks does implement early brute force detection features, that log brute force attempt to Receiver and report into the log files. This feature will be improved with [Password Lockout](https://github.com/globaleaks/GlobaLeaks/issues/48) upcoming feature.
 ```
         self.failed_login_alarm = 5
 ```
-
-This will further improve in upcoming release.
-
 
 ### Error Reporting
 You can modify error reporting as documented on [Troubleshooting guide](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide#error-reporting-via-email)
