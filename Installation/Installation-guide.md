@@ -54,7 +54,7 @@ echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
 cat TODO:Replace-with-default-datadir/hostname
 2rwejhgkn3c2z56g.onion
 ```
-*Write it down your Tor Hidden Service hostname*, as you will need to configure it on GlobaLeaks software.
+*Write it down your Tor Hidden Service hostname, as you will need to configure it on GlobaLeaks software*.
 
 ### STEP X - Start globaleaks
 Now start globaleaks and check in the output that the application is starting properly
