@@ -6,7 +6,7 @@
     * [Tor2web Access Policy](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#tor2web-access-policy)
     * [Brute Force Detection](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#bruteforce-detection)
     * [Error Reporting](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#error-reporting)
- * [Command Line]
+ * [Command Line](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#command-line-options)
     * [Options](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#options)
     * [Default Settings](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#default-settings)
  * [Init Script](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#init-script)
