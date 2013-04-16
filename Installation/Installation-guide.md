@@ -21,6 +21,8 @@ Now you are going to install globaleaks, all of the operations must be run as ro
 
 The installation procedure is anonymized trough Tor.
 
+A user **globaleaks** will be created automatically on the system.
+
 To install it follow the procedure below:
 ```
 echo "deb http://deb.globaleaks.org/ unstable/" >> /etc/apt/sources.list
