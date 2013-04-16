@@ -29,3 +29,4 @@ First release of GlobaLeaks 0.2.
   - Notification of receiver of new tip/comment via email
   - Whistleblower and Receivers can see all receiver's activity (access/download of tip)
   - Whistleblower can send submission to a specific receiver
+  - Unhanded Stack exception are sent via email to Node Admin (as an automatic error reporting system)
