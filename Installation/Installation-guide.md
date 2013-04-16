@@ -1,9 +1,9 @@
-The following guidelines show how to install and run a GlobaLeaks on a Linux system
+The following guidelines show how to install and run a GlobaLeaks on a Linux system.
 
-NOTICE OF 16 APRIL 2013:
-THIS GUIDE IS OUTDATED AND IS GOING TO BE REWORKED (Delivery to be done with Debian Package in progress)
+Before starting installing be sure to have read and satisfied the [[Technical Requirements]] .
 
-this guide has been tested on Linux Ubuntu 12.04
+
+NOTICE OF 16 APRIL 2013: THIS GUIDE IS OUTDATED AND IS GOING TO BE REWORKED (Delivery to be done with Debian Package in progress)
 
 ## Install Python and Git
 
@@ -114,6 +114,6 @@ https://2rwejhgkn3c2z56g.tor2web.org
 ```
 
 
-## STEP X - Start configuring globaleaks
+### STEP X - Start configuring globaleaks
 
 Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
