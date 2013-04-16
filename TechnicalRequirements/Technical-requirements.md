@@ -1,34 +1,34 @@
-Below there are the technical requirements to be satisfied for a GlobaLeaks installation.
+Below are the technical requirements to be satisfied for a GlobaLeaks installation.
 
-You should carefully satisfy each of them as described below
+You should carefully satisfy each of them as described in following sections
 
 ## Operating System
-While globaleaks is designed to run over multiple operating system, we officially support two specific version of Linux:
+While GlobaLeaks is designed to run over multiple operating systems, we officially support two specific version of Linux:
 * [Ubuntu 12.04 LTS](http://releases.ubuntu.com/precise/)
 * [Debian Wheezy](http://www.debian.org/releases/testing/)
 
-You should install globaleaks only on one of those two Linux distribution, for compatibility and reliability purposes.
+You are advised to use one of these two Linux distributions in order to achive better compatibility and reliability purposes.
 
 ## Server Sizing
 GlobaLeaks does need to have a dedicated server to properly and securely run with enough resources.
 Depending on the [[Architecture]] you may need one or two server to be allocated to GlobaLeaks.
 The two server architecture require that you use different datacenters for the two hosting.
 
-As a minimum requirement configuration we suggest:
+As minimum confiration requirements we suggest:
 - CPU: Dual core 2.0ghz 
 - RAM: 4GB
 - HD : 40GB
 - 10Mbit/s (shared)
 
-You should consider:
+The following characteristics must be considered also:
 - Hard Disk size depending on your data retention policy and expected traffic
 - RAM size also impact the maximum file size that a node can handle in upload
 
 ## Email Account
-You will need an email account to be used to send Tip related notifications to the Receivers.
-This email account need to have available and SMTP server that support SMTPS or SMTP/TLS secure email sending capabilities.
+GlobaLeaks make use of email to andle Tip notificatio. To this aim you need an email account to be used to send Tip related notifications to the Receivers.
+This email account needs to be available and the respective SMTP server must support SMTPS or SMTP/TLS in order to securely manage sending capabilities.
 
 ## Linux Skills
-You should have some basic Linux skills to setup and maintain globaleaks, with practice in installing packages, upgrading it, running web servers, basic debugging and email log analysis.
+To setup and maintain GlobaLeaks you should have some basic Linux skills with practice in installing packages, upgrading it, running web servers, basic debugging and email log analysis.
 
-Now that you can proceed with the installation by following the [[Installation-Guide]]
+Now you can proceed with the installation by following the [[Installation-Guide]]
