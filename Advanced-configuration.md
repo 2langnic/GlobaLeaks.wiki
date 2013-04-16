@@ -7,8 +7,9 @@ Certain settings
 
 ## Command Line Options
 
-## Default Value
-Command Line Options
+### Options
+Below all the Command Line Options to start globaleaks
+
 ```
 Options:
   -h                          show this help message and exit
@@ -62,7 +63,7 @@ Options:
   --version
 
 ```
-## Command Line Options (Default Settings)
+### Default Settings
 
 | Commandline   | Default  |
 | ------------- |:-------------:| 
