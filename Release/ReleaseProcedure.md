@@ -13,6 +13,9 @@ TODO: write here the steps to be done for the release of a new updated version
 ### STEP 1 - Tag Github release
 TODO: Describe how to tag GLC and GLB release
 
+### STEP 2 - Setup Build Environment
+TODO: Describe how to setup del build environment for GLB+GLC
+
 ### STEP X - Build GlobaLeaks Package
 cmdline
 
