@@ -17,10 +17,7 @@ This file sit in different places depending on the linux distribution. To find o
 ```
 find /usr/share -name settings.py
 ```
-
 That's the file you should edit.
-
-, that by default is stored in TODO: Where is settings.py? by default?
 
 ### Maximum file size
 This is the maximum file size that user is allowed to upload.
