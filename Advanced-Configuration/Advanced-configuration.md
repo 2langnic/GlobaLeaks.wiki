@@ -161,14 +161,14 @@ Options:
 | --storm      | False      |  TODO: What does it do |
 
 
-## Init script
+## Init Settings
 The globaleaks init script is configurable in several parameters depending on your setup requirements.
 
 You can edit them directly in /etc/init.d/globaleaks , in near future we should split those info to a dedicated config file.
 
 In particular init let you customize:
 
-## Data Settings
+### Data Settings
 Where all the globaleaks data (database, files, logs, torhs key) will be written.
 
 ```
@@ -177,7 +177,7 @@ Where all the globaleaks data (database, files, logs, torhs key) will be written
 WORKING_DIR=/var/globaleaks/
 ```
 
-## Systems Settings
+### Systems Settings
 Many systems settings related to the environment and technical parameters with which globaleaks is run.
 
 ```
