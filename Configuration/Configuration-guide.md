@@ -75,29 +75,31 @@ Now you should add some other detail for the receiver and then click **Save**
 ### STEP 7 - Create new Context & Submission fields
 **Click on Context Configuration** . 
 
-On the Context Configuration you can edit:
+On this step you will edit:
 * **Context**: Represent the different topic for which your GlobaLeaks node accept Submissions
 * **Submission fields**: Represent the web form inquiry and data you are asking to the Whistleblower
 
-The Context Configuration procedure is as follow:
+The Context configuration procedure is as follow:
 * Type the name of your Context and then click **Add**
 * Select the **Receiver** that will receive submissions for that Context
 * Add a **Description** about what this context is about (which kind of submission information you would like to collect)
 
-You can have multiple context to manage multiple topics and multiple submission forms on a single node.
+*Note: You can have multiple context to manage multiple topics and multiple submission forms on a single node.*
 
-You can manage the Submission Fields in the "Fields" section of the context editing.
+Now you can manage the *Submission Fields* in the *Fields* section of the context editing area, by clicking *Add field* .
 
-The submission fields can be configured to create the submission forms are created with the following information:
+The submission fields can be configured to create the submission forms with the following information:
 * **Name:** TODO
 * **Label:** TODO
 * **Hint:** TODO
 * **Required:** Yes/No
 * **Type:** Radio Buttons, Drop Menu (Select), Multi-Select, Checkboxes, Paragraph(s), Number, Url, Phone, Email
 
-By default there are two Fields:
+The fields will be shown exactly in the order that's here defined.
+
+By default there are two Fields (that can be modified):
 * Headline
-* The Submission fields configuration procedure is as follow:
+* Description
 
 ### STEP X - Tweak Advanced Settings
 You may need to adjust some advanced settings depending on your needs.
