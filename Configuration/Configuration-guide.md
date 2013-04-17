@@ -6,9 +6,10 @@ This version of GlobaLeaks (0.2) is currently released as **alpha quality** soft
 
 ### STEP 1 - Login to admin interface
 You should login to the admin interface of your GlobaLeaks node. 
+
 You can reach the admin interface with your browser in two way:
-* From the same computer your installed globaleaks: Example: http://127.0.0.1/#/login
-* From your Tor Hidden Service hostname: Example: http://2rwejhgkn3c2z56g.onion/#/login
+* From the same computer your installed globaleaks: Example: http://127.0.0.1:8082/#/login
+* From your Tor Hidden Service hostname with [Tor Browser Bundle](https://www.torproject.org/projects/torbrowser.html.en): Example: http://2rwejhgkn3c2z56g.onion/#/login
 
 The interface loading may take a while from the Tor Hidden Service.
 
