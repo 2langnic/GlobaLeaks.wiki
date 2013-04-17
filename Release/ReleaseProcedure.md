@@ -75,7 +75,22 @@ git tag -s v0.2 -m 'globaleaks version 0.2'
 git push origin --tags
 ```
 
-### STEP 2 - Build GlobaLeaks Package
+### STEP 2 - Update Changelog
+You should update the [[Changelog]] file with a description of all the changes of the software. The changelog should be structured as following:
+
+```
+globaleaks ($VERSION_NUMBER) unstable; urgency=low
+
+  * First alpha release of globaleaks
+
+ -- GlobaLeaks software signing key <info@globaleaks.org>  Tue, 16 Apr 2013 12:06:08 +0000
+```
+
+It is important that the $VERSION_NUMBER is always different and that the  "GlobaLeaks software signing key <info@globaleaks.org>" is used in the bottom line.
+
+If this is not done, then debian will get angry. Be sure to update both the [[Changelog]] file and the changelog file located in `GLBackend/debian/changelog`.
+
+### STEP 3 - Build GlobaLeaks Package
 
 Now login to your shiny build machine and run the script inside of the GlobaLeaks repository.
 
@@ -95,21 +110,6 @@ git pull
 ```
 
 This will create the build for the tag v0.2.
-
-### STEP 3 - Update Changelog
-You should update the [[Changelog]] file with a description of all the changes of the software. The changelog should be structured as following:
-
-```
-globaleaks ($VERSION_NUMBER) unstable; urgency=low
-
-  * First alpha release of globaleaks
-
- -- GlobaLeaks software signing key <info@globaleaks.org>  Tue, 16 Apr 2013 12:06:08 +0000
-```
-
-It is important that the $VERSION_NUMBER is always different and that the  "GlobaLeaks software signing key <info@globaleaks.org>" is used in the bottom line.
-
-If this is not done, then debian will get angry. Be sure to update both the [[Changelog]] file and the changelog file located in `GLBackend/debian/changelog`.
 
 ### STEP 4 - Communicate new release
 * Prepare email message for announcement
