@@ -8,17 +8,23 @@ This version of GlobaLeaks (0.2) is currently released as **alpha quality** soft
 You should login to the admin interface of your GlobaLeaks node. 
 
 You can reach the admin interface with your browser in two way:
-* From the same computer your installed globaleaks: 
+* From the same computer your installed globaleaks:
+```
   Example: http://127.0.0.1:8082/#/login
+```
 
 * From your Tor Hidden Service hostname with [Tor Browser Bundle](https://www.torproject.org/projects/torbrowser.html.en): 
+```
   Example: http://2rwejhgkn3c2z56g.onion/#/login
+```
 
 The interface loading may take a while from the Tor Hidden Service.
 
 Login with:
-* Username: **admin**
-* Password: **globaleaks**
+```
+Username: **admin**
+Password: **globaleaks**
+```
 
 ### STEP 2 - Change your admin password
 As a first step you should change the default globaleaks password.
@@ -67,7 +73,9 @@ Those you may be most interested in are:
 * **Error Reporting**: Where to send software exception if the software hit an unexpected bug (default info@globaleaks.org)
 
 ### STEP X - Customize your node
-Now that your GlobaLeaks node is installed and configured, you may need to further customize it to adjust the text and the overall look and fell.
+Now that your GlobaLeaks node is installed and configured, you may need to further customize it.
+
+Please follow the [[Customization Guide]] to adjust the text, css and overall look and feel.
 
 ================================================================================================
 BELOW OLD PROCEDURE
