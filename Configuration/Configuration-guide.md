@@ -1,5 +1,3 @@
-============= THIS GUIDE HAS TO BE RE-WORKED ======= 17 APRIL 2013
-
 The following guide let you configure a GlobaLeaks node by following the procedure and instruction reported below.
 
 At the end of the procedure you will have a working globaleaks installation, capable of receiving submission anonymous that get dispatched to configured receivers.
@@ -7,10 +5,18 @@ At the end of the procedure you will have a working globaleaks installation, cap
 This version of GlobaLeaks (0.2) is currently released as **alpha quality** software, therefore your feedback and suggestion is extremely important.
 
 ### STEP 1 - Login to admin interface
-TODO: xxxx
+You should login to the admin interface of your GlobaLeaks node. 
+You can reach the admin interface with your browser in two way:
+* From the same computer your installed globaleaks: Example: http://127.0.0.1/#/login
+* From your Tor Hidden Service hostname: Example: http://2rwejhgkn3c2z56g.onion/#/login
 
+The interface loading may take a while from the Tor Hidden Service.
 
-## STEP 2 - Change your admin password
+Login with:
+* Username: **admin**
+* Password: **globaleaks**
+
+### STEP 2 - Change your admin password
 As a first step you should change the default globaleaks password.
 Click on *Admin Password*
 Type "globaleaks" as *Old Password*
