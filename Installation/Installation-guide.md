@@ -74,8 +74,12 @@ cat /var/globaleaks/torhs/hostname
 2rwejhgkn3c2z56g.onion
 ```
 * Write it down your Tor Hidden Service hostname
-You need to write down your Tor Hidden Service hostname, as this will let your website to became accessible
- * From Tor Darknet (directly on .onion with [Tor Browser Bundle](https://www.torproject.org/projects/torbrowser.html.en)
+
+You need to write down your **Tor Hidden Service hostname**
+
+This URL will let your globaleaks to became immediately accessible from Tor and Internet (without the strict need to have a registered public IP or a public hostname)
+
+ * From Tor Darknet (Access with [Tor Browser Bundle](https://www.torproject.org/projects/torbrowser.html.en) directly on .onion address)
 ```
 Example: http://2rwejhgkn3c2z56g.onion
 ```
