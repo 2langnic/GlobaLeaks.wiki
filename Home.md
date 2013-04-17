@@ -20,6 +20,7 @@ Below you can find the technical and operational documentation for the setup of 
 Below you can find the documents relevant to the GlobaLeaks security and anonymity protection
  * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks with overall security consideration
  * [Application Security Design and Details](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks
+ * [[Operating System Security]] features that are applied by GlobaLeaks
 
 ## Software Development
 GlobaLeaks 0.2 development is split into two repositories: [GLClient](https://github.com/globaleaks/GLClient.git) and
