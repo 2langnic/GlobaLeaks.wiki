@@ -73,7 +73,16 @@ chmod g+rwx /var/globaleaks/torhs/
 cat /var/globaleaks/torhs/hostname
 2rwejhgkn3c2z56g.onion
 ```
-*Write it down your Tor Hidden Service hostname, as you will need to configure it on GlobaLeaks software*.
+* Write it down your Tor Hidden Service hostname
+You need to write down your Tor Hidden Service hostname, as this will let your website to became accessible
+ * From Tor Darknet (directly on .onion with [Tor Browser Bundle](https://www.torproject.org/projects/torbrowser.html.en)
+```
+Example: http://2rwejhgkn3c2z56g.onion
+```
+ * From Internet (with [Tor2web](http://tor2web.org) Proxy)
+```
+Example: http://2rwejhgkn3c2z56g.tor2web.org
+```
 
 ### STEP X - Start globaleaks
 Now start globaleaks and check in the output that the application is starting properly.
@@ -82,8 +91,8 @@ Now start globaleaks and check in the output that the application is starting pr
 ```
 
 Please note that starting up globaleaks, will enforce with iptables:
-* network sandboxing for user "globaleaks" (all process's connections established by software running as user "globaleaks" are forced to go trough Tor)
-* firewall rules for listening port of globaleaks 8082/tcp
+* **network sandboxing** for user "globaleaks (all process's connections established by software running as user "globaleaks" are forced to go trough Tor)
+* **firewall rules** for listening port of globaleaks 8082/tcp
 
 ### STEP X - Start configuring globaleaks
 Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
