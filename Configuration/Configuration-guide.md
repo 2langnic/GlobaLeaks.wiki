@@ -27,13 +27,17 @@ And login with the following credentials:
 
 **Click on Admin Password** . As a first step you should change the default globaleaks password.
 
-Type **"globaleaks"** as *Old Password*
+Change your password by filling:
+* Old Password: **globaleaks**
+* New Password: **YourOwnChoosenPassword**
 
 ### STEP 3 - Configure GlobaLeaks Basic Data
 **Click on Content Settings** . Now you should configure your basic branding information about your node.
 
 Fill the following data:
-* **Logo**: You should upload your logo in 140x140 pixel, png format
+* **Logo**: You should upload your logo in 140x140 pixel, png format 
+  * Select File
+  * Click Upload
 * **Name**: The name of your Node initiative (will appear in the main page)
 * **Description**: The description of your node (will appear in the main page) 
 * **Email**: The email of the node maintainer (Currently not used by the software)
@@ -43,15 +47,31 @@ Fill the following data:
 ### STEP 4 - Configure Email Notification
 **Click on Notification Settings** . Now you should configure the email account and related server configuration parameters, that will be used by GlobaLeaks to send out notifications related to Submission to the Receivers.
 
-TODO:
+We suggest you to setup a dedicated email account to send out notifications of GlobaLeaks.
+
+Fill the following data:
+* **Username**: The email account your are going to use as a username to authenticated to send email
+* **Password**: Password of the email account
+* **SMTP Server**: The SMTP server you use to send email with this account
+* **SMTP Port**: The port used to send email out (It maybe 465 or 587 depending on server settings)
+* **Transport Security**: The Security of SMTP (SMTP/TLS is at tcp port 587, but SMTP/SSL is at 465)
 
 ### STEP 5 - Create new Receivers
 **Click on Receiver**. Now you should add the Receivers, that are the people handling the Submission from Whistleblowers.
 
-TODO:
+Add the first receiver by filling the following data then click **Add** .
+* **Name**: The email account your are going to use as a username to authenticated to send email
+* **Email**: Password of the email account
+* **Password**: The SMTP server you use to send email with this account
+
+Now you should add some other detail for the receiver and then click **Save**
+* **Picture**: Upload the picture of the receiver (this will be shown on Whistleblower submission interface)
+* **Description**: A brief description of the Receiver
 
 ### STEP 6 - Create new Context with Submission fields
 **Click on Context** . Now you are going to create the Context, representing the different topic for which your GlobaLeaks node accept Submissions, and define the Submission fields, representing the web form inquiry and data you are asking to the Whistleblower.
+
+### STEP - Review your submission fields
 
 ### STEP X - Tweak Advanced Settings
 You may need to adjust some advanced settings depending on your needs.
