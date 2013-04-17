@@ -60,7 +60,7 @@ echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
 
 * Create directory to hold TorHS key
 ```
-chgrp debian-tor /var/globaleaks/torhs/
+chown debian-tor /var/globaleaks/torhs/
 chmod g+rwx /var/globaleaks/torhs/
 ```
 
