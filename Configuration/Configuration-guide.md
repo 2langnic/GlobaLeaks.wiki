@@ -33,7 +33,7 @@ Click on **Admin Password**
 
 Type **"globaleaks"** as *Old Password*
 
-### STEP 3 - Configure your Node Basic Data
+### STEP 3 - Configure GlobaLeaks Basic Data
 Now you should configure your basic branding information about your node.
 
 Click on Content Settings and edit the following:
