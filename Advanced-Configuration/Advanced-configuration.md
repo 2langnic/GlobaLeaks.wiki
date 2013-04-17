@@ -21,6 +21,8 @@ find /usr/share -name settings.py
 ```
 That's the file you should edit.
 
+TODO: Explain how to build the settings.py to the pyc
+
 ### Maximum file size
 This is the maximum file size that user is allowed to upload.
 By default the maximum file size allowed is 30Mb .
