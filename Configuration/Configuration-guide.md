@@ -19,8 +19,10 @@ Login with:
 
 ### STEP 2 - Change your admin password
 As a first step you should change the default globaleaks password.
-Click on *Admin Password*
-Type "globaleaks" as *Old Password*
+
+Click on **Admin Password**
+
+Type **"globaleaks"** as *Old Password*
 
 ### STEP 3 - Configure your Node Basic Data
 Now you should configure your basic branding information about your node.
@@ -30,23 +32,39 @@ Click on Content Settings and edit the following:
 * **Name**: The name of your Node initiative (will appear in the main page)
 * **Description**: The description of your node (will appear in the main page) 
 * **Email**: The email of the node maintainer (Currently not used by the software)
-* **Tor Hidden Service**: Your Tor Hidden Service hostname (Used in notification)
-* **Tor2web Public Site**: Your Tor2web Public Site (Used in notification)
+* **Tor Hidden Service**: Your Tor Hidden Service hostname (Used in notification email)
+* **Tor2web Public Site**: Your Tor2web Public Site (Used in notification email)
 
 ### STEP 4 - Configure Email Notification
+Now you should configure the email account and related server configuration parameters, that will be used by GlobaLeaks to send out notifications related to Submission to the Receivers.
 
-### STEP 5 - Create new receivers
+TODO:
+
+### STEP 5 - Create new Receivers
+Now you should add the Receivers, that are the people handling the Submission from Whistleblowers.
+
+TODO:
 
 ### STEP 6 - Create new Context with Submission fields
+Now you are going to create the Context, representing the different topic for which your GlobaLeaks node accept Submissions, and define the Submission fields, representing the web form inquiry and data you are asking to the Whistleblower.
+
+TODO:
+
 
 
 ### STEP X - Tweak Advanced Settings
 You may need to adjust some advanced settings depending on your needs.
 
-#### Error Reporting Email
-Change error reporting email from GlobaLeaks Project default email to your own.
+Read [[Advanced Settings]] to know how to change that.
 
-TODO: List here all the advanced settings
+Those you may be most interested in are:
+* **Maximum File Size**: The maximum size of the files that can be uploaded (default 30Mb)
+* **Data Retention Policy**: After how many days the submissions will get cleaned up and automatically deleted
+-deleted (default 15 days)
+* **Error Reporting**: Where to send software exception if the software hit an unexpected bug (default info@globaleaks.org)
+
+### STEP X - Customize your node
+Now that your GlobaLeaks node is installed and configured, you may need to further customize it to adjust the text and the overall look and fell.
 
 ================================================================================================
 BELOW OLD PROCEDURE
