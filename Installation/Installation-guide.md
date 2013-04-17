@@ -10,7 +10,7 @@ To install it read the procedure for [Tor Debian](https://www.torproject.org/doc
 ```
 echo "deb http://deb.torproject.org/torproject.org <DISTRIBUTION> main" >> /etc/apt/sources.list
 gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x886DDD89
-gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
+gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | apt-key add -
 apt-get update
 apt-get install tor tor-geoipdb torsocks
 update-rc.d tor defaults # Set tor to automatically start on-boot
@@ -27,7 +27,7 @@ To install it follow the procedure below:
 ```
 echo "deb http://deb.globaleaks.org/ unstable/" >> /etc/apt/sources.list
 torsocks gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x24045008 
-gpg --export B353922AE4457748559E777832E6792624045008 | sudo apt-key add -
+gpg --export B353922AE4457748559E777832E6792624045008 | apt-key add -
 torsocks apt-get update
 torsocks apt-get install globaleaks
 update-rc.d globaleaks defaults # Set globaleaks to automatically start on-boot
