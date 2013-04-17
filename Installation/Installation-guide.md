@@ -79,7 +79,7 @@ Example: http://2rwejhgkn3c2z56g.onion
 ```
  * From Internet (with [Tor2web](http://tor2web.org) Proxy)
 ```
-Example: http://2rwejhgkn3c2z56g.tor2web.org
+Example: http://2rwejhgkn3c2z56g.tor2web.org (or .tor2web.fi - tor2web.blutmagie.de or your own)
 ```
 
 ### STEP 5 - Start globaleaks
