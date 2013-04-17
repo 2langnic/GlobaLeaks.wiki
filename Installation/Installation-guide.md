@@ -56,12 +56,6 @@ echo "HiddenServiceDir /var/globaleaks/torhs/" >> /etc/tor/torrc
 echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
 ```
 
-* Create directory to hold TorHS key
-```
-mkdir -p /var/globaleaks/torhs/
-chown debian-tor /var/globaleaks/torhs/
-```
-
 * Restart Tor
 ```
 /etc/init.d/tor restart
