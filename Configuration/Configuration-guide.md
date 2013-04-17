@@ -18,24 +18,25 @@ You can reach the admin interface with your browser in two way:
 ```
 
 And login with the following credentials:
-```
-Username: **admin**
-Password: **globaleaks**
-```
+* Username: **admin**
+* Password: **globaleaks**
 
 *Note: The interface loading may take a while, due to the High Latency of [Tor Hidden Service](https://www.torproject.org/docs/tor-hidden-service.html.en).*
 
 ### STEP 2 - Change your admin password
 As a first step you should change the default globaleaks password.
-
-Click on **Admin Password**
+```
+Click on Admin Password
+```
 
 Type **"globaleaks"** as *Old Password*
 
 ### STEP 3 - Configure GlobaLeaks Basic Data
 Now you should configure your basic branding information about your node.
-
-Click on Content Settings and edit the following:
+```
+Click on Content Settings
+```
+Fill the following data:
 * **Logo**: You should upload your logo in 140x140 pixel, png format
 * **Name**: The name of your Node initiative (will appear in the main page)
 * **Description**: The description of your node (will appear in the main page) 
@@ -45,20 +46,25 @@ Click on Content Settings and edit the following:
 
 ### STEP 4 - Configure Email Notification
 Now you should configure the email account and related server configuration parameters, that will be used by GlobaLeaks to send out notifications related to Submission to the Receivers.
+```
+Click on Notification Settings
+```
 
 TODO:
 
 ### STEP 5 - Create new Receivers
 Now you should add the Receivers, that are the people handling the Submission from Whistleblowers.
+```
+Click on Receiver
+```
 
 TODO:
 
 ### STEP 6 - Create new Context with Submission fields
 Now you are going to create the Context, representing the different topic for which your GlobaLeaks node accept Submissions, and define the Submission fields, representing the web form inquiry and data you are asking to the Whistleblower.
-
-TODO:
-
-
+```
+Click on Context
+```
 
 ### STEP X - Tweak Advanced Settings
 You may need to adjust some advanced settings depending on your needs.
@@ -69,7 +75,7 @@ Those you may be most interested in are:
 -deleted (default 15 days)
 * **Error Reporting**: Where to send software exception if the software hit an unexpected bug (default info@globaleaks.org)
 
-Read [[Advanced Configuration]] to know how to change that.
+Read [[Advanced Configuration]] to know how to change that settings.
 
 ### STEP X - Customize your node
 Now that your GlobaLeaks node is installed and configured, you may need to further customize it.
