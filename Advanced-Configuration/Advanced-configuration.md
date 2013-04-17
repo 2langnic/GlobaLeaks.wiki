@@ -168,7 +168,17 @@ You can edit them directly in /etc/init.d/globaleaks , in near future we should 
 
 In particular init let you customize:
 
+## Data Settings
+Where all the globaleaks data (database, files, logs, torhs key) will be written.
+
+```
+# WORKING_DIR
+#   must be configured with the daemon working directory
+WORKING_DIR=/var/globaleaks/
+```
+
 ## Systems Settings
+Many systems settings related to the environment and technical parameters with which globaleaks is run.
 
 ```
 # USER = [user_name]
@@ -196,6 +206,7 @@ HOSTS_LIST=127.0.0.1,localhost
 
 
 ### Network Sandboxing
+Enable or disable network sandboxing (to prevent leaks outside Tor)
 
 ```
 # NETWORKSANDBOX = 0/1
@@ -204,6 +215,9 @@ NETWORK_SANDBOXING=1
 ```
 
 ### Firewall
+Enable a strict firewall to allow, by default, only connection from localhost to localhost (Tor).
+
+If you need to open up your node to be reachable from an internal network or internet, you should tweak at the same time ALLOWED_DST_IP, ALLOWED_SRC_IP, HOSTS_LIST .
 
 ```
 # ALLOWED_DST_IP = ( ip_address1,  ip_address2, ... )
@@ -216,6 +230,7 @@ ALLOWED_DST_IP=( "127.0.0.1" )
 ```
 
 ### Tor integration
+Technical parameters for strict integration with Tor.
 
 ```
 # TORSOCKSPORT = [port_number]
@@ -229,10 +244,4 @@ TORTRANSPORT=9040
 # TORDNSPORT = [port_number]
 #   permits to configure a Tor DNS Port for outbound connections
 TORDNSPORT=5353
-```
-
-# WORKING_DIR
-#   must be configured with the daemon working directory
-WORKING_DIR=/var/globaleaks/
-
 ```
