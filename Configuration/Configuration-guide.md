@@ -24,18 +24,17 @@ And login with the following credentials:
 *Note: The interface loading may take a while, due to the High Latency of [Tor Hidden Service](https://www.torproject.org/docs/tor-hidden-service.html.en).*
 
 ### STEP 2 - Change your admin password
+
+**Click on Admin Password**
+
 As a first step you should change the default globaleaks password.
-```
-Click on Admin Password
-```
 
 Type **"globaleaks"** as *Old Password*
 
 ### STEP 3 - Configure GlobaLeaks Basic Data
+**Click on Content Settings**
 Now you should configure your basic branding information about your node.
-```
-Click on Content Settings
-```
+
 Fill the following data:
 * **Logo**: You should upload your logo in 140x140 pixel, png format
 * **Name**: The name of your Node initiative (will appear in the main page)
@@ -45,26 +44,20 @@ Fill the following data:
 * **Tor2web Public Site**: Your Tor2web Public Site (Used in notification email)
 
 ### STEP 4 - Configure Email Notification
+**Click on Notification Settings**
 Now you should configure the email account and related server configuration parameters, that will be used by GlobaLeaks to send out notifications related to Submission to the Receivers.
-```
-Click on Notification Settings
-```
 
 TODO:
 
 ### STEP 5 - Create new Receivers
+**Click on Receiver**
 Now you should add the Receivers, that are the people handling the Submission from Whistleblowers.
-```
-Click on Receiver
-```
 
 TODO:
 
 ### STEP 6 - Create new Context with Submission fields
+**Click on Context**
 Now you are going to create the Context, representing the different topic for which your GlobaLeaks node accept Submissions, and define the Submission fields, representing the web form inquiry and data you are asking to the Whistleblower.
-```
-Click on Context
-```
 
 ### STEP X - Tweak Advanced Settings
 You may need to adjust some advanced settings depending on your needs.
