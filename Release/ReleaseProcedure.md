@@ -61,14 +61,36 @@ You must first create new tags for GLBackend and GLClient. Every time either one
 
 First edit in GLBackend the **version described in setup.py**. This version string will be the new release tag name. You should edit the value of the `version` keyword argument to `setup()`. In this example we will use "0.2".
 
-Then **create a signed tag of GLBackend** and upload it with:
+
+##### STEP 1.1 - Update GLClient
+
+If you have updated GLClient, you will need to first need to tag it and rebuild it.
+
+You may **tag GLClient** with:
 
 ```
 git tag -s v0.2 -m 'globaleaks version 0.2'
 git push origin --tags
 ```
 
-Then **tag GLClient** with:
+And on the build machine rebuild it with:
+
+```
+~/GlobaLeaks/scripts/build-glclient.sh $NEW_GLCLIENT_TAG
+cat /data/website/builds/GLClient/glclient-$NEW_GLCLIENT_TAG.zip.sha224.txt
+```
+
+You will then take the above hash and place it inside of the `setup.py` of GLBackend, in the lines:
+
+```
+glclient_path = 'glclient-$NEW_GLCLIENT_TAG'
+
+def verify_glclient():
+     print "[+] Checking GLClient hash..."
+     glclient_hash = "$GLCLIENT_HASH"
+```
+
+Then **create a signed tag of GLBackend** and upload it with:
 
 ```
 git tag -s v0.2 -m 'globaleaks version 0.2'
