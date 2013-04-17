@@ -40,9 +40,7 @@ You must configure Tor to make GlobaLeaks working properly
 
 Add configuration to support our Network Sandboxing configuration:
 ```
-wget -O /tmp/torrc https://github.com/globaleaks/GLBackend/raw/master/staticdata/torrc
-TODO: Replace the command below with filesystem and remove the one above 
-cat /tmp/torrc >> /etc/tor/torrc
+cat /usr/share/globaleaks/glbackend/torrc >> /etc/tor/torrc
 ```
 This step will enable Tor listening on:
 * **9050/tcp** for Socks (where globaleaks will use Socks Client to anonymize connections)
@@ -60,6 +58,7 @@ echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
 
 * Create directory to hold TorHS key
 ```
+mkdir -p /var/globaleaks/torhs/
 chown debian-tor /var/globaleaks/torhs/
 ```
 
