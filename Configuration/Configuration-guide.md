@@ -21,7 +21,7 @@ As a first step you should change the default globaleaks password.
 Click on *Admin Password*
 Type "globaleaks" as *Old Password*
 
-## STEP 3 - Configure your Node Basic Data
+### STEP 3 - Configure your Node Basic Data
 Now you should configure your basic branding information about your node.
 
 Click on Content Settings and edit the following:
@@ -32,14 +32,15 @@ Click on Content Settings and edit the following:
 * **Tor Hidden Service**: Your Tor Hidden Service hostname (Used in notification)
 * **Tor2web Public Site**: Your Tor2web Public Site (Used in notification)
 
-## STEP 4 - Configure Email Notification
+### STEP 4 - Configure Email Notification
 
-## STEP 5 - Create new receivers
+### STEP 5 - Create new receivers
 
-## STEP 6 - Create new Context with Submission fields
+### STEP 6 - Create new Context with Submission fields
 
 
-### Adjust advanced settings
+### STEP X - Tweak Advanced Settings
+You may need to adjust some advanced settings depending on your needs.
 
 #### Error Reporting Email
 Change error reporting email from GlobaLeaks Project default email to your own.
