@@ -12,19 +12,18 @@ You can reach the admin interface with your browser in two way:
 ```
   Example: http://127.0.0.1:8082/#/login
 ```
-
 * From your Tor Hidden Service hostname with [Tor Browser Bundle](https://www.torproject.org/projects/torbrowser.html.en): 
 ```
   Example: http://2rwejhgkn3c2z56g.onion/#/login
 ```
 
-The interface loading may take a while from the Tor Hidden Service.
-
-Login with:
+And login with the following credentials:
 ```
 Username: **admin**
 Password: **globaleaks**
 ```
+
+*Note: The interface loading may take a while, due to the High Latency of [Tor Hidden Service](https://www.torproject.org/docs/tor-hidden-service.html.en).*
 
 ### STEP 2 - Change your admin password
 As a first step you should change the default globaleaks password.
@@ -64,13 +63,13 @@ TODO:
 ### STEP X - Tweak Advanced Settings
 You may need to adjust some advanced settings depending on your needs.
 
-Read [[Advanced Settings]] to know how to change that.
-
 Those you may be most interested in are:
 * **Maximum File Size**: The maximum size of the files that can be uploaded (default 30Mb)
 * **Data Retention Policy**: After how many days the submissions will get cleaned up and automatically deleted
 -deleted (default 15 days)
 * **Error Reporting**: Where to send software exception if the software hit an unexpected bug (default info@globaleaks.org)
+
+Read [[Advanced Configuration]] to know how to change that.
 
 ### STEP X - Customize your node
 Now that your GlobaLeaks node is installed and configured, you may need to further customize it.
