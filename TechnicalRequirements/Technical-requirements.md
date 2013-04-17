@@ -28,7 +28,7 @@ The following characteristics must be considered also:
 GlobaLeaks make use of email to andle Tip notificatio. To this aim you need an email account to be used to send Tip related notifications to the Receivers.
 This email account needs to be available and the respective SMTP server must support SMTPS or SMTP/TLS in order to securely manage sending capabilities.
 
-## Logo of your initiative
+## Logo Image
 You should have someone capable with design and communication to design a logo for your node.
 The log should 140x140 pixel in PNG format.
 
