@@ -1,11 +1,37 @@
 ============= THIS GUIDE HAS TO BE RE-WORKED ======= 17 APRIL 2013
 
-This document shows all the sequences, procedures and actions that the node
-admin must follow in order to complete a successful globaleaks installation.
-This version of GlobaLeaks (0.2) is currently released as **alpha quality**
-software, therefore your feedback, expectations and support is encouraged.
+The following guide let you configure a GlobaLeaks node by following the procedure and instruction reported below.
 
-## First step: change your admin password
+At the end of the procedure you will have a working globaleaks installation, capable of receiving submission anonymous that get dispatched to configured receivers.
+
+This version of GlobaLeaks (0.2) is currently released as **alpha quality** software, therefore your feedback and suggestion is extremely important.
+
+### STEP 1 - Login to admin interface
+TODO: xxxx
+
+
+## STEP 2 - Change your admin password
+As a first step you should change the default globaleaks password.
+Click on *Admin Password*
+Type "globaleaks" as *Old Password*
+
+## STEP 3 - Configure your Node Basic Data
+Now you should configure your basic branding information about your node.
+
+Click on Content Settings and edit the following:
+* **Logo**: You should upload your logo in 140x140 pixel, png format
+* **Name**: The name of your Node initiative (will appear in the main page)
+* **Description**: The description of your node (will appear in the main page) 
+* **Email**: The email of the node maintainer (Currently not used by the software)
+* **Tor Hidden Service**: Your Tor Hidden Service hostname (Used in notification)
+* **Tor2web Public Site**: Your Tor2web Public Site (Used in notification)
+
+## STEP 4 - Configure Email Notification
+
+## STEP 5 - Create new receivers
+
+## STEP 6 - Create new Context with Submission fields
+
 
 ### Adjust advanced settings
 
@@ -14,6 +40,8 @@ Change error reporting email from GlobaLeaks Project default email to your own.
 
 TODO: List here all the advanced settings
 
+================================================================================================
+BELOW OLD PROCEDURE
 ## Quick configuration GlobaLeaks
 
 ### Create your first context
