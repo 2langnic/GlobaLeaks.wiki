@@ -4,10 +4,13 @@ At the end of the procedure you will have a working globaleaks installation, cap
 
 This version of GlobaLeaks (0.2) is currently released as **alpha quality** software, therefore your feedback and suggestion is extremely important.
 
-### STEP 1 - Login to admin interface
-You should login to the admin interface of your GlobaLeaks node. 
+### STEP 1 - Access Authentication interface
 
-You can reach the admin interface with your browser in two way:
+You should access to the authentication interface to be able to login.
+
+From this interface both admin and receivers users can authenticate with username and password.
+
+You can reach the authentication interface with your browser in two way:
 * From the same computer your installed globaleaks:
 ```
   Example: http://127.0.0.1:8082/#/login
@@ -17,13 +20,16 @@ You can reach the admin interface with your browser in two way:
   Example: http://2rwejhgkn3c2z56g.onion/#/login
 ```
 
-And login with the following credentials:
+*Note: The interface loading may take a while, due to the High Latency of [Tor Hidden Service](https://www.torproject.org/docs/tor-hidden-service.html.en).*
+
+### STEP 2 - Login as admin
+You should login to the admin interface of your GlobaLeaks node. 
+
+Login with the following default credentials:
 * Username: **admin**
 * Password: **globaleaks**
 
-*Note: The interface loading may take a while, due to the High Latency of [Tor Hidden Service](https://www.torproject.org/docs/tor-hidden-service.html.en).*
-
-### STEP 2 - Change your admin password
+### STEP 3 - Change your admin password
 
 **Click on Admin Password** . As a first step you should change the default globaleaks password.
 
@@ -31,7 +37,7 @@ Change your password by filling:
 * Old Password: **globaleaks**
 * New Password: **YourOwnChoosenPassword**
 
-### STEP 3 - Configure GlobaLeaks Basic Data
+### STEP 4 - Configure GlobaLeaks Basic Data
 **Click on Content Settings** . Now you should configure your basic branding information about your node.
 
 Fill the following data:
@@ -44,7 +50,7 @@ Fill the following data:
 * **Tor Hidden Service**: Your Tor Hidden Service hostname (Used in notification email)
 * **Tor2web Public Site**: Your Tor2web Public Site (Used in notification email)
 
-### STEP 4 - Configure Email Notification
+### STEP 5 - Configure Email Notification
 **Click on Notification Settings** . Now you should configure the email account and related server configuration parameters, that will be used by GlobaLeaks to send out notifications related to Submission to the Receivers.
 
 We suggest you to setup a dedicated email account to send out notifications of GlobaLeaks.
@@ -56,24 +62,24 @@ Fill the following data:
 * **SMTP Port**: The port used to send email out (It maybe 465 or 587 depending on server settings)
 * **Transport Security**: The Security of SMTP (SMTP/TLS is at tcp port 587, but SMTP/SSL is at 465)
 
-### STEP 5 - Create new Receivers
+### STEP 6 - Create new Receivers
 **Click on Receiver**. Now you should add the Receivers, that are the people handling the Submission from Whistleblowers.
 
 Add the first receiver by filling the following data then click **Add** .
 * **Name**: The email account your are going to use as a username to authenticated to send email
 * **Email**: Password of the email account
-* **Password**: The SMTP server you use to send email with this account
+* **Password**: The password that the receiver will use
 
 Now you should add some other detail for the receiver and then click **Save**
 * **Picture**: Upload the picture of the receiver (this will be shown on Whistleblower submission interface)
 * **Description**: A brief description of the Receiver
 
-### STEP 6 - Create new Context & Submission fields
-**Click on Context** . Now you are going to create the Context, representing the different topic for which your GlobaLeaks node accept Submissions, and define the Submission fields, representing the web form inquiry and data you are asking to the Whistleblower.
+### STEP 7 - Create new Context & Submission fields
+**Click on Context** . 
+Now you are going to create the:
+* **Context**: Represent the different topic for which your GlobaLeaks node accept Submissions
+* **Submission fields**: Represent the web form inquiry and data you are asking to the Whistleblower
 
-
-
-### STEP - Review your submission fields
 
 ### STEP X - Tweak Advanced Settings
 You may need to adjust some advanced settings depending on your needs.
