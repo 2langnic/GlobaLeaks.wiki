@@ -7,7 +7,9 @@ While GlobaLeaks is designed to run over multiple operating systems, we official
 * [Ubuntu 12.04 LTS](http://releases.ubuntu.com/precise/)
 * [Debian Wheezy](http://www.debian.org/releases/testing/)
 
-You are advised to use one of these two Linux distributions in order to achive better compatibility and reliability purposes.
+You are advised to use one of these two Linux distributions in order to achive better compatibility and reliability purposes. 
+
+If for whatever reason you would like to experiment GlobaLeaks on another Linux distribution, be advised that you need at least Python 2.7 and you may encounter packaging-related issue.
 
 ## Server Sizing
 GlobaLeaks does need to have a dedicated server to properly and securely run with enough resources.
