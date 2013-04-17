@@ -166,6 +166,10 @@ The globaleaks init script is configurable in several parameters depending on yo
 
 You can edit them directly in /etc/init.d/globaleaks , in near future we should split those info to a dedicated config file.
 
+In particular init let you customize:
+
+## Systems Settings
+
 ```
 # USER = [user_name]
 #   permits to configure the USER privileges of the globaleaks process
@@ -175,14 +179,33 @@ USER=globaleaks
 #   permits to configure the GROUP privileges of the globaleaks process
 GROUP=globaleaks
 
+# LISTENINGPORT = [port_number]
+#   permits to configure a port at which globaleaks process will bind to
+LISTENING_PORT=8082
+```
+
+### Virtualhost
+
+Virtual hosts from which globaleaks respond to (other than TorHS)
+
+```
 # HOST = [ip_address, hostname, other_hostname]
 #   permits to configure a list of hosts at which globaleaks will be reachable
 HOSTS_LIST=127.0.0.1,localhost
+```
 
+
+### Network Sandboxing
+
+```
 # NETWORKSANDBOX = 0/1
 #   permits to enable network sandboxing; requires iptables
 NETWORK_SANDBOXING=1
+```
 
+### Firewall
+
+```
 # ALLOWED_DST_IP = ( ip_address1,  ip_address2, ... )
 #   permits to configure a list of ip address used for outbound connections
 ALLOWED_SRC_IP=( "127.0.0.1" )
@@ -190,11 +213,11 @@ ALLOWED_SRC_IP=( "127.0.0.1" )
 # ALLOWED_SRC_IP = ( ip_address1,  ip_address2, ... )
 #   permits to configure a list of ip address used for inbound connections
 ALLOWED_DST_IP=( "127.0.0.1" )
+```
 
-# LISTENINGPORT = [port_number]
-#   permits to configure a port at which globaleaks process will bind to
-LISTENING_PORT=8082
+### Tor integration
 
+```
 # TORSOCKSPORT = [port_number]
 #   permits to configure a Tor Sock Port for outbound connections
 TORSOCKSPORT=9050
@@ -206,6 +229,7 @@ TORTRANSPORT=9040
 # TORDNSPORT = [port_number]
 #   permits to configure a Tor DNS Port for outbound connections
 TORDNSPORT=5353
+```
 
 # WORKING_DIR
 #   must be configured with the daemon working directory
