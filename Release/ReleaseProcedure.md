@@ -28,6 +28,7 @@ incoming = /data/deb/mini-dinstall/incoming
 
 Install mini-dinstall
 
+```
 $ cat ~/.mini-dinstall.conf
 [DEFAULT]
 architectures = all, i386
@@ -46,6 +47,7 @@ release_label = GlobaLeaks Debian Repository
 
 [unstable]
 release_suite = main
+```
 
 ## Security consideration
 Opsec is important. Consider it when doing a globaleaks release.
@@ -57,18 +59,21 @@ TODO: write here the steps to be done for the release of a new updated version
 
 You must first create new tags for GLBackend and GLClient. Every time either one of these is updated a new release version must be created.
 
-* First edit in GLBackend the version described in setup.py. This version string will be the new release tag name. You should edit the value of the `version` keyword argument to `setup()`. In this example we will use "0.2".
+First edit in GLBackend the **version described in setup.py**. This version string will be the new release tag name. You should edit the value of the `version` keyword argument to `setup()`. In this example we will use "0.2".
 
-* Then create a signed tag of GLBackend and upload it with:
+Then **create a signed tag of GLBackend** and upload it with:
 
-    git tag -s v0.2 -m 'globaleaks version 0.2'
-    git push origin --tags
+```
+git tag -s v0.2 -m 'globaleaks version 0.2'
+git push origin --tags
+```
 
-* Then tag GLClient with:
+Then **tag GLClient** with:
 
-    git tag -s v0.2 -m 'globaleaks version 0.2'
-    git push origin --tags
-
+```
+git tag -s v0.2 -m 'globaleaks version 0.2'
+git push origin --tags
+```
 
 ### STEP 2 - Build GlobaLeaks Package
 
@@ -76,25 +81,31 @@ Now login to your shiny build machine and run the script inside of the GlobaLeak
 
 If GlobaLeaks is not cloned, clone it now:
 
-    git clone https://github.com/globaleaks/GlobaLeaks.git
-    ~/GlobaLeaks
+```
+git clone https://github.com/globaleaks/GlobaLeaks.git
+~/GlobaLeaks
+```
 
 Now run the build script:
 
-     cd ~/GlobaLeaks/scripts/
-     git pull
-     ./build.sh v0.2 v0.2
+```
+cd ~/GlobaLeaks/scripts/
+git pull
+./build.sh v0.2 v0.2
+```
 
 This will create the build for the tag v0.2.
 
 ### STEP 3 - Update Changelog
 You should update the [[Changelog]] file with a description of all the changes of the software. The changelog should be structured as following:
 
-    globaleaks ($VERSION_NUMBER) unstable; urgency=low
+```
+globaleaks ($VERSION_NUMBER) unstable; urgency=low
 
-      * First alpha release of globaleaks
+  * First alpha release of globaleaks
 
-     -- GlobaLeaks software signing key <info@globaleaks.org>  Tue, 16 Apr 2013 12:06:08 +0000
+ -- GlobaLeaks software signing key <info@globaleaks.org>  Tue, 16 Apr 2013 12:06:08 +0000
+```
 
 It is important that the $VERSION_NUMBER is always different and that the  "GlobaLeaks software signing key <info@globaleaks.org>" is used in the bottom line.
 
