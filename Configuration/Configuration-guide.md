@@ -1,3 +1,5 @@
+============= THIS GUIDE HAS TO BE RE-WORKED ======= 17 APRIL 2013
+
 This document shows all the sequences, procedures and actions that the node
 admin must follow in order to complete a successful globaleaks installation.
 This version of GlobaLeaks (0.2) is currently released as **alpha quality**
