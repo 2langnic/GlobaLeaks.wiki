@@ -4,42 +4,103 @@ This is the procedure to release a software version
 
 Reference Ticket: https://github.com/globaleaks/GlobaLeaks/issues/95
 
+## Pre-requisites
+
+You should have setup a build machine with the following installed pre-requisites:
+
+### STEP 1 - Setup GLClient development environment
+Install GlobaLeaks Client development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment) .
+
+Install GlobaLeaks Backend development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
+
+### STEP 2 - Setup GLBackend development environment
+git clone https://github.com/globaleaks/GlobaLeaks.git
+
+### STEP 3 - Setup debian packaging related dependencies
+
+XXX: Install debuild, 
+
+Configure dput
+
+[local]
+method = local
+incoming = /data/deb/mini-dinstall/incoming
+
+Install mini-dinstall
+
+$ cat ~/.mini-dinstall.conf
+[DEFAULT]
+architectures = all, i386
+archivedir = /data/deb/
+archive_style = flat
+poll_time = 10
+extra_keyrings = .gnupg/pubring.gpg
+
+verify_sigs = 0
+mail_to = info@globaleaks.org
+
+generate_release = 1
+release_origin = Hermes
+release_codename = unstable
+release_label = GlobaLeaks Debian Repository
+
+[unstable]
+release_suite = main
+
 ## Security consideration
-TODO: write here security consideration about release process
+Opsec is important. Consider it when doing a globaleaks release.
 
 ## Step by Step Release
 TODO: write here the steps to be done for the release of a new updated version
 
 ### STEP 1 - Tag Github release
-TODO: Describe how to tag GLC and GLB release
 
-### STEP 2 - Setup Development Environment
-Install GlobaLeaks Client development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment) .
+You must first create new tags for GLBackend and GLClient. Every time either one of these is updated a new release version must be created.
 
-Install GlobaLeaks Backend development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
+* First edit in GLBackend the version described in setup.py. This version string will be the new release tag name. You should edit the value of the `version` keyword argument to `setup()`. In this example we will use "0.2".
 
-### STEP 3 - Install GLBackend Build Environment
-git clone https://github.com/globaleaks/GlobaLeaks.git
+* Then create a signed tag of GLBackend and upload it with:
 
-TODO: Next Step
+    git tag -s v0.2 -m 'globaleaks version 0.2'
+    git push origin --tags
 
-### STEP X - Build GlobaLeaks Package
+* Then tag GLClient with:
 
-TODO: How to build the package
+    git tag -s v0.2 -m 'globaleaks version 0.2'
+    git push origin --tags
 
-### STEP X - Create debian package
-cmdline
 
-### STEP X - Digitally sign with PGP the package
-cmdline
+### STEP 2 - Build GlobaLeaks Package
 
-### STEP X - Publish the file to deb.globaleaks.org
-cmdline
+Now login to your shiny build machine and run the script inside of the GlobaLeaks repository.
 
-### STEP X - Update Changelog
-You should update the [[Changelog]] file with a description of all the changes of the software
+If GlobaLeaks is not cloned, clone it now:
 
-### STEP X - Communicate new release
+    git clone https://github.com/globaleaks/GlobaLeaks.git
+    ~/GlobaLeaks
+
+Now run the build script:
+
+     cd ~/GlobaLeaks/scripts/
+     git pull
+     ./build.sh v0.2 v0.2
+
+This will create the build for the tag v0.2.
+
+### STEP 3 - Update Changelog
+You should update the [[Changelog]] file with a description of all the changes of the software. The changelog should be structured as following:
+
+    globaleaks ($VERSION_NUMBER) unstable; urgency=low
+
+      * First alpha release of globaleaks
+
+     -- GlobaLeaks software signing key <info@globaleaks.org>  Tue, 16 Apr 2013 12:06:08 +0000
+
+It is important that the $VERSION_NUMBER is always different and that the  "GlobaLeaks software signing key <info@globaleaks.org>" is used in the bottom line.
+
+If this is not done, then debian will get angry. Be sure to update both the [[Changelog]] file and the changelog file located in `GLBackend/debian/changelog`.
+
+### STEP 4 - Communicate new release
 * Prepare email message for announcement
 * Send an email to mailing lists
 * Send a Tweet (and retweet trough other social accounts)
