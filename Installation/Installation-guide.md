@@ -98,6 +98,3 @@ Please note that starting up globaleaks, will enforce with iptables:
 
 ### STEP 6 - Start configuring globaleaks
 Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
-
-
-For its configuration please refer to the following guidelines: [[Linux Init Script]]
