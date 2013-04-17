@@ -68,8 +68,10 @@ Now you should add some other detail for the receiver and then click **Save**
 * **Picture**: Upload the picture of the receiver (this will be shown on Whistleblower submission interface)
 * **Description**: A brief description of the Receiver
 
-### STEP 6 - Create new Context with Submission fields
+### STEP 6 - Create new Context & Submission fields
 **Click on Context** . Now you are going to create the Context, representing the different topic for which your GlobaLeaks node accept Submissions, and define the Submission fields, representing the web form inquiry and data you are asking to the Whistleblower.
+
+
 
 ### STEP - Review your submission fields
 
