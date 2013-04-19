@@ -128,7 +128,7 @@ Now run the build script:
 ```
 cd ~/GlobaLeaks/scripts/
 git pull
-./build.sh v0.2 v0.2
+./build-glbackend.sh v0.2
 ```
 
 This will create the build for the tag v0.2.
