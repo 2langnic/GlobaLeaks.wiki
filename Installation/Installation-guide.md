@@ -26,7 +26,7 @@ A user **globaleaks** will be created automatically on the system.
 To install it follow the procedure below:
 ```
 echo "deb http://deb.globaleaks.org/ unstable/" >> /etc/apt/sources.list
-torsocks gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x24045008 
+torsocks gpg --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 0x24045008
 gpg --export B353922AE4457748559E777832E6792624045008 | apt-key add -
 torsocks apt-get update
 torsocks apt-get install globaleaks
