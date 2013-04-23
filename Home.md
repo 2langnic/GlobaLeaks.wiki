@@ -8,7 +8,7 @@ It's possible to read about the functional and technical [[Architecture]] of Glo
 Here the you can access the [[Changelog]] detailing Feature improvements and bugfixes.
  
 ## Setup guide
-Below you can find the technical and operational documentation for the setup of a GlobaLeaks Whistleblowing Site by a Linux person.
+Below you can find the technical and operational documentation for setting up a GlobaLeaks based Whistleblowing Site by a someone with basic Linux knowledge.
  * [[Technical Requirements]] to setup GlobaLeaks
  * [[Installation Guide]] on how securely setup Globaleaks
  * [[Configuration Guide]] on how to configure GlobaLeaks
@@ -26,11 +26,11 @@ Below you can find the documents relevant to the GlobaLeaks security and anonymi
 GlobaLeaks 0.2 development is split into two repositories: [GLClient](https://github.com/globaleaks/GLClient.git) and
 [GLBackend](https://github.com/globaleaks/GLBackend.git).
 
-The first thing to look at in order to understand the jargon used across the
-project is the [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
-Then to get a birdseye view of what to expect from the GlobaLeaks internals the
+The first thing to look at, in order to understand the jargon used across the
+project, is the [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
+Then, to get a bird-eye view of what to expect from GlobaLeaks' internals, read the
 [API Specifcation](https://github.com/globaleaks/GlobaLeaks/wiki/API-Specification)
-To get a deeper understanding of GlobaLeaks you should read the
+To get a deeper understanding of GlobaLeaks' architecture you should read the
 [Architecture Document](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture).
 For a general understanding of the project at large, you can read the [GlobaLeaks Project Plan](https://docs.google.com/document/d/1vJDGwebP8GOavZ6EniAnKeAwBBc6lHkMJ-ux1AHxCc8/pub)
 
