@@ -1,4 +1,4 @@
-** GlobaLeaks useful pages **
+* GlobaLeaks useful pages *
 
 ** Globaleaks Guides and Howto **
   * [Installation](https://github.com/globaleaks/GlobaLeaks/wiki/Installation-guide)
