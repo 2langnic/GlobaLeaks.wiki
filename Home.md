@@ -8,7 +8,7 @@ It's possible to read about the functional and technical [[Architecture]] of Glo
 Here the you can access the [[Changelog]] detailing Feature improvements and bugfixes.
  
 ## Setup guide
-Below you can find the technical and operational documentation for setting up a GlobaLeaks based Whistleblowing Site by a someone with basic Linux knowledge.
+The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site by someone with basic Linux knowledge.
  * [[Technical Requirements]] to setup GlobaLeaks
  * [[Installation Guide]] on how securely setup Globaleaks
  * [[Configuration Guide]] on how to configure GlobaLeaks
@@ -17,7 +17,7 @@ Below you can find the technical and operational documentation for setting up a 
  * [[Advanced Configuration]] on how to tweak deeply how globaleaks works (settings.py, commandline, init script)
 
 ## Security
-Below you can find the documents relevant to the GlobaLeaks security and anonymity protection
+Listed in the following are the documents relevant to the GlobaLeaks security and anonymity protection
  * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks with overall security consideration
  * [Application Security Design and Details](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks
  * [[Operating System Security]] features that are applied by GlobaLeaks
