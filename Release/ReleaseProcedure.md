@@ -77,8 +77,9 @@ And on the build machine rebuild it with:
 
 ```
 ~/GlobaLeaks/scripts/build-glclient.sh $NEW_GLCLIENT_TAG
-cat /data/website/builds/GLClient/glclient-$NEW_GLCLIENT_TAG.zip.sha224.txt
 ```
+
+The hash of the new GLClient build will be shown in the output of the command as well as the new .zip filename.
 
 You will then take the above hash and place it inside of the `setup.py` of GLBackend, in the lines:
 
