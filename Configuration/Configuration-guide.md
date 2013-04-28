@@ -89,9 +89,9 @@ The Context configuration procedure is as follow:
 Now you can manage the *Submission Fields* in the *Fields* section of the context editing area, by clicking *Add field* .
 
 The submission fields can be configured to create the submission forms with the following information:
-* **Name:** TODO
-* **Label:** TODO
-* **Hint:** TODO
+* **Name:** a short string that represents the field (ex. my title, will not be visualized)
+* **Label:** What is the title of the field (will be visualized to the submitter)
+* **Hint:** What is shown on mouseover to explain the meaning of this field (will be visualized to the submitter)
 * **Required:** Yes/No
 * **Type:** Radio Buttons, Drop Menu (Select), Multi-Select, Checkboxes, Paragraph(s), Number, Url, Phone, Email
 
@@ -101,7 +101,7 @@ By default there are two Fields (that can be modified):
 * Headline
 * Description
 
-### STEP X - Tweak Advanced Settings
+### STEP 8 - Tweak Advanced Settings
 You may need to adjust some advanced settings depending on your needs.
 
 Those you may be most interested in are:
@@ -112,7 +112,7 @@ Those you may be most interested in are:
 
 Read [[Advanced Configuration]] to know how to change that settings.
 
-### STEP X - Customize your node
+### STEP 9 - Customize your node
 Now that your GlobaLeaks node is installed and configured, you may need to further customize it.
 
 Please follow the [[Customization Guide]] to adjust the text, css and overall look and feel.
