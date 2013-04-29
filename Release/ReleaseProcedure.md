@@ -76,7 +76,7 @@ You may **tag GLClient** with:
 
 And on the build machine rebuild it with:
 
-    ~/GlobaLeaks/scripts/build-glclient.sh $NEW_GLCLIENT_TAG
+    ./GlobaLeaks/scripts/build-glclient.sh $NEW_GLCLIENT_TAG
 
 The hash of the new GLClient build will be shown in the output of the command as well as the new .zip filename.
 
@@ -116,14 +116,9 @@ If this is not done, then debian will get angry. Be sure to update both the [[Ch
 
 Now login to your shiny build machine and run the script inside of the GlobaLeaks repository.
 
-If GlobaLeaks is not cloned, clone it now:
-
-    git clone https://github.com/globaleaks/GlobaLeaks.git
-    ~/GlobaLeaks
-
 Now run the build script:
 
-    cd ~/GlobaLeaks/scripts/
+    cd GlobaLeaks/scripts/
     git pull
     ./build-glbackend.sh v0.2
 
