@@ -8,7 +8,11 @@ Reference Ticket: https://github.com/globaleaks/GlobaLeaks/issues/95
 
 You should have setup a build machine with the following installed pre-requisites:
 
-### STEP 1 - Setup GLClient/GLBackend Development Wnvironments
+### STEP 1 - Setup GLClient/GLBackend Development Environments
+
+    mkdir -p /data/globaleaks
+    cd /data/globaleaks
+
 Install GlobaLeaks Client development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment) .
 
 Install GlobaLeaks Backend development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
