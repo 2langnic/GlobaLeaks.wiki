@@ -8,12 +8,12 @@ Reference Ticket: https://github.com/globaleaks/GlobaLeaks/issues/95
 
 You should have setup a build machine with the following installed pre-requisites:
 
-### STEP 1 - Setup GLClient development environment
+### STEP 1 - Setup GLClient/GLBackend Development Wnvironments
 Install GlobaLeaks Client development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment) .
 
 Install GlobaLeaks Backend development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
 
-### STEP 2 - Setup GLBackend development environment
+### STEP 2 - Setup GLobaLeaks Release Build Environment
 git clone https://github.com/globaleaks/GlobaLeaks.git
 
 ### STEP 3 - Setup debian packaging related dependencies
