@@ -7,14 +7,13 @@ You must install Tor to properly expose GlobaLeaks as a Tor Hidden Service (HS)
 
 To install it read the procedure for [Tor Debian](https://www.torproject.org/docs/debian) installation howto or shortly (replacing DISTRIBUTION with your Debian distribution):
 
-```
-echo "deb http://deb.torproject.org/torproject.org <DISTRIBUTION> main" >> /etc/apt/sources.list
-gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x886DDD89
-gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | apt-key add -
-apt-get update
-apt-get install tor tor-geoipdb torsocks
-update-rc.d tor defaults # Set tor to automatically start on-boot
-```
+    echo "deb http://deb.torproject.org/torproject.org <DISTRIBUTION> main" >> /etc/apt/sources.list
+    gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x886DDD89
+    gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | apt-key add -
+    apt-get update
+    apt-get install tor tor-geoipdb torsocks
+    update-rc.d tor defaults # Set tor to automatically start on-boot
+
 
 ### STEP 2 - Install GlobaLeaks
 Now you are going to install globaleaks, all of the operations must be run as root.
@@ -24,14 +23,14 @@ The installation procedure is anonymized trough Tor.
 A user **globaleaks** will be created automatically on the system.
 
 To install it follow the procedure below:
-```
-echo "deb http://deb.globaleaks.org/ unstable/" >> /etc/apt/sources.list
-torsocks gpg --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 0x24045008
-gpg --export B353922AE4457748559E777832E6792624045008 | apt-key add -
-torsocks apt-get update
-torsocks apt-get install globaleaks
-update-rc.d globaleaks defaults # Set globaleaks to automatically start on-boot
-```
+
+    echo "deb http://deb.globaleaks.org/ unstable/" >> /etc/apt/sources.list
+    torsocks gpg --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 0x24045008
+    gpg --export B353922AE4457748559E777832E6792624045008 | apt-key add -
+    torsocks apt-get update
+    torsocks apt-get install globaleaks
+    update-rc.d globaleaks defaults # Set globaleaks to automatically start on-boot
+
 
 The first time you install globaleaks it will take some time for it to install the python dependencies with pip.
 
@@ -41,9 +40,9 @@ Now GlobaLeaks is installed and all it's own data (db, files, logs) are written 
 You must configure Tor to make GlobaLeaks working properly
 
 Add configuration to support our Network Sandboxing configuration:
-```
-cat /usr/share/globaleaks/glbackend/torrc >> /etc/tor/torrc
-```
+
+    cat /usr/share/globaleaks/glbackend/torrc >> /etc/tor/torrc
+
 This step will enable Tor listening on:
 * **9050/tcp** for Socks (where globaleaks will use Socks Client to anonymize connections)
 * **9040/tcp** for TransPort (where iptables's driven network sandbox will redirect all possible connection leaks of globaleaks)
@@ -53,20 +52,19 @@ This step will enable Tor listening on:
 
 To configure Tor HS you must:
 * Add to /etc/tor/torrc two additional configuration line 
-```
-echo "HiddenServiceDir /var/globaleaks/torhs/" >> /etc/tor/torrc
-echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
-```
+
+    echo "HiddenServiceDir /var/globaleaks/torhs/" >> /etc/tor/torrc
+    echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
 
 * Restart Tor
-```
-/etc/init.d/tor restart
-```
+
+    /etc/init.d/tor restart
+
 * Read a file containing your Tor HS hostname (that's a Tor generated files upon restart)
-```
-cat /var/globaleaks/torhs/hostname
-2rwejhgkn3c2z56g.onion
-```
+
+    cat /var/globaleaks/torhs/hostname
+    2rwejhgkn3c2z56g.onion
+
 * Write it down your Tor Hidden Service hostname
 
 You need to write down your **Tor Hidden Service hostname**
@@ -74,23 +72,21 @@ You need to write down your **Tor Hidden Service hostname**
 This URL will let your globaleaks to became immediately accessible from Tor and Internet (without the strict need to have a registered public IP or a public hostname)
 
  * From Tor Darknet (Access with [Tor Browser Bundle](https://www.torproject.org/projects/torbrowser.html.en) directly on .onion address)
-```
-Example: http://2rwejhgkn3c2z56g.onion
-```
+
+    Example: http://2rwejhgkn3c2z56g.onion
+
  * From Internet (with [Tor2web](http://tor2web.org) Proxy)
-```
-Example: http://2rwejhgkn3c2z56g.tor2web.org (or your own or .tor2web.fi or .tor2web.blutmagie.de)
-```
+
+    Example: http://2rwejhgkn3c2z56g.tor2web.org (or your own or .tor2web.fi or .tor2web.blutmagie.de)
 
 ### STEP 5 - Start globaleaks
 Now start globaleaks and check in the output that the application is starting properly.
-```
-/etc/init.d/globaleaks start
-```
+
+    /etc/init.d/globaleaks start
 
 Please note that starting up globaleaks, will enforce with iptables:
 * **network sandboxing** for user "globaleaks (all process's connections established by software running as user "globaleaks" are forced to go trough Tor)
 * **firewall rules** for listening port of globaleaks 8082/tcp
 
-### STEP 6 - Configure Globaleaks
+### STEP 6 - Configure GlobaLeaks
 Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
