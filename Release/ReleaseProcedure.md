@@ -22,7 +22,7 @@ Install GlobaLeaks Backend development environment following the procedure at [S
 
 ### STEP 3 - Setup debian packaging related dependencies
 
-    apt-get install mini-dinstall dput python-stdeb
+    apt-get install mini-dinstall dput python-stdeb devscript
 
 Configure dput
 
