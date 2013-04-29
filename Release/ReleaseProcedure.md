@@ -22,6 +22,8 @@ Install GlobaLeaks Backend development environment following the procedure at [S
 
 Configure dput
 
+    cat ~/.dput.cf
+
     [local]
     method = local
     incoming = /data/deb/mini-dinstall/incoming
@@ -29,16 +31,15 @@ Configure dput
 Configure mini-dinstall
 
     cat ~/.mini-dinstall.conf
+
     [DEFAULT]
     architectures = all, i386
     archivedir = /data/deb/
     archive_style = flat
     poll_time = 10
     extra_keyrings = .gnupg/pubring.gpg
-
     verify_sigs = 0
     mail_to = info@globaleaks.org
-
     generate_release = 1
     release_origin = Hermes
     release_codename = unstable
