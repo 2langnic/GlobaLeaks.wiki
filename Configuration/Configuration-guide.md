@@ -10,13 +10,12 @@ From this interface both admin and receivers users can authenticate with usernam
 
 You can reach the authentication interface with your browser in two way:
 * From the same computer your installed globaleaks:
-```
-  Example: http://127.0.0.1:8082/#/login
-```
+
+    Example: http://127.0.0.1:8082/#/login
+
 * From your Tor Hidden Service hostname with [Tor Browser Bundle](https://www.torproject.org/projects/torbrowser.html.en): 
-```
-  Example: http://2rwejhgkn3c2z56g.onion/#/login
-```
+
+    Example: http://2rwejhgkn3c2z56g.onion/#/login
 
 *Note: The interface loading may take a while, due to the High Latency of [Tor Hidden Service](https://www.torproject.org/docs/tor-hidden-service.html.en).*
 
