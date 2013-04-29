@@ -14,40 +14,38 @@ Install GlobaLeaks Client development environment following the procedure at [Se
 Install GlobaLeaks Backend development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
 
 ### STEP 2 - Setup GLobaLeaks Release Build Environment
-git clone https://github.com/globaleaks/GlobaLeaks.git
+    git clone https://github.com/globaleaks/GlobaLeaks.git
 
 ### STEP 3 - Setup debian packaging related dependencies
 
-XXX: Install debuild, 
+    apt-get install mini-dinstall dput
 
 Configure dput
 
-[local]
-method = local
-incoming = /data/deb/mini-dinstall/incoming
+    [local]
+    method = local
+    incoming = /data/deb/mini-dinstall/incoming
 
-Install mini-dinstall
+Configure mini-dinstall
 
-```
-$ cat ~/.mini-dinstall.conf
-[DEFAULT]
-architectures = all, i386
-archivedir = /data/deb/
-archive_style = flat
-poll_time = 10
-extra_keyrings = .gnupg/pubring.gpg
+    cat ~/.mini-dinstall.conf
+    [DEFAULT]
+    architectures = all, i386
+    archivedir = /data/deb/
+    archive_style = flat
+    poll_time = 10
+    extra_keyrings = .gnupg/pubring.gpg
 
-verify_sigs = 0
-mail_to = info@globaleaks.org
+    verify_sigs = 0
+    mail_to = info@globaleaks.org
 
-generate_release = 1
-release_origin = Hermes
-release_codename = unstable
-release_label = GlobaLeaks Debian Repository
+    generate_release = 1
+    release_origin = Hermes
+    release_codename = unstable
+    release_label = GlobaLeaks Debian Repository
 
-[unstable]
-release_suite = main
-```
+    [unstable]
+    release_suite = main
 
 ## Security consideration
 Opsec is important. Consider it when doing a globaleaks release.
@@ -68,16 +66,12 @@ If you have updated GLClient, you will need to first need to tag it and rebuild 
 
 You may **tag GLClient** with:
 
-```
-git tag -s v0.2 -m 'globaleaks version 0.2'
-git push origin --tags
-```
+    git tag -s v0.2 -m 'globaleaks version 0.2'
+    git push origin --tags
 
 And on the build machine rebuild it with:
 
-```
-~/GlobaLeaks/scripts/build-glclient.sh $NEW_GLCLIENT_TAG
-```
+    ~/GlobaLeaks/scripts/build-glclient.sh $NEW_GLCLIENT_TAG
 
 The hash of the new GLClient build will be shown in the output of the command as well as the new .zip filename.
 
@@ -119,18 +113,14 @@ Now login to your shiny build machine and run the script inside of the GlobaLeak
 
 If GlobaLeaks is not cloned, clone it now:
 
-```
-git clone https://github.com/globaleaks/GlobaLeaks.git
-~/GlobaLeaks
-```
+    git clone https://github.com/globaleaks/GlobaLeaks.git
+    ~/GlobaLeaks
 
 Now run the build script:
 
-```
-cd ~/GlobaLeaks/scripts/
-git pull
-./build-glbackend.sh v0.2
-```
+    cd ~/GlobaLeaks/scripts/
+    git pull
+    ./build-glbackend.sh v0.2
 
 This will create the build for the tag v0.2.
 
