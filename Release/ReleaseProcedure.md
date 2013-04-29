@@ -22,7 +22,7 @@ Install GlobaLeaks Backend development environment following the procedure at [S
 
 ### STEP 3 - Setup debian packaging related dependencies
 
-    apt-get install mini-dinstall dput python-stdeb devscripts
+    apt-get install mini-dinstall dput
 
 Configure dput
 
@@ -71,14 +71,12 @@ If you have updated GLClient, you will need to first need to tag it and rebuild 
 
 You may **tag GLClient** with:
 
-    cd /data/globaleaks/GLClient
     git tag -s v0.2 -m 'globaleaks version 0.2'
     git push origin --tags
 
 And on the build machine rebuild it with:
 
-    cd /data/globaleaks/
-    ./GlobaLeaks/scripts/build-glclient.sh $NEW_GLCLIENT_TAG
+    ~/GlobaLeaks/scripts/build-glclient.sh $NEW_GLCLIENT_TAG
 
 The hash of the new GLClient build will be shown in the output of the command as well as the new .zip filename.
 
@@ -94,9 +92,10 @@ def verify_glclient():
 
 Then **create a signed tag of GLBackend** and upload it with:
 
-    cd /data/globaleaks/GLBackend
-    git tag -s v0.2 -m 'globaleaks version 0.2'
-    git push origin --tags
+```
+git tag -s v0.2 -m 'globaleaks version 0.2'
+git push origin --tags
+```
 
 ### STEP 2 - Update Changelog
 You should update the [[Changelog]] file with a description of all the changes of the software. The changelog should be structured as following:
@@ -117,10 +116,16 @@ If this is not done, then debian will get angry. Be sure to update both the [[Ch
 
 Now login to your shiny build machine and run the script inside of the GlobaLeaks repository.
 
+If GlobaLeaks is not cloned, clone it now:
+
+    git clone https://github.com/globaleaks/GlobaLeaks.git
+    ~/GlobaLeaks
+
 Now run the build script:
 
-    cd /data/globaleaks
-    ./GlobaLeaks/scripts/build-glbackend.sh v0.2
+    cd ~/GlobaLeaks/scripts/
+    git pull
+    ./build-glbackend.sh v0.2
 
 This will create the build for the tag v0.2.
 
