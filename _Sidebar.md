@@ -8,5 +8,5 @@
   * [Advanced Configuration](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration)
 
 ** Globaleaks Development **
-  * [GLBackend](https://github.com/globaleaks/GlobaLeaks/wiki/Home#GLBackend)
-  * [GLClient](https://github.com/globaleaks/GlobaLeaks/wiki/Home#GLClient)
+  * [GLBackend](https://github.com/globaleaks/GLBackend/wiki)
+  * [GLClient](https://github.com/globaleaks/GLClient/wiki)
