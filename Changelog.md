@@ -1,4 +1,5 @@
-## 0.2.0 (April 17, 2013)
+
+## 0.2.0 (April 17, 2013) - GLOBALEAKS IS STILL NOT RELEASED
 
 First release of GlobaLeaks 0.2.
 
