@@ -28,8 +28,6 @@ GlobaLeaks 0.2 development is split into two repositories: [GLClient](https://gi
 
 The first thing to look at, in order to understand the jargon used across the
 project, is the [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
-Then, to get a bird-eye view of what to expect from GlobaLeaks' internals, read the
-[API Specifcation](https://github.com/globaleaks/GlobaLeaks/wiki/API-Specification)
 To get a deeper understanding of GlobaLeaks' architecture you should read the
 [Architecture Document](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture).
 For a general understanding of the project at large, you can read the [GlobaLeaks Project Plan](https://docs.google.com/document/d/1vJDGwebP8GOavZ6EniAnKeAwBBc6lHkMJ-ux1AHxCc8/pub)
