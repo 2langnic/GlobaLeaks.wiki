@@ -1,3 +1,5 @@
+# DO NOT USE THIS API PAGE - IS OUTDATED AND INCOMPLETE AS PER 1 MAY 2013 
+
 # Summary
 
 This is a breif summary of the REST API specification.
