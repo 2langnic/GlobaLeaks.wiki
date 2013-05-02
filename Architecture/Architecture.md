@@ -26,7 +26,7 @@ The user of GlobaLeaks that accesses it through a tor2web node will not be anony
 
 This is the public website of the initiative. It will be through such website that the Whistleblower will discover of the initiative, get directions on how to stay safe and get delivered a copy of GLClient software.
 
-# GlobaLeaks Components
+# GlobaLeaks Softwares
 
 ### GlobaLeaks
 
@@ -160,7 +160,7 @@ Each Tip also has a comment board that allows secure communication between Recei
 
 Comments contain the name of the Author (Receiver name, or the more generic "Whistleblower")
 
-# Node Setting
+# Node Settings
 
 An Administrator configure using the web interface, Node texts, capabilities, contexts, receivers and Notification settings.
 
@@ -173,11 +173,3 @@ Notification by default is an email sent by GLBackend, so to support this, the n
 administrator need to configure a SMTP server with a username and password in the notification module.
 Every notification module may support different communication systems.
 
-# GLClient
-
-The UI should be a separated component that is able to hook up the GLBackend.
-The main UI will be developed in JavaScript and it will allow for Whistleblowing to securely submit data. 
-
-The client automatically handles mandatory Fields checking and submission, acting as interface between the User and the Node.
-
-Localized texts are provided by the Node and the language is then selected in the client side.

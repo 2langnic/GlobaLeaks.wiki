@@ -1,5 +1,0 @@
-[High level overview](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#high-level-overview)
-
-[GlobaLeaks components](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#wiki-id8)
-
-[User Roles](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#user-roles-and-types)
