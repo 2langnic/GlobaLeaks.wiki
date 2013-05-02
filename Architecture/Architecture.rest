@@ -1,5 +1,6 @@
-Last update: 4/02/2013 (Work in progress)
+Last update: 02/May/013
 
+.. contents:: Table of Contents 
 
 Glossary
 ========
@@ -12,7 +13,7 @@ High level overview
 GlobaLeaks Node
 ---------------
 
-This is the machine that is running GLBackend software. Such machine will be exposed to the internet as a Tor Hidden Service and all outgoing connections will be proxied over Tor. This means that this server will have location anonymity.
+This is the machine that is running GLBackend software. Such machine will be exposed to the internet as a Tor Hidden Service and all outgoing connections will be proxyed over Tor. This means that this server will have location anonymity.
 
 It will be the responsibility of such machine to process the incoming submissions from whistleblowers and notify the receivers of said submissions.
 
@@ -32,8 +33,8 @@ Public Website
 
 This is the public website of the initiative. It will be through such website that the Whistleblower will discover of the initiative, get directions on how to stay safe and get delivered a copy of GLClient software.
 
-Components
-===========
+GlobaLeaks Components
+=====================
 
 GlobaLeaks
 ----------
@@ -72,11 +73,11 @@ Node aims are the following: it exposes a RESTfull interface, it waits for Submi
 Users who submit materials are called Whistleblowers while recipients are called Receivers.
 A submission is composed by Fields and Folders.
 When a submission is received, multiple Tips are instantiated, one for each Receiver. The GLBackend does also generate an additional private Tip for the Whitleblower.
-Tips have a limited living time, and during that time, the submitted Folder is stored by the Node.
+Tips have a limited living time, and during that time, the submitted Files are stored by the Node.
 
 Context
 -------
-A Node can be configured with one or more Context. Every Context has different internal configurations, associated statistics, and a list of receivers. A Context represents the logical description of the topic managed by the Receiver corpus. Usually the NodeAdmin chooses a Context (e.g., "corruption in New York city" or "enviromental pollution in Shanghai city"), provides a description that identifies the initiative, configures the expected data format (a combo like: "headline-description-location-date", defines if a submissions requires a file attachment, if a specific file attachment is expected (e.g. pdf or images), and configures the Receiver list. The NodeAdmin also sets some properties for the Context, like the Notification method available to Receivers, the expiration time for the Tip, and the kind of data/files expected.
+A Node can be configured with one or more Context. Every Context has different internal configurations, associated statistics, and a list of receivers. A Context represents the logical description of the topic managed by the Receiver corpus. Usually the NodeAdmin chooses a Context (e.g., "corruption in New York city" or "enviromental pollution in Shanghai city"), provides a description that identifies the initiative, configures the expected data format (a combo like: "headline-description-location-date", defines if a submissions requires a file attachment, and configures the Receiver list. The NodeAdmin also sets some properties for the Context, like the Notification method available to Receivers, the expiration time for the Tip, and the kind of data/files expected.
 
 User Roles and Types
 ====================
@@ -84,40 +85,32 @@ User Roles and Types
 Whistleblower
 -------------
 A person running a GLClient and having some data to submit in an appropriate Context. A Whistleblower
-performs a Submission by compiling a Form including all the required data and eventually attaching some evicence files. Once the Submission is completed, the Whistleblower receives a Receipt that he could use to access the Submission to further modify and update it. The interface provided by the GLBackend to the Whitleblower to update and modify the submission is called Tip, and it enables the Wistleblower to interact (anonymously) with its Receivers by permitting communication by means of Submission's Comments.
+performs a Submission by compiling a Form including all the required data and eventually attaching some evidence files. Once the Submission is completed, the Whistleblower receives a Receipt that he could use to access the Submission to further modify and update it. The interface provided by the GLBackend to the Whistleblower to update and modify the submission is called Tip, and it enables the Whistleblower to interact (anonymously) with its Receivers by permitting communication by means of Submission's Comments.
 
 NodeAdmin
 ---------
-A person running GLClient, configuring the local DataBase Storage, configuring the
-Context, the Groups (that contain Receivers's descriptions) and configuring the
-Modules for the whistleblowing initiative.
-
 The NodeAdmin is responsible for the maintainence and control of the Node.
+
+It manage the service in the Linux system where it run, and manage the application using the Node Administrative interface.
 
 Receiver
 --------
-Receiver is the final recipient of the submission process. He would be
-either someone competent and skilled about whistleblowing or just an interested person in the context; it depends on the respective initiative working model.
+
+Receiver is the final recipient of the submission process. He would be either someone competent and skilled about whistleblowing or just an interested person in the context; it depends on the respective initiative working model.
 
 A Receiver receives a communication about the presence of a new Tip available on the Node and ready to be consulted. This communication is called Notification, and if the Tip is locally delivered, the Receiver using GLClient can read the Tip.
-Through his personal Tip, a Receiver is enabled to comment submitted material and express a Pertinence vote and eventually Delete or TotalDelete the Tip. 
+Through his personal Tip, a Receiver is enabled to comment submitted material. The Comments are available in the Tip, for the whistleblower and for the Receivers related to the tip, this action may helps collaborative review and feedback exchange about the submitted infos. 
 
-A Receiver uses GLClient to access the Node and their Preferences page. If the NodeAdmin has
-enabled him, a Receiver can configure a specific Notification and Delivery
-module by configuring a flow that brings the submitted Folder by means of different medias (Email,
-Instant Messaging, Remote File Copy).
-
-A Receiver is assigned, at the creation time, a numeric "level". Currently, it can be 1 or 2. A Receiver in the level two, have a Tip created for him only when the number of Pertinence votes performed by the level 1 receiver, has reached the Escalation Threshold (a value set in the Context).
+A Receiver uses GLClient to access the Node and their Preferences page. 
 
 We believe it's important to choose Receiver recognized for their knowledge in the Context.
 
 GLBackend
 =========
 
-GLBackend is the backend system of GL. It exposes a REST interface that allows any
+GLBackend is the server side software of GL. It exposes a REST interface that allows any
 application to interact with it.
-The functionality of Submission, Storage, Status Page
-and Notification and Delivery should be highly modularized.
+The functionality of Submission, Tip page, Administrative services, overview services, Notification settings.
 GLBackend should be flexible enough to properly run also if some components are removed (e.g., if a Notification or Delivery component is disabled).
 
 Submission
@@ -153,22 +146,12 @@ Comments
 --------
 Each Tip also has a comment board that allows secure communication between Receivers and the Whistleblowers. Receivers can use this to get extra information on the submission and ask the Whistelblower to upload new material.
 
-Statistics
-----------
-Every time a Receiver visits a Tip page and downloads some material,
-the view and download counters are incremented. It is possible to
-interrogate to get a list of views for every Receivers from any
-authenticated Receivers Tip page.
 
 
-SystemSetting
+Node Setting
 -------------
-SystemSettings represents the configuration provided by the NodeAdmin in one of the three plugin type (Notification, Delivery or <REVIEW/>). As an example, the Notification plugin "E-Mail" would have in the System Settings, the mail server, the username and the security level configured by the administrator.
 
-ReceiverSetting
----------------
-
-The user configuration related to an available SystemSetting. As an example, the Receiver that configures an email address, or other notification parameter. The ReceiverSetting are configurable only in Notification and Delivery hook.
+An Administrator configure using the web interface, Node texts, capabilities, contexts, receivers and Notification settings.
 
 
 Notification
