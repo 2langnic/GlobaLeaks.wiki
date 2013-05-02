@@ -23,7 +23,7 @@ All your custom themes should be placed inside of `app/templates/$MY_TEMPLATE_NA
 You should then include this `.css` file in the main GLClient index by editing `app/index.html` and adding the following at the beginning of the file (after all the stylesheet includes).
 
 ```
-        <link rel="stylesheet" href="templates/$MY_TEMPLATE_NAME/styles/app/$MY_TEMPLATE_NAME.css"/>
+<link rel="stylesheet" href="templates/$MY_TEMPLATE_NAME/styles/app/$MY_TEMPLATE_NAME.css"/>
 ```
 
 Add as many lines like this as the number of CSS files you have created.
