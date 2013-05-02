@@ -15,6 +15,8 @@ GL should be flexible enough to fit most use cases and must be able to be extend
 
 GlobaLeaks is made up of two main software components: GLBackend and GLClient. Such components are respectively the server side aspect and the client interface to the backend.
 
+![Architecture image](https://globaleaks.org/Architecture.png)
+
 ### GLBackend
 
 This component exposes an HTTP API interface that enables communication between Wistleblowers and Receivers.
