@@ -1,4 +1,4 @@
-Last update: 02/May/013
+Last update: 02/May/2013
 
 ### Glossary
 
@@ -41,11 +41,11 @@ This is the client interface to GlobaLeaks. It is a client side web application 
 An instance of the GLBackend is called Node.  
 In a Node, three different user roles exist and three Users type exist: the WhistleBlowers, Receivers and NodeAdmin.
 
-Node code flow
+**Node code flow**
 
 Node aims are the following: it exposes a RESTfull interface, it waits for Submissions of some material by some user and it further notifies the submission to configured recipients.
 Users who submit materials are called Whistleblowers while recipients are called Receivers.
-A submission is composed by Fields and Folders.
+A submission is composed by Fields and Files.
 When a submission is received, multiple Tips are instantiated, one for each Receiver. The GLBackend does also generate an additional private Tip for the Whitleblower.
 Tips have a limited living time, and during that time, the submitted Files are stored by the Node.
 
@@ -121,7 +121,9 @@ regular expression*.
 ### Fields
 
 This is the contextual data associated with a submission.
-Fields are provided through an API that enables GLClients to render them with a name and a description. Clients can optionally provide an additional Field with a submission identifier client-side generated during the Folder upload phase.
+Fields are provided through an API that enables GLClients to render them with a name and a
+description. Clients can optionally provide an additional Field with a submission identifier
+client-side generated during the Files upload phase.
 
 ### Tip
 
@@ -149,6 +151,11 @@ etc).
 Notification by default is an email sent by GLBackend, so to support this, the node
 administrator need to configure a SMTP server with a username and password in the notification module.
 Every notification module may support different communication systems.
+
+Node Administrator can configure the mail templates, using appropriate keyword.
+
+The notification, are send anonymously using Tor, and optionally may be encrypted with the
+public key of the Receiver.
 
 # Network interactions
 
