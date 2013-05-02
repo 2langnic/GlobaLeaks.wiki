@@ -8,8 +8,92 @@ The customization works in two step procedure
 1) Customize the GLClient
 2) Build your local GLClient
 
-TODO: Describe below all the procedure
+# Customize GLClient
 
-## Client Theme
+First you will need to create a copy of the default GLClient template. This resides inside of `app/templates/default`.
 
-## Client inclusion in your website
+```
+cp -R app/templates/default app/templates/$MY_TEMPLATE_NAME
+```
+
+## Client Styling
+
+All your custom themes should be placed inside of `app/templates/$MY_TEMPLATE_NAME/styles/`. You should create a new .css file there called `app/templates/$MY_TEMPLATE_NAME/styles/$MY_TEMPLATE_NAME.css`.
+
+You should then include this `.css` file in the main GLClient index by editing `app/index.html` and adding the following at the beginning of the file (after all the stylesheet includes).
+
+```
+<link rel="stylesheet" href="templates/$MY_TEMPLATE_NAME/styles/app/$MY_TEMPLATE_NAME.css"/>
+```
+
+Add as many lines like this as the number of CSS files you have created.
+
+## Client page customization
+
+You are then able to customize the content and structure of certain pages by editing the following files:
+
+#### app/templates/$MY_TEMPLATE_NAME/views/about.html
+
+This will be displayed when visiting `/about`
+
+#### app/templates/$MY_TEMPLATE_NAME/views/home.html
+
+This will be displayed on the submission interface homepage.
+
+#### app/templates/$MY_TEMPLATE_NAME/views/status.html
+
+This will be displayed when a tip is being visualized (`/status/$TIP_ID`)
+
+#### app/templates/$MY_TEMPLATE_NAME/views/submission/form.html
+
+This handles how the submission form fields are visualized.
+
+#### app/templates/$MY_TEMPLATE_NAME/views/submission/main.html
+
+This handles how the submission interface looks like (this page includes the submission form page).
+
+### Change references to customized pages
+
+Once you have edited these pages you will need to edit the references to such pages. The pages you will have to edit are:
+
+#### app/templates/$MY_TEMPLATE_NAME
+
+```
+<div class="span6 submissionDetails" ng-include="'templates/$MY_TEMPLATE_NAME/views/submission/form.html'"></div>
+```
+
+#### app/scripts/app.js
+
+In here you will have to change all the references to `templates/default/views/*` to point to `templates/$MY_TEMPLATE_NAME/views/*`.
+
+For example:
+
+```
+when('/status/:tip_id', {
+    templateUrl: 'templates/default/views/status.html',
+    controller: 'StatusCtrl',
+ }).
+```
+
+Becomes:
+```
+when('/status/:tip_id', {
+    templateUrl: 'templates/$MY_TEMPLATE_NAME/views/status.html',
+    controller: 'StatusCtrl',
+ }).
+```
+
+# Build GLClient
+
+To build a new version of GLClient you will simply need to run from the root of the GLClient repository the following command:
+
+```
+grunt build
+```
+
+This will place inside of the `build/` directory three files `build/index.html`, `build/scripts.js` and `build/styles.css`. The `build/images` directory does not need to be updated, unless you have added some extra images.
+
+## Update the installed GLClient version
+
+The above files will need to be copied to where GLClient has been installed on your node. This is by default `/usr/share/globaleaks/glclient/`.
+
