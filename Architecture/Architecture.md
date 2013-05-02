@@ -2,33 +2,10 @@ Last update: 02/May/013
 
 ### Glossary
 
-The following text makes use of `Globaleaks Glossary <https://github.com/globaleaks/GlobaLeaks/wiki/Glossary>`_.
-
-# High level overview
-
-## GlobaLeaks Node
-
-This is the machine that is running GLBackend software. Such machine will be exposed to the internet as a Tor Hidden Service and all outgoing connections will be proxyed over Tor. This means that this server will have location anonymity.
-
-It will be the responsibility of such machine to process the incoming submissions from whistleblowers and notify the receivers of said submissions.
-
-The submitted data will be stored on this node for a configurable amount of time.
-
-## Tor2web Node
-
-A user of GlobaLeaks interested in being anonymous will access it through its Tor Hidden Service address. The person running a GlobaLeaks node can optionally setup their own Tor2web instance or use the publicly available tor2web nodes.
-
-If you decide to run your own instance you will need to acquire an SSL certificate.
-
-The user of GlobaLeaks that accesses it through a tor2web node will not be anonymous, unless they are protecting themselves through other means. This means that the Tor2web node knows the IP address of the client.
-
-## Public Website
-
-This is the public website of the initiative. It will be through such website that the Whistleblower will discover of the initiative, get directions on how to stay safe and get delivered a copy of GLClient software.
+The following text makes use of [GlobaLeaks
+Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
 
 # GlobaLeaks Softwares
-
-### GlobaLeaks
 
 Globaleaks (GL) is a project aimed at creating a technology that
 enables anyone, even not technically skilled, to setup a
@@ -173,3 +150,24 @@ Notification by default is an email sent by GLBackend, so to support this, the n
 administrator need to configure a SMTP server with a username and password in the notification module.
 Every notification module may support different communication systems.
 
+# Network interactions
+
+## GlobaLeaks Node
+
+This is the machine that is running GLBackend software. Such machine will be exposed to the internet as a Tor Hidden Service and all outgoing connections will be proxyed over Tor. This means that this server will have location anonymity.
+
+It will be the responsibility of such machine to process the incoming submissions from whistleblowers and notify the receivers of said submissions.
+
+The submitted data will be stored on this node for a configurable amount of time.
+
+## Tor2web Node
+
+A user of GlobaLeaks interested in being anonymous will access it through its Tor Hidden Service address. The person running a GlobaLeaks node can optionally setup their own Tor2web instance or use the publicly available tor2web nodes.
+
+If you decide to run your own instance you will need to acquire an SSL certificate.
+
+The user of GlobaLeaks that accesses it through a tor2web node will not be anonymous, unless they are protecting themselves through other means. This means that the Tor2web node knows the IP address of the client.
+
+## Public Website
+
+This is the public website of the initiative. It will be through such website that the Whistleblower will discover of the initiative, get directions on how to stay safe and get delivered a copy of GLClient software.
