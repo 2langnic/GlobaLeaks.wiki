@@ -1,6 +1,5 @@
 Last update: 4/02/2013 (Work in progress)
 
-.. contents:: Table of Contents
 
 Glossary
 ========
