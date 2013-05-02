@@ -1,0 +1,3 @@
+https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#high-level-overview
+
+https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#wiki-id8
