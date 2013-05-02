@@ -11,7 +11,7 @@ If those procedure didn't worked, write us or come on irc.oftc.net #globaleaks l
 
 GlobaLeaks does have different kind of log files and logging priority to facilitate the debugging at various level.
 
-The log files are stored in the working dir (by default /var/globaleaks), under the "log" directory, as follow:
+The log files are stored in the working dir (by default **/var/globaleaks**), under the "log" directory, as follow:
  * globaleaks.log - Main application log
  * twistd.log - Logging/debugging HTTP requests and Twisted related issue
  * jsondump/ - Log of json I/O of each request into this directory
@@ -41,11 +41,17 @@ maybe enabled the twisted logging, using via command line the option:
 twistd.log contain the HTTP requests, with HTTP code and time of service. 
 Some error information are presented also in twistd.log
 
+This log is stored in **/var/globaleaks/log/** (or in the specified *workingdir*/log)
+
 ### Json I/O Log
 
 Using the option:
 
-    --jsondump=$NUMBER_MAJOR_THAN_ZERO (or -j)
+    --jsondump=$NUMBER_MAJOR_or_EQUAL_THAN_ZERO 
+
+Or:
+
+    -j $NUMBER_OR_ZERO
 
 you enable an extremely verbose logging activity, and inside the directory, you can found a
 different file for every HTTP path contacted in the REST communications, with their requests
@@ -53,6 +59,9 @@ and response logged.
 
 the $NUMBER_MAJOR_THAN_ZERO passed to the option, specify the amount of requestes/responses
 that would be logged before the option deactiate.
+
+The logs are stored in **/var/globaleaks/log/jsondump/** (or in the specified
+*workingdir*/log/jsondump)
 
 ## Error Reporting (via Email)
 

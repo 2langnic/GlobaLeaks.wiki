@@ -1,7 +1,7 @@
-**GlobaLeaks starting documentation*
+**GlobaLeaks starting documentation**
 
-[Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary)
-[Architecture](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture)
+  * [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary)
+  * [Architecture](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture)
 
 **Globaleaks Guides and Howto**
 
