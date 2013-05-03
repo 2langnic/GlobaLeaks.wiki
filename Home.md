@@ -6,6 +6,8 @@ You can read our [Guidelines for Whistleblowing Initiatives](https://docs.google
 It's possible to read about the functional and technical [[Architecture]] of GlobaLeaks.
 
 Here the you can access the [[Changelog]] detailing Feature improvements and bugfixes.
+
+We want to help organization willing to setup a Whistleblowing Initiative for good purposes, we do recommend to follow our [GlobaLeaks Fast Track Program](https://docs.google.com/document/d/1uUQXCpM-9Oc0o5ICD8jAEhSABa2tnx0XQNnmoU0E5mM/pub) to follow a workflow of work together to get your GlobaLeaks quickly up & running.
  
 ## Setup guide
 The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site by someone with basic Linux knowledge.
