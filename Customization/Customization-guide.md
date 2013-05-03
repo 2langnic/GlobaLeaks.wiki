@@ -98,3 +98,5 @@ This will place inside of the `build/` directory three files `build/index.html`,
 ## Update the installed GLClient version
 
 The above files will need to be copied to where GLClient has been installed on your node. This is by default `/usr/share/globaleaks/glclient/`.
+
+When you update to a new version of globaleaks you may have to rebuild GLClient and recopy the built files to the above mentioned path.
