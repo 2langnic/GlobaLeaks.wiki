@@ -5,13 +5,13 @@ Last update: 02/May/2013
 The following text makes use of [GlobaLeaks
 Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
 
-# GlobaLeaks Softwares
+# GlobaLeaks Software
 
-Globaleaks (GL) is a project aimed at creating a technology that
-enables anyone, even not technically skilled, to setup a
-whistleblowing platform. Concepts at the basis of GL are flexibility, security and privacy.
+Globaleaks (GL) is a project aimed at the creation of a technology enabling people, even not technically skilled, to set up a whistleblowing platform.
 
-GL should be flexible enough to fit most use cases and must be able to be extended and upgraded by means of pluggable additions called Plugins.
+The basis concepts of GL are flexibility, security and privacy.
+
+GL is flexible enough to fit most use cases and is extendable and easily upgraded by pluggable additions, called Plugins.
 
 GlobaLeaks is made up of two main software components: GLBackend and GLClient. Such components are respectively the server side aspect and the client interface to the backend.
 
@@ -21,20 +21,18 @@ GlobaLeaks is made up of two main software components: GLBackend and GLClient. S
 
 This component exposes an HTTP API interface that enables communication between Wistleblowers and Receivers.
 
-Here is where we have the logic for handling new submissions from Whistleblowers, the notification of such submission to the Receivers and the interaction between Receivers and Whistleblowers.
+Here reside the logic for handling new submissions from Whistleblowers, the notification of such submission to the Receivers and the interaction between Receivers and Whistleblowers.
+Such HTTP API give access Node Administrators to the configuration of the GL node.
 
-The Node Administrator is also able to configure their GlobaLeaks node via such HTTP API.
+GLBackend will make available such server as a Tor Hidden Service and will communicate only through Tor, guaranteeing location anonymity of the exposed service.
 
-GLBackend will expose such server as a Tor Hidden Service and will communicate only through Tor, guaranteeing such service location anonymity.
-
-GLBackend is the server side software of GL. It exposes a REST interface that allows any
-application to interact with it.
+GLBackend is the server side software of GL. It exposes a REST interface that allows applications to interact with it.
 The functionality of Submission, Tip page, Administrative services, overview services, Notification settings.
 GLBackend should be flexible enough to properly run also if some components are removed (e.g., if a Notification or Delivery component is disabled).
 
 ### GLClient
 
-This is the client interface to GlobaLeaks. It is a client side web application that talks to GLBackend by means of HTTP requests. This is the default user interface for Whistleblowers, Receivers and Node Administrators to interact with GlobaLeaks.
+This is the client interface to GlobaLeaks. It is a client side web application that talks to GLBackend via HTTP requests. This is the user interface available for Whistleblowers, Receivers and Node Administrators interacting with GlobaLeaks.
 
 # GlobaLeaks Composing elements
 
@@ -48,19 +46,18 @@ In a Node, three different user roles exist and three Users type exist: the Whis
 Node aims are the following: it exposes a RESTfull interface, it waits for Submissions of some material by some user and it further notifies the submission to configured recipients.
 Users who submit materials are called Whistleblowers while recipients are called Receivers.
 A submission is composed by Fields and Files.
-When a submission is received, multiple Tips are instantiated, one for each Receiver. The GLBackend does also generate an additional private Tip for the Whitleblower.
+When a submission is received, multiple Tips are instantiated, one for each Receiver. The GLBackend does also generate an additional private Tip for the Whistleblower.
 Tips have a limited living time, and during that time, the submitted Files are stored by the Node.
 
 ### Contexts
 
-A Node can be configured with one or more Context. Every Context has different internal configurations, associated statistics, and a list of receivers. A Context represents the logical description of the topic managed by the Receiver corpus. Usually the NodeAdmin chooses a Context (e.g., "corruption in New York city" or "enviromental pollution in Shanghai city"), provides a description that identifies the initiative, configures the expected data format (a combo like: "headline-description-location-date", defines if a submissions requires a file attachment, and configures the Receiver list. The NodeAdmin also sets some properties for the Context, like the Notification method available to Receivers, the expiration time for the Tip, and the kind of data/files expected.
+A Node can serve one or more Contexts. A Context represents the logical description of the topic managed by the Receivers. Every Context has different internal configurations, associated statistics, and a list of receivers. Usually the NodeAdmin chooses a Context (e.g., "corruption in New York city" or "enviromental pollution in Shanghai city"), provides a description that identifies the initiative, configures the expected data format (a combo like: "headline-description-location-date", defines if a submissions requires a file attachment, and configures the Receiver list. The NodeAdmin also sets some properties for the Context, like the Notification method available to Receivers, the expiration time for the Tip, and the kind of data/files expected.
 
 # User Roles and Types
 
 ### Whistleblower
 
-Also know as **source**, is a person running a GLClient and having some data to submit in an appropriate Context. A Whistleblower
-performs a Submission by compiling a Form including all the required data and eventually
+Also known as **source**, is the person running a GLClient and having some data to submit in an appropriate Context. A Whistleblower performs a Submission by compiling a Form including all the required data and eventually
 attaching some evidence files. Once the Submission is completed, the Whistleblower receives a
 Receipt that he could use to access the Submission to further modify and update it. The
 interface provided by the GLBackend to the Whistleblower to update and modify the submission
@@ -129,9 +126,7 @@ client-side generated during the Files upload phase.
 
 ### Tip
 
-This is the page that keeps track of a Whistelblower's submission. It enables
-both Receivers and Whistleblowers to access a submission that is present in
-a Node. This interface will return the list of Fields with their values.
+This is the page that keeps track of a Whistelblower's submission. It enables both Receivers and Whistleblowers to access a submission that is present in a Node. This interface will return the list of Fields with their values.
 
 This interface allows the Receiver to comment the submission fields and to download the uploaded files by the Whistleblower. Every Receiver has one personal Tip, expressed by a "GlobaLeaks unique string" (GUS), a random token generated by the Node and possessed by the Receiver. The GUS enables its possessor to access and identify himself to the Node. Tips expire after a certain defined time; this time is configurable in the Context.
 
@@ -150,8 +145,7 @@ An Administrator configure using the web interface, Node texts, capabilities, co
 Notification is the procedure of notifying a Receiver that a new Tip is available.
 The update of the Tip status may also be notified (new comment, new folder, tip soon to expire,
 etc).
-Notification by default is an email sent by GLBackend, so to support this, the node
-administrator need to configure a SMTP server with a username and password in the notification module.
+Notification by default is an email sent by GLBackend, so to support this, the node administrator need to configure a SMTP server with a username and password in the notification module.
 Every notification module may support different communication systems.
 
 Node Administrator can configure the mail templates, using appropriate keyword.
