@@ -6,7 +6,7 @@ The following text contains terms also described in [GlobaLeaks Glossary] (https
 
 # GlobaLeaks Software
 
-Globaleaks (GL) software enables everyone, even if not technically skilled, to set up whistleblowing platforms.
+GlobaLeaks (GL) software enables everyone, even if not technically skilled, to set up whistleblowing platforms.
 
 The main characteristics GL is based on are: flexibility, security and privacy.
 
