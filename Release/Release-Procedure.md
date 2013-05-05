@@ -62,7 +62,7 @@ Opsec is important. Consider it when doing a globaleaks release.
 ## Step by Step Release
 TODO: write here the steps to be done for the release of a new updated version
 
-### STEP 1 - Tag a GLClient/GLBackend Github release
+### STEP 1 - Tag and Sign a GLClient/GLBackend Github release
 
 You must first create new tags for GLClient and GLBackend. Every time either one of these is updated a new incremental tag version must be created. In this example we will use "0.2".
 
@@ -88,7 +88,7 @@ The hash of the new GLClient build will be shown in the output of the command as
 If you have updated GLBackend, you will need to first need to tag it and rebuild it also.
 This must be done also if GLClient client hash is changed.
 
-First edit in GLBackend the **version described in setup.py** changing the release tag by editing the value of the `version` keyword argument to `setup()`.
+First edit in GLBackend the version described in setup.py changing the release tag by editing the value of the `version` keyword argument to `setup()`.
 
 Then you will need to set the GLClient hash in `setup.py` in the lines:
 ```
@@ -110,7 +110,6 @@ globaleaks ($VERSION_NUMBER) unstable; urgency=low
 ```
 
 It is important that the $VERSION_NUMBER is always different and that the  "GlobaLeaks software signing key <info@globaleaks.org>" is used in the bottom line.
-
 
 To complete you may **tag and sign GLBackend** with:
 
