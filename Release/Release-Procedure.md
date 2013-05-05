@@ -9,7 +9,7 @@ Opsec is important. Consider it when doing a GlobaLeaks release.
 
 ## Step by Step GLClient/GLBackend Release Tagging
 
-### PRE-REQUISITES - Setup Release Tagging Environment
+### REQUIREMENTS - Setup Release Tagging Environment
 
 On the local pc you need to:
 
@@ -75,7 +75,7 @@ To complete you may **tag and sign GLBackend** with:
 
 ## Step by Step GlobaLeaks Release Packaging
 
-### PRE-REQUISITES - Setup Release Packaging Environment
+### REQUIREMENTS - Setup Release Packaging Environment
 
 On the remote pc you need to:
 
