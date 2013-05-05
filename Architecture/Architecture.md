@@ -37,16 +37,19 @@ GLBackend should be flexible enough to properly run also if some components are 
 
 This is the client interface to GlobaLeaks. It is a client side web application that talks to GLBackend via HTTP requests. This is the user interface available for Whistleblowers, Receivers and Node Administrators interacting with GlobaLeaks.
 
-# GlobaLeaks Composing elements
+# GlobaLeaks Elements
 
 ## Node
 
 An instance of the GLBackend is called Node.  
-In a Node, three different user roles exist and three Users type exist: the WhistleBlowers, Receivers and NodeAdmin.
+Three different user roles exist in a Node: the WhistleBlowers, Receivers and NodeAdmin.
 
-**Node code flow**
+Node duties are the following:
+* exposing a RESTfull interface
+* waiting for Submissions of some material by some user
+* further notifying the submission to configured recipients.
 
-Node aims are the following: it exposes a RESTfull interface, it waits for Submissions of some material by some user and it further notifies the submission to configured recipients.
+Communication flow summary in a Node
 Users who submit materials are called Whistleblowers while recipients are called Receivers.
 A submission is composed by Fields and Files.
 When a submission is received, multiple Tips are instantiated, one for each Receiver. The GLBackend does also generate an additional private Tip for the Whistleblower.
