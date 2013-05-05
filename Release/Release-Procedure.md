@@ -6,7 +6,7 @@ Reference Ticket: https://github.com/globaleaks/GlobaLeaks/issues/95
 
 ## Step by Step GLClient/GLBackend Release Tagging
 
-### PRE-REQUISITES - Setup GLClient/GLBackend Release Tagging Environment
+### PRE-REQUISITES - Setup Release Tagging Environment
 
 On the local pc you need to:
 
@@ -75,7 +75,7 @@ To complete you may **tag and sign GLBackend** with:
 
 ## Step by Step GlobaLeaks Release Packaging
 
-### PRE-REQUISITES - Setup GLobaLeaks Release Packaging Environment
+### PRE-REQUISITES - Setup Release Packaging Environment
 
 On the remote pc you need to:
 
