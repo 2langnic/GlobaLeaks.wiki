@@ -125,7 +125,7 @@ Now run the build script:
 
 This will create the build for the tag v0.2.
 
-### STEP 4 - Communicate new release
+### GlobaLeaks Release Announcment Procedure
 * Prepare email message for announcement
 * Send an email to mailing lists
 * Send a Tweet (and retweet trough other social accounts)
