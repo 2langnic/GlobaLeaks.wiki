@@ -7,17 +7,20 @@ Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
 
 # GlobaLeaks Software
 
-Globaleaks (GL) is a project aimed at the creation of a technology enabling people, even not technically skilled, to set up a whistleblowing platform.
+Globaleaks (GL) software enables everyone, even if not technically skilled, to set up whistleblowing platforms.
 
-The basis concepts of GL are flexibility, security and privacy.
+The main characteristics GL is based on are: flexibility, security and privacy.
 
-GL is flexible enough to fit most use cases and is extendable and easily upgraded by pluggable additions, called Plugins.
+GL is enough flexible to fit most use cases having different security requirements, and is extendable and easily upgraded by pluggable additions, called Plugins.
 
-GlobaLeaks is made up of two main software components: GLBackend and GLClient. Such components are respectively the server side aspect and the client interface to the backend.
+GlobaLeaks is made up of two main software components:
+* GLBackend: server side
+* GLClient: client interface
 
+The following depicts GL's architecture and communication flow:
 ![Architecture image](https://globaleaks.org/Architecture.png)
 
-### GLBackend
+## GLBackend
 
 This component exposes an HTTP API interface that enables communication between Wistleblowers and Receivers.
 
