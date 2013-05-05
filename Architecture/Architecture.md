@@ -24,7 +24,7 @@ A submission is composed by Fields and Files.
 When a submission enter the software, GLBackend instantiates one Tip for each Receiver; it also generate an additional private Tip for the Whistleblower.
 Tips have a limited lifetime, during which, the Node stores the submitted Files.
 
-## Work Flow
+## Workflow
 
 A WhistleBlower select a Context and start a Submission, by completing the Fields and uploading Files.
 The completed Submission is then transformed in a Tip.
