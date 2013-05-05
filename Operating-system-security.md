@@ -1,6 +1,5 @@
-GlobaLeaks does implement several security features that are enforced trough the Operating System.
+GlobaLeaks does implement several security features that are enforced trough the Operating System (Linux).
 
-The following are the security measure that globaleaks does implement into the Operating System on Linux.
 
 ### Package Signing
 GlobaLeaks is distributed with a Debian Package that's digitally signed with [GlobaLeaks Signing Key](http://pgp.mit.edu:11371/pks/lookup?op=vindex&search=0x32E6792624045008) .
