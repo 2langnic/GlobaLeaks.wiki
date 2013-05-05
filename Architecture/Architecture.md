@@ -86,8 +86,6 @@ We believe it's important to choose Receiver recognized for their knowledge in t
 
 # Work Flow
 
-**short description**:
-
 A WhistleBlower select a Context, start a Submission. Fill the Fields and upload Files. If
 complete the Submission, has a Receipt back.
 
