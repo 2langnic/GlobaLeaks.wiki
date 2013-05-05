@@ -8,7 +8,8 @@ Reference Ticket: https://github.com/globaleaks/GlobaLeaks/issues/95
 
 You should have setup a build machine with the following installed pre-requisites:
 
-### STEP 1 - Setup GLClient/GLBackend Development Environments
+### STEP 1 - Setup GLClient/GLBackend Release Tagging Environment
+On the local pc you need to:
 
     mkdir -p /data/globaleaks
     cd /data/globaleaks
@@ -17,10 +18,13 @@ Install GlobaLeaks Client development environment following the procedure at [Se
 
 Install GlobaLeaks Backend development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
 
-### STEP 2 - Setup GLobaLeaks Release Build Environment
-    git clone https://github.com/globaleaks/GlobaLeaks.git
+### STEP 2 - Setup GLobaLeaks Release Packaging Environment
+On the remote pc you need to:
 
-### STEP 3 - Setup debian packaging related dependencies
+    mkdir -p /data/globaleaks
+    cd /data/globaleaks
+
+    git clone https://github.com/globaleaks/GlobaLeaks.git
 
     apt-get install mini-dinstall dput
 
