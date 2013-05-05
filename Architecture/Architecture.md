@@ -73,7 +73,7 @@ attaching some evidence files. Once the Submission is completed, the Whistleblow
 Receipt that he could use to access the Submission to further modify and update it. The
 interface provided by the GLBackend to the Whistleblower to update and modify the submission
 is called Tip, and it enables the Whistleblower to interact (anonymously) with its Receivers
-by permitting communication by means of Submission\'s Comments.
+by permitting communication by means of Submission's Comments.
 
 ### NodeAdmin
 
