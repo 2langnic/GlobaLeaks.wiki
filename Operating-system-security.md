@@ -4,7 +4,7 @@ The following are the security measure that globaleaks does implement into the O
 
 ### Package Signing
 GlobaLeaks is distributed with a Debian Package that's digitally signed with [GlobaLeaks Signing Key](http://pgp.mit.edu:11371/pks/lookup?op=vindex&search=0x32E6792624045008) .
-This allow to securely install and upgrade globaleaks. The [Installation Procedure] does explain how to do it.
+This allow to securely install and upgrade globaleaks. The [[Installation Procedure]] does explain how to do it.
 
 ### Reduced Privileges
 GlobaLeaks does run under a dedicated user and group "globaleaks" and is able to read/write by default only in /var/globaleaks/ directory where all the data managed by the application.
