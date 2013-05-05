@@ -1,6 +1,6 @@
-Last update: 02/May/2013
+Last update: 05/May/2013
 
-### Glossary
+# Glossary
 
 The following text makes use of [GlobaLeaks
 Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
@@ -19,6 +19,18 @@ GlobaLeaks is made up of two main software components:
 
 The following depicts GL's architecture and communication flow:
 ![Architecture image](https://globaleaks.org/Architecture.png)
+
+Users who submit materials are the Whistleblowers, and users receiving the submitted materials are the Receivers.
+A submission is composed by Fields and Files.
+When a submission enter the software, GLBackend instantiates one Tip for each Receiver; it also generate an additional private Tip for the Whistleblower.
+Tips have a limited lifetime, during which, the Node stores the submitted Files.
+
+## Work Flow
+
+A WhistleBlower select a Context and start a Submission, by completing the Fields and uploading Files.
+The completed Submission is then transformed in a Tip.
+The software crafts a Receipt which is served to the the Whistleblower, in order to him being able to follow up his Submission. In fact, the Receipt works like a password, allowing the Whistleblower to access the Tip, to upload new Files related to it, to write and read Comments.
+All the Receivers configured for the specific Context receive a Notificaton about the new Tip, and they can download the Files associated to the it. Receivers can also write comments in the Tip, that will be visibile to all the elements accessing to the same Tip.
 
 ## GLBackend
 
@@ -49,15 +61,9 @@ Node duties are the following:
 * waiting for Submissions of some material by some user
 * further notifying the submission to configured recipients.
 
-Communication flow summary in a Node
-Users who submit materials are called Whistleblowers while recipients are called Receivers.
-A submission is composed by Fields and Files.
-When a submission is received, multiple Tips are instantiated, one for each Receiver. The GLBackend does also generate an additional private Tip for the Whistleblower.
-Tips have a limited living time, and during that time, the submitted Files are stored by the Node.
-
 ## Contexts
 
-A Node can serve one or more Contexts. A Context represents the logical description of the topic managed by the Receivers. Every Context has different internal configurations, associated statistics, and a list of receivers. Usually the NodeAdmin chooses a Context (e.g., "corruption in New York city" or "enviromental pollution in Shanghai city"), provides a description that identifies the initiative, configures the expected data format (a combo like: "headline-description-location-date", defines if a submissions requires a file attachment, and configures the Receiver list. The NodeAdmin also sets some properties for the Context, like the Notification method available to Receivers, the expiration time for the Tip, and the kind of data/files expected.
+A Node can serve one or more Contexts. A Context represents the logical description of the topic managed by the Receivers. Every Context has different internal configurations, associated statistics, and a list of receivers. Usually the NodeAdmin chooses a Context (e.g., "corruption in Gotham city" or "enviromental pollution in Atlantis"), provides a description that identifies the initiative, configures the expected data format (a combo like: "headline-description-location-date", defines if a submissions requires a file attachment, and configures the Receiver list. The NodeAdmin also sets some properties for the Context, like the Notification method available to Receivers, the expiration time for the Tip, and the kind of data/files expected.
 
 ## User Roles and Types
 
@@ -85,21 +91,7 @@ Through his personal Tip, a Receiver is enabled to comment submitted material. T
 
 A Receiver uses GLClient to access the Node and their Preferences page. 
 
-We believe it's important to choose Receiver recognized for their knowledge in the Context.
-
-# Work Flow
-
-A WhistleBlower select a Context, start a Submission. Fill the Fields and upload Files. If
-complete the Submission, has a Receipt back.
-
-A completed Submission is transformed in a Tip. All the Receiver assigned to the Context 
-receive a Notificaton about the new Tip, and accessing to the Tip permit to download the
-Files. Receivers can write comments in the Tip, visibile to all the elements accessing 
-to the same Tip.
-
-The Receipt works like a password, permitting to the Whistleblower to access to the Tip, an
-upload new Files, writing and reading Comments.
-
+We believe it is important to choose Receiver recognized for their knowledge in the Context.
 
 ## Submission
 
