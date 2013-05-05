@@ -39,3 +39,4 @@ First release of GlobaLeaks 0.2.
    - Interface is english language only (internationalization is missing)
    - The maximum file size that can be uploaded is limited by the server RAM size
    - Email notifications and files are not PGP encrypted
+   - Not all the "Security Features" are still implemented
