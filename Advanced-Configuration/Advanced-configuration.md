@@ -16,14 +16,14 @@ We are working on making all [Advanced Configuration configurable from UI](https
 ### Find your settings.py
 Settings.py contain the configuration.
 This file sit in different places depending on the linux distribution. To find out where globaleaks settings.py has been installed execute:
-```
-find /usr/share -name settings.py
-```
+
+   find /usr/share -name settings.py
+
 That is the file you should edit to change default values for GlobaLeaks advanced settings
 
 After editing settings.py the following command need to be executed:
 
-python -mcompileall /path/of/file/settings.py
+    python -mcompileall /path/of/file/settings.py
 
 ### Maximum file size
 This is the maximum file size that user is allowed to upload.
@@ -45,6 +45,7 @@ You can tweak this value by indicating the amount of days with this setting:
     self.tip_seconds_of_life = (3600 * 24) * 15
 
 Additionally you can further finely tune after how much time you want to delete submission that has been created by whistleblower, but still not confirmed/finalzed. By default this value is 3 days.
+
     self.submission_seconds_of_life = (3600 * 24) * 3
 
 ### Tor2web Access Policy
