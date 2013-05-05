@@ -4,11 +4,10 @@ This is the procedure to release a GlobaLeaks software version.
 
 Reference Ticket: https://github.com/globaleaks/GlobaLeaks/issues/95
 
-## Pre-requisites
+## Step by Step GLClient/GLBackend Release Tagging
 
-You should have setup a build machine with the following installed pre-requisites:
+### PRE-REQUISITES - Setup GLClient/GLBackend Release Tagging Environment
 
-### STEP 1 - Setup GLClient/GLBackend Release Tagging Environment
 On the local pc you need to:
 
     mkdir -p /data/globaleaks
@@ -18,49 +17,8 @@ Install GlobaLeaks Client development environment following the procedure at [Se
 
 Install GlobaLeaks Backend development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
 
-### STEP 2 - Setup GLobaLeaks Release Packaging Environment
-On the remote pc you need to:
-
-    mkdir -p /data/globaleaks
-    cd /data/globaleaks
-
-    git clone https://github.com/globaleaks/GlobaLeaks.git
-
-    apt-get install mini-dinstall dput
-
-Configure dput
-
-    cat ~/.dput.cf
-
-    [local]
-    method = local
-    incoming = /data/deb/mini-dinstall/incoming
-
-Configure mini-dinstall
-
-    cat ~/.mini-dinstall.conf
-
-    [DEFAULT]
-    architectures = all, i386
-    archivedir = /data/deb/
-    archive_style = flat
-    poll_time = 10
-    extra_keyrings = .gnupg/pubring.gpg
-    verify_sigs = 0
-    mail_to = info@globaleaks.org
-    generate_release = 1
-    release_origin = Hermes
-    release_codename = unstable
-    release_label = GlobaLeaks Debian Repository
-
-    [unstable]
-    release_suite = main
-
 ## Security consideration
 Opsec is important. Consider it when doing a globaleaks release.
-
-## Step by Step Release
-TODO: write here the steps to be done for the release of a new updated version
 
 ### STEP 1 - Tag and Sign a GLClient/GLBackend Github release
 
@@ -115,7 +73,48 @@ To complete you may **tag and sign GLBackend** with:
     git tag -s v0.2 -m 'globaleaks version 0.2'
     git push origin --tags
 
-### STEP 3 - Build GlobaLeaks Package
+## Step by Step GlobaLeaks Release Packaging
+
+### PRE-REQUISITES - Setup GLobaLeaks Release Packaging Environment
+
+On the remote pc you need to:
+
+    mkdir -p /data/globaleaks
+    cd /data/globaleaks
+
+    git clone https://github.com/globaleaks/GlobaLeaks.git
+
+    apt-get install mini-dinstall dput
+
+Configure dput
+
+    cat ~/.dput.cf
+
+    [local]
+    method = local
+    incoming = /data/deb/mini-dinstall/incoming
+
+Configure mini-dinstall
+
+    cat ~/.mini-dinstall.conf
+
+    [DEFAULT]
+    architectures = all, i386
+    archivedir = /data/deb/
+    archive_style = flat
+    poll_time = 10
+    extra_keyrings = .gnupg/pubring.gpg
+    verify_sigs = 0
+    mail_to = info@globaleaks.org
+    generate_release = 1
+    release_origin = Hermes
+    release_codename = unstable
+    release_label = GlobaLeaks Debian Repository
+
+    [unstable]
+    release_suite = main
+
+### STEP 1 - Build GlobaLeaks Package
 
 Now login to your shiny build machine and run the script inside of the GlobaLeaks repository.
 
