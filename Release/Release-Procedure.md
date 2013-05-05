@@ -26,7 +26,7 @@ You must first create new tags for GLClient and GLBackend. Every time either one
 
 ##### STEP 1.1 - Update GLClient
 
-If you have updated GLClient, you to tag it and rebuild it.
+If you have updated GLClient, you need to tag it and rebuild it.
 
 You may **tag and sign GLClient** with:
 
