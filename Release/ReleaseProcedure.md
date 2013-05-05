@@ -68,7 +68,7 @@ First edit in GLBackend the **version described in setup.py**. This version stri
 
 If you have updated GLClient, you will need to first need to tag it and rebuild it.
 
-You may **tag GLClient** with:
+You may **tag and sign GLClient** with:
 
     cd /data/globaleaks/GLClient
     git tag -s v0.2 -m 'globaleaks version 0.2'
@@ -82,7 +82,6 @@ And on the build machine rebuild it with:
 The hash of the new GLClient build will be shown in the output of the command as well as the new .zip filename.
 
 You will then take the above hash and place it inside of the `setup.py` of GLBackend, in the lines:
-
 ```
 glclient_path = 'glclient-$NEW_GLCLIENT_TAG'
 
@@ -90,8 +89,11 @@ def verify_glclient():
      print "[+] Checking GLClient hash..."
      glclient_hash = "$GLCLIENT_HASH"
 ```
+##### STEP 1.2 - Update GLBackend
 
-Then **create a signed tag of GLBackend** and upload it with:
+If you have updated GLBackend, you will need to first need to tag it and rebuild it also.
+
+You may **tag and sign GLBackend** with:
 
     cd /data/globaleaks/GLBackend
     git tag -s v0.2 -m 'globaleaks version 0.2'
