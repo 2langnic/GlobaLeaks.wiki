@@ -19,9 +19,11 @@ This file sit in different places depending on the linux distribution. To find o
 ```
 find /usr/share -name settings.py
 ```
-That's the file you should edit.
+That is the file you should edit to change default values for GlobaLeaks advanced settings
 
-TODO: Explain how to build the settings.py to the pyc
+After editing settings.py the following command need to be executed:
+
+python -mcompileall /path/of/file/settings.py
 
 ### Maximum file size
 This is the maximum file size that user is allowed to upload.
