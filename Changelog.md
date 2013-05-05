@@ -34,5 +34,8 @@ First release of GlobaLeaks 0.2.
   - Unhanded Stack exception are sent via email to Node Admin (as an automatic error reporting system)
 
 - **Limitations**
+   - User interface need usability improvements
+   - User interface customization need to be improved to support "upgrade" without manual procedures
    - Interface is english language only (internationalization is missing)
    - The maximum file size that can be uploaded is limited by the server RAM size
+   - Email notifications and files are not PGP encrypted
