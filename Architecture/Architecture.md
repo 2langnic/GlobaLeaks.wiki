@@ -2,8 +2,7 @@ Last update: 05/May/2013
 
 # Glossary
 
-The following text makes use of [GlobaLeaks
-Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
+The following text contains terms also described in [GlobaLeaks Glossary] (https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
 
 # GlobaLeaks Software
 
