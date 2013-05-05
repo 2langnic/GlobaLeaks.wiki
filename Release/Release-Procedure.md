@@ -100,13 +100,12 @@ Then you will need to set the GLClient hash in `setup.py` in the lines:
 
 Then you will need to update the [[Changelog]] file and the GLBackend version `GLBackend/debian/changelog` with a description of all the changes of the software. Be sure to keep both files aligned. The changelog should be structured as following:
 
-```
-globaleaks ($VERSION_NUMBER) unstable; urgency=low
+    globaleaks ($VERSION_NUMBER) unstable; urgency=low
 
-  * First alpha release of globaleaks
+      * First alpha release of globaleaks
 
- -- GlobaLeaks software signing key <info@globaleaks.org>  Tue, 16 Apr 2013 12:06:08 +0000
-```
+     -- GlobaLeaks software signing key <info@globaleaks.org>  Tue, 16 Apr 2013 12:06:08 +0000
+
 
 It is important that the $VERSION_NUMBER is always different and that the  "GlobaLeaks software signing key <info@globaleaks.org>" is used in the bottom line.
 
