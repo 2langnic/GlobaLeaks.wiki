@@ -91,13 +91,12 @@ This must be done also if GLClient client hash is changed.
 First edit in GLBackend the version described in setup.py changing the release tag by editing the value of the `version` keyword argument to `setup()`.
 
 Then you will need to set the GLClient hash in `setup.py` in the lines:
-```
-glclient_path = 'glclient-$NEW_GLCLIENT_TAG'
 
-def verify_glclient():
-     print "[+] Checking GLClient hash..."
-     glclient_hash = "$GLCLIENT_HASH"
-```
+    glclient_path = 'glclient-$NEW_GLCLIENT_TAG'
+
+    def verify_glclient():
+        print "[+] Checking GLClient hash..."
+        glclient_hash = "$GLCLIENT_HASH"
 
 Then you will need to update the [[Changelog]] file and the GLBackend version `GLBackend/debian/changelog` with a description of all the changes of the software. Be sure to keep both files aligned. The changelog should be structured as following:
 
