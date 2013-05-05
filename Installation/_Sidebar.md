@@ -1,3 +1,5 @@
+**Installation Guide**
+
 * [STEP 1: Install Tor](https://github.com/globaleaks/GlobaLeaks/wiki/Installation-guide#step-1---install-tor)
 * [STEP 2: Install GlobaLeaks](https://github.com/globaleaks/GlobaLeaks/wiki/Installation-guide#step-2---install-globaleaks)
 * [STEP 3: Configure Tor](https://github.com/globaleaks/GlobaLeaks/wiki/Installation-guide#step-3---configure-tor)

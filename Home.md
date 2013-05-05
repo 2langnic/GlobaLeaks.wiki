@@ -6,6 +6,8 @@ You can read our [Guidelines for Whistleblowing Initiatives](https://docs.google
 It's possible to read about the functional and technical [[Architecture]] of GlobaLeaks.
 
 Here the you can access the [[Changelog]] detailing Feature improvements and bugfixes.
+
+We want to help organization willing to setup a Whistleblowing Initiative for good purposes, we do recommend to follow our [GlobaLeaks Fast Track Program](https://docs.google.com/document/d/1uUQXCpM-9Oc0o5ICD8jAEhSABa2tnx0XQNnmoU0E5mM/pub) to follow a workflow of work together to get your GlobaLeaks quickly up & running.
  
 ## Setup guide
 The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site by someone with basic Linux knowledge.
@@ -19,7 +21,7 @@ The following documents are the technical and operational corpus for setting up 
 ## Security
 Listed in the following are the documents relevant to the GlobaLeaks security and anonymity protection
  * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks with overall security consideration
- * [Application Security Design and Details](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks
+ * [Application Security Design and Details](https://docs.google.com/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub) of GlobaLeaks
  * [[Operating System Security]] features that are applied by GlobaLeaks
 
 ## Software Development
@@ -45,4 +47,4 @@ For a general understanding of the project at large, you can read the [GlobaLeak
    * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
 
 ### GlobaLeaks Release 
- * [[ReleaseProcedure]] on how to prepare and release a globaleaks version
+ * [[Release Procedure]] on how to prepare and release a globaleaks version

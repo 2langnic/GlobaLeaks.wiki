@@ -85,6 +85,8 @@ when('/status/:tip_id', {
 
 # Build GLClient
 
+You will need to have [setup the GLClient development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment).
+
 To build a new version of GLClient you will simply need to run from the root of the GLClient repository the following command:
 
 ```
@@ -97,3 +99,4 @@ This will place inside of the `build/` directory three files `build/index.html`,
 
 The above files will need to be copied to where GLClient has been installed on your node. This is by default `/usr/share/globaleaks/glclient/`.
 
+When you update to a new version of globaleaks you may have to rebuild GLClient and recopy the built files to the above mentioned path.
