@@ -1,6 +1,6 @@
 # Release procedure
 
-This is the procedure to release a software version
+This is the procedure to release a GlobaLeaks software version.
 
 Reference Ticket: https://github.com/globaleaks/GlobaLeaks/issues/95
 
@@ -62,15 +62,13 @@ Opsec is important. Consider it when doing a globaleaks release.
 ## Step by Step Release
 TODO: write here the steps to be done for the release of a new updated version
 
-### STEP 1 - Tag Github release
+### STEP 1 - Tag a GLClient/GLBackend Github release
 
-You must first create new tags for GLBackend and GLClient. Every time either one of these is updated a new release version must be created.
-
-First edit in GLBackend the **version described in setup.py**. This version string will be the new release tag name. You should edit the value of the `version` keyword argument to `setup()`. In this example we will use "0.2".
+You must first create new tags for GLClient and GLBackend. Every time either one of these is updated a new incremental tag version must be created. In this example we will use "0.2".
 
 ##### STEP 1.1 - Update GLClient
 
-If you have updated GLClient, you will need to first need to tag it and rebuild it.
+If you have updated GLClient, you to tag it and rebuild it.
 
 You may **tag and sign GLClient** with:
 
@@ -85,7 +83,14 @@ And on the build machine rebuild it with:
 
 The hash of the new GLClient build will be shown in the output of the command as well as the new .zip filename.
 
-You will then take the above hash and place it inside of the `setup.py` of GLBackend, in the lines:
+##### STEP 1.2 - Update GLBackend
+
+If you have updated GLBackend, you will need to first need to tag it and rebuild it also.
+This must be done also if GLClient client hash is changed.
+
+First edit in GLBackend the **version described in setup.py** changing the release tag by editing the value of the `version` keyword argument to `setup()`.
+
+Then you will need to set the GLClient hash in `setup.py` in the lines:
 ```
 glclient_path = 'glclient-$NEW_GLCLIENT_TAG'
 
@@ -93,18 +98,8 @@ def verify_glclient():
      print "[+] Checking GLClient hash..."
      glclient_hash = "$GLCLIENT_HASH"
 ```
-##### STEP 1.2 - Update GLBackend
 
-If you have updated GLBackend, you will need to first need to tag it and rebuild it also.
-
-You may **tag and sign GLBackend** with:
-
-    cd /data/globaleaks/GLBackend
-    git tag -s v0.2 -m 'globaleaks version 0.2'
-    git push origin --tags
-
-### STEP 2 - Update Changelog
-You should update the [[Changelog]] file with a description of all the changes of the software. The changelog should be structured as following:
+Then you will need to update the [[Changelog]] file and the GLBackend version `GLBackend/debian/changelog` with a description of all the changes of the software. Be sure to keep both files aligned. The changelog should be structured as following:
 
 ```
 globaleaks ($VERSION_NUMBER) unstable; urgency=low
@@ -116,7 +111,12 @@ globaleaks ($VERSION_NUMBER) unstable; urgency=low
 
 It is important that the $VERSION_NUMBER is always different and that the  "GlobaLeaks software signing key <info@globaleaks.org>" is used in the bottom line.
 
-If this is not done, then debian will get angry. Be sure to update both the [[Changelog]] file and the changelog file located in `GLBackend/debian/changelog`.
+
+To complete you may **tag and sign GLBackend** with:
+
+    cd /data/globaleaks/GLBackend
+    git tag -s v0.2 -m 'globaleaks version 0.2'
+    git push origin --tags
 
 ### STEP 3 - Build GlobaLeaks Package
 
