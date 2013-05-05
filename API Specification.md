@@ -1,52 +1,79 @@
-# DO NOT USE THIS API PAGE - IS OUTDATED AND INCOMPLETE AS PER 1 MAY 2013 
-
-# DO NOT USE THIS API PAGE - IS OUTDATED AND INCOMPLETE AS PER 1 MAY 2013 
-
-# DO NOT USE THIS API PAGE - IS OUTDATED AND INCOMPLETE AS PER 1 MAY 2013 
-
-# DO NOT USE THIS API PAGE - IS OUTDATED AND INCOMPLETE AS PER 1 MAY 2013 
-
-
 # Summary
 
-This is a breif summary of the REST API specification.
+This is a breif summary of the REST API specification, the intended audice is a web developer
+or a web security analyst.
 
-## Public API
+### Requisite readings
 
-A syntax has been defined to adress the single REST:
+[GlobaLeaks Architecture](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture)
 
-Unauthenticated (U)
-Receiver (R)
-Tip (T)
-Admin (A)
+# API HTTP Path 
 
-Followed by an incremental number, this would make easy keep track of which REST has been implemented and, if updated, can be easily address the changed interfaces.
+### Public accessible API
 
-# Synthesis
+  * /node/
+  * /contexts/
+  * /receivers/
 
-* U1 `/node/`
-* U2 `/submission`
-* U3 `/submission/<submission_$ID>/status`
-* U4 `/submission/<submission_$ID>/finalize`
-* U5 `/submission/<submission_$ID>/files`
+These APIs export public data used by the GLClient to fill the fields with the Node settings.
 
-* R1 `/receiver/<string t_id>/`
-* R2 `/receiver/<string t_id>/<string module_type>`
+  * /authentication/
 
-* A1 `/admin/node/`
-* A2 `/admin/contexts/`
-* A3 `/admin/receivers/<context_$ID>/`
-* A4 `/admin/modules/<context_$ID>/<string module_type>/`
+This API permit to authenticate an user (wb, admin or receiver).
 
-* T1 `/tip/<uniq_Tip_$ID>`
-* T2 `/tip/<uniq_Tip_$ID>/comment`
-* T3 `/tip/<uniq_Tip_$ID>/files`
-* T4 `/tip/<uniq_Tip_$ID>/finalize`
-* T5 `/tip/<uniq_Tip_$ID>/download`
-* T6 `/tip/<uniq_Tip_$ID>/pertinence`
+  * /submission
+  * /submission/<submission_ID>
+  * /submission/<submission_ID>/file
+
+These APIs permit to create a new submission, upload files on it.
+
+### Receivers only accessible API
+
+  * /receiver/preferences
+  * /receiver/tips
+
+### Tip API
+
+Accessible both to Receiver and Whistleblower
+
+  * /tip/<tip_ID>
+  * /tip/<tip_ID>/comments
+  * /tip/<tip_ID>/receivers
+  * /tip/<tip_ID>/upload
+  * /tip/<tip_ID>/download
+
+### Admin API
+
+  * /admin/node
+  * /admin/context
+  * /admin/context/<context_ID>
+  * /admin/receiver
+  * /admin/receiver/<receiver_ID>
+  * /admin/notification
+  * /admin/staticfiles
+  * /admin/staticfiles/<filename>
+  * /admin/overview/tips
+  * /admin/overview/users
+  * /admin/overview/files
 
 
-### API accessible at all users
+# API Description
+
+### Formats
+
+  * ID: all the ID (context, submission, receiver), are UUID format, this is the matching
+    regexp ([a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12})
+
+  * Errors: every API may return an HTTP error with an appropriate error code, HTTP error
+    code, and message. The message may or may not be shown to the user, because Client can
+    handle localization.
+
+
+
+### Public accessible API
+### Receivers only accessible API
+### Tip API
+### Admin API
 
 U1 `/node/`
 
