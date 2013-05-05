@@ -4,6 +4,9 @@ This is the procedure to release a GlobaLeaks software version.
 
 Reference Ticket: https://github.com/globaleaks/GlobaLeaks/issues/95
 
+## Security considerations
+Opsec is important. Consider it when doing a GlobaLeaks release.
+
 ## Step by Step GLClient/GLBackend Release Tagging
 
 ### PRE-REQUISITES - Setup Release Tagging Environment
@@ -16,9 +19,6 @@ On the local pc you need to:
 Install GlobaLeaks Client development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment) .
 
 Install GlobaLeaks Backend development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
-
-## Security consideration
-Opsec is important. Consider it when doing a globaleaks release.
 
 ### STEP 1 - Tag and Sign a GLClient/GLBackend Github release
 
