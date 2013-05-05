@@ -81,9 +81,7 @@ On the remote pc you need to:
 
     mkdir -p /data/globaleaks
     cd /data/globaleaks
-
     git clone https://github.com/globaleaks/GlobaLeaks.git
-
     apt-get install mini-dinstall dput
 
 Configure dput
