@@ -47,4 +47,4 @@ For a general understanding of the project at large, you can read the [GlobaLeak
    * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
 
 ### GlobaLeaks Release 
- * [[ReleaseProcedure]] on how to prepare and release a globaleaks version
+ * [[Release Procedure]] on how to prepare and release a globaleaks version
