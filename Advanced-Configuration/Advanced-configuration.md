@@ -59,10 +59,10 @@ The access policy can be setup by modifying the settings as follow:
 ```
         # transport security defaults
         self.tor2web_permitted_ops = {
-            'admin': False,
-            'submission': False,
-            'tip': False,
-            'receiver': False,
+            'admin': True,
+            'submission': True,
+            'tip': True,
+            'receiver': True,
             'unauth': True
         }
 ```
