@@ -19,3 +19,4 @@
 **Globaleaks Development**
   * [GLBackend](https://github.com/globaleaks/GLBackend/wiki)
   * [GLClient](https://github.com/globaleaks/GLClient/wiki)
+  * [[Release Procedure]]
