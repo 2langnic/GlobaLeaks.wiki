@@ -132,9 +132,34 @@ Comments contain the name of the Author (Receiver name, or the more generic "Whi
 
 # Node Settings
 
-An Administrator configure using the web interface, Node texts, capabilities, contexts, receivers and Notification settings.
+An Administrator configure using the web interface: Node texts, capabilities, contexts, receivers and Notification settings.
 
-## Notification
+## Node Texts
+
+The text configurable by the Admin interface are:
+
+  * Node Name (used in the notification template, and in every page)
+  * Node Description (used in the starting page)
+
+## Capabilities
+
+The capabilities at the moment are not expored in the Admin configuration page, but only
+with a [low level modification of the settings.py](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration) the
+security capabilites can be changed.
+
+## Contexts
+
+Contexts represent the *topics* managed by the Node, and need to be present one or more
+Context for a Node, to permit submission.
+
+Contexts are defined by a name, a description and a list of receivers. 
+
+## Receivers
+
+Receivers are the users present in the node, they can be associated to one or more
+context,receive notification, and login in to the Node in order to check their available tips.
+
+## Notification settings
 
 Notification is the procedure of notifying a Receiver that a new Tip is available.
 The update of the Tip status may also be notified (new comment, new folder, tip soon to expire,
