@@ -70,6 +70,8 @@ The access policy can be setup by modifying the settings as follow:
 * receiver: Access Receiver Preferences and Tip List
 * unauth: Access main page and submission page with no ability to apply for it.
 
+Additionally please notes that in order to install [Tor2web](https://github.com/globaleaks/tor2web-3.0) you should configure it in [Translation Mode](https://github.com/globaleaks/Tor2web-3.0/wiki/Configuring-Tor2web#translation-mode)
+
 ### Bruteforce detection
 Globaleaks does implement early brute force detection features, that log brute force attempt to Receiver and report into the log files. This feature will be improved with [Password Lockout](https://github.com/globaleaks/GlobaLeaks/issues/48) upcoming feature.
 
