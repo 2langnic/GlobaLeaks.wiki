@@ -8,4 +8,4 @@
 
     * [Update the installed GLClient version](https://github.com/globaleaks/GlobaLeaks/wiki/Customization-guide#update-the-installed-glclient-version)
 
-  * Customize Notification
+  * [Customize Notification template](https://github.com/globaleaks/GlobaLeaks/wiki/Customization-guide#customize-notification)

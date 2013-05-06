@@ -130,7 +130,7 @@ The notification event are three (New Tip, new Comment, or new file uploaded), a
 
 ### new Comment event
 
-  * %CommentSource%: shall be "whistleblower" or "receiver"
+  * %CommentSource%: shall be "Whistleblower" or "Receiver"
 
 ### new File event 
 
