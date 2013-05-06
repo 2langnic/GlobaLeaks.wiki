@@ -125,5 +125,20 @@ would remain stored).
 
 ## User Interface troubleshooting (GLClient)
 
-TODO: Write here how to debug GLClient issue (for example by using browser tools to enable advanced debug view and making screenshots) and how to report them
+When reporting an issue with the User Interface be sure to provide the following elements:
 
+* The browser version and operating system you are using.
+
+* The output of the developer console. 
+
+In Chrome this can be done with: 
+Windows: CTRL-SHIFT-J
+Mac: ALT-⌘-J
+
+In Firefox this can be done with:
+Windows: CTRL-SHIFT-K
+Mac: ALT-⌘-K
+
+Be sure to reload the page and reproduce the bug **after** you have enabled the web console.
+
+* If the issue is a UI bug (i.e. a problem in visualization) please attach a screenshot.
