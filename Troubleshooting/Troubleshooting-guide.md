@@ -127,18 +127,28 @@ would remain stored).
 
 When reporting an issue with the User Interface be sure to provide the following elements:
 
-* The browser version and operating system you are using.
+### Platform details
 
-* The output of the developer console. 
+* The browser version
+
+* The operating system version you are using
+
+### Output of developer console
+
+You should include the output (if any) of the developer console when the bug occurs. Be sure to open the developer console and then reproduce the bug.
 
 In Chrome this can be done with: 
 Windows: CTRL-SHIFT-J
-Mac: ALT-⌘-J
+Mac OS X: ALT-⌘-J
 
 In Firefox this can be done with:
 Windows: CTRL-SHIFT-K
-Mac: ALT-⌘-K
+Mac OS X: ALT-⌘-K
 
-Be sure to reload the page and reproduce the bug **after** you have enabled the web console.
+### A screenshot
 
-* If the issue is a UI bug (i.e. a problem in visualization) please attach a screenshot.
+If the issue is a UI bug (i.e. a problem in visualization) please attach a screenshot.
+
+Look here for details on [how to take a screenshot on Windows](http://www.wikihow.com/Take-a-Screenshot-in-Microsoft-Windows).
+
+Look here for details on [how to take a screenshot on Mac OS X](http://guides.macrumors.com/Taking_Screenshots_in_Mac_OS_X)
