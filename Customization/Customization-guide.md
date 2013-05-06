@@ -100,3 +100,41 @@ This will place inside of the `build/` directory three files `build/index.html`,
 The above files will need to be copied to where GLClient has been installed on your node. This is by default `/usr/share/globaleaks/glclient/`.
 
 When you update to a new version of globaleaks you may have to rebuild GLClient and recopy the built files to the above mentioned path.
+
+# Customize Notification
+
+The notification mail can be customized using the Admin web interface. In exampling, defining a notification email with:
+
+    "Hello %ReceiverName%, you got a new Tip for you in %ContextName%"
+
+The receiver would get an email with %ReceiverName% substituted with its configured name, and %ContextName% with the name of the appropriate context.
+
+The keyword can be freely used inside of the template, multiple times. 
+
+The notification event are three (New Tip, new Comment, or new file uploaded), and different event has available different keywords.
+
+### Shared keyword available to all events
+
+  * %NodeName%
+  * %HiddenService%
+  * %PublicSite%
+  * %ReceiverName%
+  * %ReceiverUsername%
+  * %ContextName%
+  * %EventTime%
+
+### new Tip event
+
+  * %TipTorURL%
+  * %TipT2WURL%
+
+### new Comment event
+
+  * %CommentSource%: shall be "whistleblower" or "receiver"
+
+### new File event 
+
+  * %FileName%
+  * %FileType&: from the content type
+  * %FileSize%: expressed in byte
+
