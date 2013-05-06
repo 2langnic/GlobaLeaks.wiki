@@ -16,7 +16,6 @@
     * [Tip](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#tip)
     * [Comments](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#comments)
 * [Node Settings](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#node-settings)
-    * [Web Interface](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#web-interface)
     * [Node Texts](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#node-texts)
     * [Capabilities](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#capabilities)
     * [Contexts](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#contexts)
