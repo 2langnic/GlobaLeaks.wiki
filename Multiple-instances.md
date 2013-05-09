@@ -1,6 +1,6 @@
 This section show how to deploy multiple GlobaLeaks instances on the same workstation by explaining the script: [create-gl-instance.sh](https://github.com/globaleaks/GlobaLeaks/blob/master/scripts/servicemode/create-gl-instance.sh)
 
-This guide assumes GlobaLeaks is installed systemwide as explained in [Installation Guide](https://github.com/globaleaks/GlobaLeaks/wiki/Installation-guide)
+This guide assumes GlobaLeaks is installed systemwide as explained in [Installation Guide].(https://github.com/globaleaks/GlobaLeaks/wiki/Installation-guide)
 
 The script accepts three simple argument, two of these are required while one is optional:
 
@@ -17,3 +17,5 @@ By issuing the previous commands a new instance is prepared in /var/leaks.exampl
 
     /etc/init.d/tor restart
     /var/leaks.example.org/restart-leaks.example.org.sh
+
+The first of the above commands restarts Tor and create the Hidden Service for the new instance. To configure the new instance for the cenerated hidden service follow the second part of the guidelines "STEP 4 - Create Your Hidden Service" in [Installation Guide]
