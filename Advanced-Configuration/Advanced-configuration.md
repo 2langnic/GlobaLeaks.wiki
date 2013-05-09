@@ -138,7 +138,6 @@ Below all the Command Line Options to start globaleaks
       -v                          show the version of the software
       --version
 
-```
 ### Default Settings
 
 | Commandline   | Default  | Note
