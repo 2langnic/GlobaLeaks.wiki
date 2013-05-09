@@ -1,1 +1,1 @@
-This section show how to deploy multiple GlobaLeaks instances on the same workstation by explaining the script: 
+This section show how to deploy multiple GlobaLeaks instances on the same workstation by explaining the script: https://github.com/globaleaks/GlobaLeaks/blob/master/scripts/servicemode/create-gl-instance.sh
