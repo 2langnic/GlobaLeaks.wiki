@@ -47,6 +47,7 @@ To configure Tor HS you must:
 * Add to /etc/tor/torrc two additional configuration line 
 
     echo "HiddenServiceDir /var/globaleaks/torhs/" >> /etc/tor/torrc
+
     echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
 
 * Restart Tor
