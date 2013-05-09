@@ -18,21 +18,14 @@ To install it read the procedure for [Tor Debian](https://www.torproject.org/doc
 ### STEP 2 - Install GlobaLeaks
 Now you are going to install globaleaks, all of the operations must be run as root.
 
-The installation procedure is anonymized trough Tor.
+If you are running debian the install procedure is very simple. You will just have to run a script that will securely upgrade your version of pip (to 1.3) and install the required python dependencies via pip.
 
-A user **globaleaks** will be created automatically on the system.
-
-To install it follow the procedure below:
-
-    echo "deb http://deb.globaleaks.org/ unstable/" >> /etc/apt/sources.list
-    torsocks gpg --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 0x24045008
-    gpg --export B353922AE4457748559E777832E6792624045008 | apt-key add -
-    torsocks apt-get update
-    torsocks apt-get install globaleaks
-    update-rc.d globaleaks defaults # Set globaleaks to automatically start on-boot
-
-
-The first time you install globaleaks it will take some time for it to install the python dependencies with pip.
+```
+# Install curl if you don't have it already installed
+apt-get install curl
+# Run the globaleaks debian install script
+curl https://raw.github.com/globaleaks/GlobaLeaks/master/scripts/install-debian.sh | sh
+```
 
 Now GlobaLeaks is installed and all it's own data (db, files, logs) are written in **/var/globaleaks** directory.
 
