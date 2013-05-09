@@ -1,8 +1,6 @@
 ## 0.2.0 (May 9, 2013) 
 
-GLOBALEAKS IS STILL NOT RELEASED, this is a temporary changelog
-
-First release of GlobaLeaks 0.2.
+First release of GlobaLeaks 0.2 Alpha.
 
 - **Whistleblowing**
     - Secure submission of files and form fields
@@ -34,9 +32,11 @@ First release of GlobaLeaks 0.2.
   - Unhanded Stack exception are sent via email to Node Admin (as an automatic error reporting system)
 
 - **Limitations**
-   - User interface need usability improvements
+   - User interface need graphical improvements and usability review
    - User interface customization need to be improved to support "upgrade" without manual procedures
-   - Interface is english language only (internationalization is missing)
-   - The maximum file size that can be uploaded is limited by the server RAM size
+   - Interface is english language only (internationalization is upcoming in beta)
+   - The maximum file size that can be uploaded is limited by the server RAM size (need optimization)
+   - Not all the "Security Features" (described in Threat model) are still implemented (expected for Beta)
    - Email notifications and files are not PGP encrypted
-   - Not all the "Security Features" are still implemented
+   - Source code audit still not done (upcoming for beta)
+   - Some settings have still to be tweaked modifying python file (settings.py) and not trough UI
