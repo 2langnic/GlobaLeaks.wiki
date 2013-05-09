@@ -31,4 +31,4 @@ GlobaLeaks does require to download a set of Python Dependencies and [PIP](http:
 
 In order to download the dependency securely, GlobaLeaks does install new version of PIP securely (by checking the integrity of the file hash), then using this secure PIP version to download dependencies.
 
-This is implemented by Debian packaging [post-install script](https://github.com/globaleaks/GLBackend/blob/master/debian/postinst).
+This is implemented by Debian [install script](https://github.com/globaleaks/GlobaLeaks/blob/master/scripts/install-debian.sh).
