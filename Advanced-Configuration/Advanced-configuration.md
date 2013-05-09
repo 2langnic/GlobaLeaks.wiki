@@ -17,7 +17,7 @@ We are working on making all [Advanced Configuration configurable from UI](https
 Settings.py contain the configuration.
 This file sit in different places depending on the linux distribution. To find out where globaleaks settings.py has been installed execute:
 
-   find /usr/share -name settings.py
+    find /usr/share -name settings.py
 
 That is the file you should edit to change default values for GlobaLeaks advanced settings
 
