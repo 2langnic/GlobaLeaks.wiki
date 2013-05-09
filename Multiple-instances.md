@@ -1,0 +1,1 @@
+This section show how to deploy multiple GlobaLeaks instances on the same workstation by explaining the script: 
