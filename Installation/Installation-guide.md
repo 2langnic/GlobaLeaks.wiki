@@ -51,12 +51,15 @@ To configure Tor HS you must:
 ```
 * Restart Tor
 
+```
     /etc/init.d/tor restart
+```
 
 * Read a file containing your Tor HS hostname (that's a Tor generated files upon restart)
-
+```
     cat /var/globaleaks/torhs/hostname
     2rwejhgkn3c2z56g.onion
+```
 
 * Write it down your Tor Hidden Service hostname
 
