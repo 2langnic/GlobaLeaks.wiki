@@ -11,7 +11,7 @@ The script accepts three simple argument, two of these are required while one is
 To use the script and deploy a new GlobaLeaks instance for domain leaks.example.org and bind it at port 12345 you could issue the following commands:
 
     wget https://raw.github.com/globaleaks/GlobaLeaks/master/scripts/servicemode/create-gl-instance.sh
-    chmod +x
+    chmod +x create-gl-instance.sh
     ./create-gl-instance.sh -d leaks.example.org -p 12345
 
 By issuing the previous commands a new instance is prepared in /var/leaks.example.org and can be started with:
