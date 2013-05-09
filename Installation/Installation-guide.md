@@ -24,7 +24,7 @@ If you are running debian the install procedure is very simple. You will just ha
 # Install curl if you don't have it already installed
 apt-get install curl
 # Run the globaleaks debian install script
-curl https://raw.github.com/globaleaks/GlobaLeaks/master/scripts/install-debian.sh | sh
+curl https://raw.github.com/globaleaks/GlobaLeaks/master/scripts/install-debian.sh | bash
 ```
 
 Now GlobaLeaks is installed and all it's own data (db, files, logs) are written in **/var/globaleaks** directory.
