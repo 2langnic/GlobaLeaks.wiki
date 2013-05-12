@@ -46,7 +46,7 @@ The hash of the new GLClient build will be shown in the output of the command as
 If you have updated GLBackend, you will need to first need to tag it and rebuild it also.
 This must be done also if GLClient client hash is changed.
 
-First edit in GLBackend the version described in setup.py changing the release tag by editing the value of the `version` keyword argument to `setup()`.
+First edit in GLBackend the version described in [init_py](https://github.com/globaleaks/GLBackend/blob/master/globaleaks/__init__.py) changing the release tag version.
 
 Then you will need to set the GLClient hash in `setup.py` in the lines:
 
