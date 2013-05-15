@@ -46,7 +46,9 @@ The hash of the new GLClient build will be shown in the output of the command as
 If you have updated GLBackend, you will need to first need to tag it and rebuild it also.
 This must be done also if GLClient client hash is changed.
 
-First edit in GLBackend the version described in [init_py](https://github.com/globaleaks/GLBackend/blob/master/globaleaks/__init__.py) changing the release tag version.
+First edit in GLBackend the version described in [globaleaks/__init__.py](https://github.com/globaleaks/GLBackend/blob/master/globaleaks/__init__.py) changing the release tag version:
+
+    __version__ = '0.2'
 
 Then you will need to set the GLClient hash in `setup.py` in the lines:
 
@@ -70,6 +72,8 @@ It is important that the $VERSION_NUMBER is always different and that the  "Glob
 To complete you may **tag and sign GLBackend** with:
 
     cd /data/globaleaks/GLBackend
+    git commit -a -m "commit before new tag message"
+    git push origin
     git tag -s v0.2 -m 'globaleaks version 0.2'
     git push origin --tags
 
@@ -119,7 +123,7 @@ Now login to your shiny build machine and run the script inside of the GlobaLeak
 Now run the build script:
 
     cd /data/globaleaks/
-    ./GLobaLeaks/build-glbackend.sh v0.2
+    ./GLobaLeaks/scripts/build-glbackend.sh v0.2
 
 This will create the build for the tag v0.2.
 
