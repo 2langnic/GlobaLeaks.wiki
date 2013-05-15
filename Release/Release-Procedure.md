@@ -50,7 +50,7 @@ First edit in GLBackend the version described in [globaleaks/__init__.py](https:
 
     __version__ = '0.2'
 
-Then you will need to set the GLClient hash in `setup.py` in the lines:
+Then you will need to set the GLClient hash in [setup.py](https://github.com/globaleaks/GLBackend/blob/master/setup.py) in the lines:
 
     glclient_path = 'glclient-$NEW_GLCLIENT_TAG'
 
