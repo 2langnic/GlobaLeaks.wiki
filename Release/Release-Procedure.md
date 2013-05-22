@@ -123,7 +123,7 @@ Now login to your shiny build machine and run the script inside of the GlobaLeak
 Now run the build script:
 
     cd /data/globaleaks/
-    ./GLobaLeaks/scripts/build-glbackend.sh v0.2
+    ./GlobaLeaks/scripts/build-glbackend.sh v0.2
 
 This will create the build for the tag v0.2.
 
