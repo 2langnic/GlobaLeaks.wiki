@@ -27,7 +27,9 @@ You must first create new tags for GLClient and GLBackend. Every time either one
 ##### STEP 1.1 - Update GLClient
 
 First edit in GLClient version described in package.json changing the release version:
+
     cd /data/globaleaks/GLClient
+    vi package.json
 
     {
       ...
@@ -37,7 +39,7 @@ First edit in GLClient version described in package.json changing the release ve
 
 Than you have to commit, tag and rebuild it.
 
-You may **commit and tag aGLClient** with:
+You may **commit and tag GLClient** with:
     
     git commit -a -m "commit before new tag message"
     git push origin
@@ -59,6 +61,7 @@ This must be done also if GLClient client hash is changed.
 First edit in GLBackend the version described in [globaleaks/__init__.py](https://github.com/globaleaks/GLBackend/blob/master/globaleaks/__init__.py) changing the release tag version:
 
     cd /data/globaleaks/GLBackend
+    vi globaleaks/__init__.py
 
     __version__ = '0.2'
 
