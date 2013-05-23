@@ -19,7 +19,6 @@ update-rc.d tor defaults # Set tor to automatically start on-boot
 Now you are going to install globaleaks, all of the operations must be run as root.
 
 If you are running debian the install procedure is very simple. You will just have to run a script that will securely upgrade your version of pip (to 1.3) and install the required python dependencies via pip.
-
 ```
 # Install curl if you don't have it already installed
 apt-get install curl
@@ -55,11 +54,9 @@ echo "HiddenServiceDir /var/globaleaks/torhs/" >> /etc/tor/torrc
 echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
 ```
 * Restart Tor
-
 ```
 /etc/init.d/tor restart
 ```
-
 * Read a file containing your Tor HS hostname (that's a Tor generated files upon restart)
 ```
 cat /var/globaleaks/torhs/hostname
