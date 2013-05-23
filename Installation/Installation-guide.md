@@ -36,7 +36,10 @@ You must configure Tor to make GlobaLeaks working properly
 
 Add configuration to support our Network Sandboxing configuration:
 
-    cat /usr/share/globaleaks/glbackend/torrc >> /etc/tor/torrc
+    echo "TransPort 9040" >> /etc/tor/torrc
+    echo "TransListenAddress 127.0.0.1" >> /etc/tor/torrc
+    echo "DNSPort 5353" >> /etc/tor/torrc
+    echo "DNSListenAddress 127.0.0.1" >> /etc/tor/torrc
 
 This step will enable Tor listening on:
 * **9050/tcp** for Socks (where globaleaks will use Socks Client to anonymize connections)
