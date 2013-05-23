@@ -35,6 +35,8 @@ You must configure Tor to make GlobaLeaks working properly
 
 Add configuration to support our Network Sandboxing configuration:
 ```
+echo "VirtualAddrNetwork 10.23.47.0/10" >> /etc/tor/torrc
+echo "AutomapHostsOnResolve 1" >> /etc/tor/torrc
 echo "TransPort 9040" >> /etc/tor/torrc
 echo "TransListenAddress 127.0.0.1" >> /etc/tor/torrc
 echo "DNSPort 5353" >> /etc/tor/torrc
