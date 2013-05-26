@@ -1,10 +1,6 @@
 GlobaLeaks does implement several security features that are enforced trough the Operating System (Linux).
 
 
-### Package Signing
-GlobaLeaks is distributed with a Debian Package that's digitally signed with [GlobaLeaks Signing Key](http://pgp.mit.edu:11371/pks/lookup?op=vindex&search=0x32E6792624045008) .
-This allow to securely install and upgrade globaleaks. The [[Installation Guide]] does explain how to do it.
-
 ### Reduced Privileges
 GlobaLeaks does run under a dedicated user and group "globaleaks" and is able to read/write by default only in /var/globaleaks/ directory where all the data managed by the application.
 
@@ -25,6 +21,13 @@ GlobaLeaks is strictly sandboxed by the use of AppArmor, preventing the applicat
 Even in case of application break-in, this will make extremely difficult for the attacker to do anything on the system.
 
 This feature [Has yet to be implemented](https://github.com/globaleaks/GlobaLeaks/issues/126) .
+
+### Package Signing
+GlobaLeaks is distributed with a Debian Package that's digitally signed with [GlobaLeaks Signing Key](http://pgp.mit.edu:11371/pks/lookup?op=vindex&search=0x32E6792624045008) .
+This allow to securely install and upgrade globaleaks. The [[Installation Guide]] does explain how to do it.
+
+### Source Code Signing
+TODO: Explain git tag signing policy used for sw release
 
 ### Python Dependency Downloading
 GlobaLeaks does require to download a set of Python Dependencies and [PIP](http://www.pip-installer.org/en/latest/), the application used to download it, is known to have security weakness in the older version shipped in many Linux distribution.
