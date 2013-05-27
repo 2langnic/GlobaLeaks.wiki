@@ -11,7 +11,7 @@ echo "deb http://deb.torproject.org/torproject.org <DISTRIBUTION> main" >> /etc/
 gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x886DDD89
 gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | apt-key add -
 apt-get update
-apt-get install tor tor-geoipdb torsocks
+apt-get install tor tor-geoipdb torsocks curl
 update-rc.d tor defaults # Set tor to automatically start on-boot
 ```
 
@@ -20,8 +20,6 @@ Now you are going to install globaleaks, all of the operations must be run as ro
 
 If you are running debian the install procedure is very simple. You will just have to run a script that will securely upgrade your version of pip (to 1.3) and install the required python dependencies via pip.
 ```
-# Install curl if you don't have it already installed
-apt-get install curl
 # Run the globaleaks debian install script
 curl https://raw.github.com/globaleaks/GlobaLeaks/master/scripts/install-debian.sh > install-debian.sh
 chmod +x install-debian.sh
