@@ -141,6 +141,17 @@ Now run the build script:
 
 This will create the build for the tag v0.2.
 
+### STEP 2 - Test GlobaLeaks Package
+
+Actually not test has been defined
+
+### STEP 3 - Add GlobaLeaks Package to repositoy and sign it
+
+    cd /data/globaleaks/
+    ./GlobaLeaks/scripts/sign-release.sh
+
+
+
 ### GlobaLeaks Release Announcment Procedure
 * Prepare email message for announcement
 * Send an email to mailing lists
