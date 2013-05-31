@@ -193,7 +193,11 @@ LISTENING_PORT=8082
 
 ### Virtualhost
 
-Virtual hosts from which globaleaks respond to (other than TorHS)
+Virtual hosts from which globaleaks respond to (other than TorHS) .
+
+To be used if you are exposing GlobaLeaks to the LAN (for example on local IP such as 192.168.x.x).
+
+Please keep in mind to tweak also firewall configuration.
 
 ```
 # HOST = [ip_address, hostname, other_hostname]
@@ -213,6 +217,10 @@ NETWORK_SANDBOXING=1
 
 ### Firewall
 Enable a strict firewall to allow, by default, only connection from localhost to localhost (Tor).
+
+To be used if you are exposing GlobaLeaks to the LAN (for example on local IP such as 192.168.x.x).
+
+Please keep in mind to tweak also Virtualhost configuration.
 
 If you need to open up your node to be reachable from an internal network or internet, you should tweak at the same time ALLOWED_DST_IP, ALLOWED_SRC_IP, HOSTS_LIST .
 
