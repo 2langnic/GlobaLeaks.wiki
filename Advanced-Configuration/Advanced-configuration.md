@@ -227,11 +227,11 @@ If you need to open up your node to be reachable from an internal network or int
 ```
 # ALLOWED_DST_IP = ( ip_address1,  ip_address2, ... )
 #   permits to configure a list of ip address used for outbound connections
-ALLOWED_SRC_IP=( "127.0.0.1" )
+ALLOWED_SRC_IP=( 127.0.0.1 )
 
 # ALLOWED_SRC_IP = ( ip_address1,  ip_address2, ... )
 #   permits to configure a list of ip address used for inbound connections
-ALLOWED_DST_IP=( "127.0.0.1" )
+ALLOWED_DST_IP=( 127.0.0.1 )
 ```
 
 ### Tor integration
