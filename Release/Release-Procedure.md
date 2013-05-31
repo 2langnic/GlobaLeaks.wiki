@@ -49,7 +49,7 @@ You may **commit and tag GLClient** with:
 And on the build machine rebuild it with:
 
     cd /data/globaleaks
-    ./GlobaLeaks/scripts/build-glclient.sh $NEW_GLCLIENT_TAG
+    ./GlobaLeaks/scripts/build-glclient.sh -v "$NEW_GLCLIENT_TAG"
 
 The hash of the new GLClient build will be shown in the output of the command as well as the new .zip filename.
 
@@ -66,8 +66,6 @@ First edit in GLBackend the version described in [globaleaks/__init__.py](https:
     __version__ = '0.2'
 
 Then you will need to set the GLClient hash in [setup.py](https://github.com/globaleaks/GLBackend/blob/master/setup.py) in the lines:
-
-    glclient_path = 'glclient-$NEW_GLCLIENT_TAG'
 
     def verify_glclient():
         print "[+] Checking GLClient hash..."
@@ -137,7 +135,7 @@ Now login to your shiny build machine and run the script inside of the GlobaLeak
 Now run the build script:
 
     cd /data/globaleaks/
-    ./GlobaLeaks/scripts/build-glbackend.sh v0.2
+    ./GlobaLeaks/scripts/build-glbackend.sh -v "$NEW_GLBACKEND_TAG"
 
 This will create the build for the tag v0.2.
 
