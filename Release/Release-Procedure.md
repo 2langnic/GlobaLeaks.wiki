@@ -7,6 +7,9 @@ Reference Ticket: https://github.com/globaleaks/GlobaLeaks/issues/95
 ## Security considerations
 Opsec is important. Consider it when doing a GlobaLeaks release.
 
+## Package Testing
+Before releasing an official package is suggested to test the package using the [Packaging and Testing Guide](https://github.com/globaleaks/GLBackend/wiki/Packaging-and-testing-guide)
+
 ## Step by Step GLClient/GLBackend Release Tagging
 
 ### REQUIREMENTS - Setup Release Tagging Environment
