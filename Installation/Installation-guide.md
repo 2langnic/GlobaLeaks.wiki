@@ -2,7 +2,18 @@ The following guidelines show how to install and run a GlobaLeaks on a Linux sys
 
 Before starting installing be sure to have read and satisfied the [[Technical Requirements]] .
 
-### STEP 1 - Install Tor
+### STEP 1 - Install GlobaLeaks
+Now you are going to install globaleaks, all of the operations must be run as root.
+
+If you are running debian the install procedure is very simple. You will just have to run a script that will securely upgrade your version of pip (to 1.3) and install the required python dependencies via pip.
+```
+# Run the globaleaks debian install script
+curl https://raw.github.com/globaleaks/GlobaLeaks/master/scripts/install-ubuntu-12_04.sh > install-ubuntu-12_04.sh
+chmod +x install-ubuntu-12_04.sh
+./install-ubuntu-12_04.sh
+```
+
+### STEP 2 - Install Tor
 You must install Tor to properly expose GlobaLeaks as a Tor Hidden Service (HS)
 
 To install it read the procedure for [Tor Debian](https://www.torproject.org/docs/debian) installation howto or shortly (replacing DISTRIBUTION with your Debian distribution):
@@ -14,17 +25,6 @@ gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | apt-key add -
 apt-get update
 apt-get install tor tor-geoipdb torsocks curl
 update-rc.d tor defaults # Set tor to automatically start on-boot
-```
-
-### STEP 2 - Install GlobaLeaks
-Now you are going to install globaleaks, all of the operations must be run as root.
-
-If you are running debian the install procedure is very simple. You will just have to run a script that will securely upgrade your version of pip (to 1.3) and install the required python dependencies via pip.
-```
-# Run the globaleaks debian install script
-curl https://raw.github.com/globaleaks/GlobaLeaks/master/scripts/install-ubuntu-12_04.sh > install-ubuntu-12_04.sh
-chmod +x install-ubuntu-12_04.sh
-./install-ubuntu-12_04.sh
 ```
 
 Now GlobaLeaks is installed and all it's own data (db, files, logs) are written in **/var/globaleaks** directory.
