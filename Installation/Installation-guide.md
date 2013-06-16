@@ -18,7 +18,7 @@ You must install Tor to properly expose GlobaLeaks as a Tor Hidden Service (HS)
 
 To install it read the procedure for [Tor Debian](https://www.torproject.org/docs/debian) installation howto or shortly (replacing DISTRIBUTION with your Debian distribution):
 ```
-apt-get install python-software-properties gpg
+apt-get install python-software-properties
 add-apt-repository deb http://deb.torproject.org/torproject.org $(lsb_release -s -c) main
 gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x886DDD89
 gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | apt-key add -
