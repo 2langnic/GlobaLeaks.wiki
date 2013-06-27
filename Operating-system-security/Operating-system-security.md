@@ -20,7 +20,7 @@ This is implemented with iptables, part of [/etc/init.d/globaleaks](https://gith
 GlobaLeaks is strictly sandboxed by the use of AppArmor, preventing the application from reading/writing outside what it's strictly required to run and preventing to run other applications. 
 Even in case of application break-in, this will make extremely difficult for the attacker to do anything on the system.
 
-This feature [Has yet to be implemented](https://github.com/globaleaks/GlobaLeaks/issues/126) .
+This feature is better detailed [here](https://github.com/globaleaks/GlobaLeaks/issues/126) .
 
 ### Package Signing
 GlobaLeaks is distributed with a Debian Package that's digitally signed with [GlobaLeaks Signing Key](http://pgp.mit.edu:11371/pks/lookup?op=vindex&search=0x32E6792624045008) .
