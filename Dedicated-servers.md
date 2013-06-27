@@ -9,10 +9,10 @@ Public website (pulled from Git) and Debian repository where we upload globaleak
 
 It host https://globaleaks.org and http://deb.globaleaks.org .
 
-IPv4: 91.143.88.122
-IPv6: 2a02:180:a:25:300::1
-HD: 20G
-RAM: 2GB
+* IPv4: 91.143.88.122
+* IPv6: 2a02:180:a:25:300::1
+* HD: 20G
+* RAM: 2GB
 
 ## Public Wikis
 Public wikis and websites
