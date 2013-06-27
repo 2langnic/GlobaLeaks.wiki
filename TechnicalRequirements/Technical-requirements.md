@@ -17,6 +17,10 @@ Otherwise globaleaks will not install, failing to startup enabling network firew
 
 Ask your Virtual Server provider to enable iptables/NAT support or if you manage the OpenVZ gist [do it yourself](http://thelinuxnoob.com/linux/enable-nat-module-for-vps-can%E2%80%99t-initialize-iptables-table-nat%E2%80%99-table-does-not-exist/)
 
+If you need to install it anyway and you know what you are doing:
+* before installing: set TRAVIS variable as "export TRAVIS=true"
+* after installing: edit /etc/default/globaleaks and set NETWORK_SANDBOXING=0
+
 ## Server Sizing
 GlobaLeaks does need to have a dedicated server to properly and securely run with enough resources.
 Depending on the [[Architecture]] you may need one or two server to be allocated to GlobaLeaks.
