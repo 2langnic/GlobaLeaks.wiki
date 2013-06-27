@@ -1,23 +1,36 @@
 
-
 ## Code Repository
+
+We keep out code repository on Github at https://github.com/globaleaks .
 
 ## Issue Tracking
 
+We keep out project issue tracking (bug, features, etc) on Github at https://github.com/globaleaks/globaleaks/issues
+
 ## Documentation
+
+We keep out setup and development documentation on Wiki of Github at https://github.com/globaleaks/globaleaks/wiki
 
 ## Continuous Integration
 
+We keep out continuous integration using Travis-CI http://travis-ci.org .
+
+At every Git push everything is re-build and tested:
+* Backend: https://travis-ci.org/globaleaks/GLBackend/
+* Client: https://travis-ci.org/globaleaks/GLClient/
+
 ## Social Media
 
-Twitter & Facebook page
+We have a twitter account https://twitter.com/globaleaks
 
 ## Collaboration
 
-For Email, Video Conferencing
+For Development email, Document sharing and Video Conferencing we use Google Apps.
 
 ## Chat
 
+To chat we are on IRC at irc://irc.oftc.net on #globaleaks channel
 
 ## Mailing List
 
+For mailing list we use Mailman with GlobaLeaks-Talk at http://lists.globaleaks.org/listinfo/globaleaks-talk .
