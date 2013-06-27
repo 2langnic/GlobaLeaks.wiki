@@ -3,17 +3,7 @@ GlobaLeaks Project run several servers as a facility to help software developmen
 This page describe our architecture and has to be kept up to date with the latests changes.
 We have now 6 servers for globaleaks stuff
 
-## Public Website & Debian Repository
-Public website (pulled from Git) and Debian repository where we upload globaleaks's packages.
-
-It host https://globaleaks.org and http://deb.globaleaks.org .
-
-* IPv4: 91.143.88.122
-* IPv6: 2a02:180:a:25:300::1
-* HD: 20G
-* RAM: 2GB
-
-## Public Wikis
+### Public Wikis
 Public wikis and websites
 It host https://www.tor2web.org and leakdirectory.org, wiki.tor2web.org, wiki.globaleaks.org
 Have multiple IPs for SSL websites
@@ -24,7 +14,7 @@ Have multiple IPs for SSL websites
 * HD: 20G
 * RAM: 2GB
 
-## Public Demo
+### Public Demo
 It host demo.globaleaks.org with a demo system of globaleaks, linked from the main website.
 
 * IPv4: 194.150.168.64 
@@ -33,7 +23,8 @@ It host demo.globaleaks.org with a demo system of globaleaks, linked from the ma
 * HD: 10G
 * RAM: 256MB + 512SWAP
 
-## Development Demo
+
+### Development Demo
 It host development demo dev.globaleaks.org with latests code commit (TO BE RESTORED)
 
 * IPv4: 194.150.168.90 
@@ -42,7 +33,7 @@ It host development demo dev.globaleaks.org with latests code commit (TO BE RES
 * HD: 10G
 * RAM: 256MB + 512SWAP
 
-## Adopter's Demo
+### Adopter's Demo
 Several unattended demo of globaleaks for early adopters.
 Have multiple IPs for adopter's demo
 
@@ -52,7 +43,17 @@ Have multiple IPs for adopter's demo
 * HD: 20G
 * RAM: 256MB + 512SWAP
 
-## Physical Server for test VM
+### Public Website & Debian Repository
+Public website (pulled from Git) and Debian repository where we upload globaleaks's packages.
+
+It host https://globaleaks.org and http://deb.globaleaks.org .
+
+* IPv4: 91.143.88.122
+* IPv6: 2a02:180:a:25:300::1
+* HD: 20G
+* RAM: 2GB
+
+### Physical Server for test VM
 Physical Server with virtualization software to facilitate testing of VM images during sw development
 
 * IPv4: 65.112.221.76 (also .77 .78 .79 .80)
