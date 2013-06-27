@@ -8,6 +8,7 @@ Now you are going to install globaleaks, all of the operations must be run as ro
 If you are running debian the install procedure is very simple. You will just have to run a script that will securely upgrade your version of pip (to 1.3) and install the required python dependencies via pip.
 ```
 # Run the globaleaks debian install script
+apt-get install curl
 curl https://raw.github.com/globaleaks/GlobaLeaks/master/scripts/install-ubuntu-12_04.sh > install-ubuntu-12_04.sh
 chmod +x install-ubuntu-12_04.sh
 ./install-ubuntu-12_04.sh
