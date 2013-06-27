@@ -55,7 +55,7 @@ It host https://globaleaks.org and http://deb.globaleaks.org .
 * HD: 20G
 * RAM: 2GB
 
-### Physical Server for test VM
+### Physical Server for test VM - virtual.globaleaks.org
 Physical Server with virtualization software to facilitate testing of VM images during sw development
 
 * IPv4: 65.112.221.76 (also .77 .78 .79 .80)
