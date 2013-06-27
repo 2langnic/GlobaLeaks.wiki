@@ -18,6 +18,7 @@ The following documents are the technical and operational corpus for setting up 
  * [[Troubleshooting Guide]] on how to debug GlobaLeaks if something doesn't work
  * [[Advanced Configuration]] on how to tweak deeply how globaleaks works (settings.py, commandline, init script)
  * [[Multiple Instances]] on how to deploy multiple globaleaks instances on the same server.
+ * [[Upgrade Guide]] on how to properly upgrade a globaleaks system
 
 ## Security
 Listed in the following are the documents relevant to the GlobaLeaks security and anonymity protection
