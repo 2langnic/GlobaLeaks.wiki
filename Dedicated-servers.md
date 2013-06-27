@@ -13,6 +13,7 @@ Have multiple IPs for SSL websites
 * ECDSA key fingerprint is 4f:40:cf:b4:93:2a:a6:6f:47:90:29:11:f6:0a:43:77
 * HD: 20G
 * RAM: 2GB
+* SSH: 22
 
 ### Public Demo - demo.globaleaks.org
 It host demo.globaleaks.org with a demo system of globaleaks, linked from the main website.
@@ -22,6 +23,7 @@ It host demo.globaleaks.org with a demo system of globaleaks, linked from the ma
 * ECDSA key fingerprint is 1d:03:fb:2c:c3:bd:d4:eb:ac:96:b5:e4:fd:65:c8:3e
 * HD: 10G
 * RAM: 256MB + 512SWAP
+* SSH: 22
 
 
 ### Development Demo dev.globaleaks.org
@@ -32,6 +34,7 @@ It host development demo dev.globaleaks.org with latests code commit (TO BE RES
 * ECDSA key fingerprint is 3e:bf:95:d9:a1:e2:58:d1:d7:da:b1:42:15:0b:ab:47
 * HD: 10G
 * RAM: 256MB + 512SWAP
+* SSH: 22
 
 ### Adopter's Demo adopters.globaleaks.org
 Several unattended demo of globaleaks for early adopters.
@@ -44,6 +47,7 @@ Have multiple IPs for adopter's demo
 * ECDSA key fingerprint is e1:61:b6:3e:b2:0b:ba:12:c7:44:d7:dd:06:a4:14:a0
 * HD: 20G
 * RAM: 256MB + 512SWAP
+* SSH: 22
 
 ### Public Website & Debian Repository abracadabra.globaleaks.org
 Public website (pulled from Git) and Debian repository where we upload globaleaks's packages.
@@ -54,6 +58,7 @@ It host https://globaleaks.org and http://deb.globaleaks.org .
 * IPv6: 2a02:180:a:25:300::1
 * HD: 20G
 * RAM: 2GB
+* SSH: 22
 
 ### Physical Server for test VM - virtual.globaleaks.org
 Physical Server with virtualization software to facilitate testing of VM images during sw development
@@ -62,6 +67,7 @@ Physical Server with virtualization software to facilitate testing of VM images 
 * RSA key fingerprint is c5:17:af:29:f3:a2:1b:47:37:5d:03:ea:29:5d:5a:95
 * HD: 80GB
 * RAM: 4GB
+* SSH: 22076
 
 
 We would like to thanks [AS 250](http://as250.net), [Moritz Blatz](http://http://www.headstrong.de/) and [Luca of Grid32](http://grid32.com) for kindly sponsoring us servers for free.
