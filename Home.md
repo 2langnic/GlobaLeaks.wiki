@@ -53,3 +53,11 @@ You can subscribe to the following mailing lists to stay in touch:
 
 ### GlobaLeaks Release 
  * [[Release Procedure]] on how to prepare and release a globaleaks version
+
+## Our Architecture
+GlobaLeaks use a set of cloud services and own linux server to manage various stuff related to our project.
+
+This section describe our own infrastructure. Please note that we do not accept leaks or submission and this infrastructure is only for the project development.
+
+ * [[Cloud Services]] that keep running globaleaks stuff
+ * [[Dedicated Servers]] that keep running globaleaks stuff
