@@ -87,6 +87,33 @@ when('/status/:tip_id', {
 
 # Build GLClient
 
+## Automatically
+
+This is the recommended method for customizing your installation of GLCLient. You should run all the following commands on the machine where globaleaks is installed.
+
+First clone the GlobaLeaks repository:
+
+```
+git clone https://github.com/globaleaks/GlobaLeaks.git GlobaLeaks
+cd GlobaLeaks
+```
+
+Then copy your templates directory over to the globaleaks server and put it in a directory (let's say for this example `~/my_custom_template`).
+
+To then update the version of GLClient currently running with the custom one you shall do:
+
+```
+./scripts/build-custom-glclient.sh -b ~/my_custom_template/
+```
+
+To restore to the factory settings default GLClient installation do
+
+```
+./scripts/build-custom-glclient.sh -r
+```
+
+## Manually
+
 You will need to have [setup the GLClient development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment).
 
 To build a new version of GLClient you will simply need to run from the root of the GLClient repository the following command:
@@ -139,4 +166,3 @@ The notification event are three (New Tip, new Comment, or new file uploaded), a
   * %FileName%
   * %FileType&: from the content type
   * %FileSize%: expressed in byte
-
