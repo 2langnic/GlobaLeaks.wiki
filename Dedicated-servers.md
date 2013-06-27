@@ -3,7 +3,7 @@ GlobaLeaks Project run several servers as a facility to help software developmen
 This page describe our architecture and has to be kept up to date with the latests changes.
 We have now 6 servers for globaleaks stuff
 
-### Public Wikis
+### Public Wikis - publicsites.globaleaks.org
 Public wikis and websites
 It host https://www.tor2web.org , http://leakdirectory.org, http://wiki.tor2web.org, http://wiki.globaleaks.org
 Have multiple IPs for SSL websites
@@ -14,7 +14,7 @@ Have multiple IPs for SSL websites
 * HD: 20G
 * RAM: 2GB
 
-### Public Demo
+### Public Demo - demo.globaleaks.org
 It host demo.globaleaks.org with a demo system of globaleaks, linked from the main website.
 
 * IPv4: 194.150.168.64 
@@ -24,7 +24,7 @@ It host demo.globaleaks.org with a demo system of globaleaks, linked from the ma
 * RAM: 256MB + 512SWAP
 
 
-### Development Demo
+### Development Demo dev.globaleaks.org
 It host development demo dev.globaleaks.org with latests code commit (TO BE RESTORED)
 
 * IPv4: 194.150.168.90 
@@ -33,8 +33,10 @@ It host development demo dev.globaleaks.org with latests code commit (TO BE RES
 * HD: 10G
 * RAM: 256MB + 512SWAP
 
-### Adopter's Demo
+### Adopter's Demo adopters.globaleaks.org
 Several unattended demo of globaleaks for early adopters.
+
+It has a wildcard on *.demo.globaleaks.org
 Have multiple IPs for adopter's demo
 
 * IPv4: 194.150.168.116/30
@@ -43,7 +45,7 @@ Have multiple IPs for adopter's demo
 * HD: 20G
 * RAM: 256MB + 512SWAP
 
-### Public Website & Debian Repository
+### Public Website & Debian Repository abracadabra.globaleaks.org
 Public website (pulled from Git) and Debian repository where we upload globaleaks's packages.
 
 It host https://globaleaks.org and http://deb.globaleaks.org .
