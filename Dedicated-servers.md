@@ -1,11 +1,11 @@
-GlobaLeaks Project run several servers as a facility 
+GlobaLeaks Project run several servers as a facility to help software development and project activities.
 
 This page describe our architecture and has to be kept up to date with the latests changes.
-
 We have now 6 servers for globaleaks stuff
 
 ## Public Website & Debian Repository
 Public website (pulled from Git) and Debian repository where we upload globaleaks's packages.
+
 It host https://globaleaks.org and http://deb.globaleaks.org .
 
 * IPv4: 91.143.88.122
