@@ -5,7 +5,7 @@ We have now 6 servers for globaleaks stuff
 
 ### Public Wikis
 Public wikis and websites
-It host https://www.tor2web.org and leakdirectory.org, wiki.tor2web.org, wiki.globaleaks.org
+It host https://www.tor2web.org , http://leakdirectory.org, http://wiki.tor2web.org, http://wiki.globaleaks.org
 Have multiple IPs for SSL websites
 
 * IPv4: 194.150.168.120/29
