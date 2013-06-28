@@ -12,7 +12,6 @@
 * better support for iptables (https://github.com/globaleaks/GlobaLeaks/issues/291)
 * default init.d script variables values moved to /etc/default/globaleaks
 * added globaleaks.default file used during packaging and setupped as /etc/default/globaleaks
-* added globaleaks.default file used during packaging and setupped as /etc/default/globaleaks (take two)
 * enhanced status checker
 * Continous integration with Travis improved
 * changed pip usage in package install procedure
@@ -95,7 +94,6 @@
 * Fix some bugs in gruntfile
 * reverted a change of 12f4b66a0a8cd6fc057ed3d9f7d226a2c3973d19
 * Readme.md simplified and unified to GLBackend
-* Update README.md
 * Add functions for pushing and pulling source language file
 * Add support for fetching translations and importing them into GLClient
 * Improve gruntfile
