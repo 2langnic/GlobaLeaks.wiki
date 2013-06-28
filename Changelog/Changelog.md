@@ -72,7 +72,6 @@
 * updated node-gettext requirement to version 0.2.11
 * added .travis.yml equal to GLBackend one with minor adaptations)
 * fixed/supported receiver notification preferences
-* added .travis.yml equal to GLBackend one with minor adaptations) ...
 * cleared GPG interface and fixed checkboxes behavior
 * supported mail subject modification by Admin
 * added translation of receiver prefs+GPG.
@@ -80,13 +79,9 @@
 * fixed two typos
 * dirty hack to make translations.js in index.html
 * fixed tor2web checkboxes for admin UI
-* .travis.yml updated
 * corrected some url from /img/ to /images/
-* fixed again checkboxes, and enhanced Tor2Web UI
+* enhanced Tor2Web UI
 * fixed Gruntfile https://github.com/globaleaks/GlobaLeaks/issues/324
-* disabled GPG UI
-* really removed GPG UI, because Grunt built commented code (!)
-* .travis.yml updated
 * changed receiver preferences checkbox and resumed button
 * Fix translation generator to be a module
 * Delete deprecated python script for generating translations
