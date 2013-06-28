@@ -4,7 +4,7 @@ GlobaLeaks does implement several security features that are enforced trough the
 ### Reduced Privileges
 GlobaLeaks does run under a dedicated user and group "globaleaks" and is able to read/write by default only in /var/globaleaks/ directory where all the data managed by the application.
 
-This is implemented by Debian packaging configuration.
+This is implemented by [Debian packaging](https://github.com/globaleaks/GLBackend/blob/master/debian/postinst) configuration.
 
 ### Network Firewall
 GlobaLeaks have a very strict firewall rules that only allow inbound and outbound connections from 127.0.0.1 (where Tor is running with Tor Hidden Service). 
