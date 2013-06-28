@@ -117,7 +117,7 @@ grunt build
 
 This will place inside of the `build/` directory three files `build/index.html`, `build/scripts.js` and `build/styles.css`. The `build/images` directory does not need to be updated, unless you have added some extra images.
 
-## Update the installed GLClient version
+### Update the installed GLClient version
 
 The above files will need to be copied to where GLClient has been installed on your node. This is by default `/usr/share/globaleaks/glclient/`.
 
