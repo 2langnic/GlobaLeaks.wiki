@@ -78,37 +78,6 @@ This handles how the submission form fields are visualized.
 
 This handles how the submission interface looks like (this page includes the submission form page).
 
-### Change references to customized pages
-
-Once you have edited these pages you will need to edit the references to such pages. The pages you will have to edit are:
-
-#### app/templates/$MY_TEMPLATE_NAME
-
-```
-<div class="span6 submissionDetails" ng-include="'templates/$MY_TEMPLATE_NAME/views/submission/form.html'"></div>
-```
-
-#### app/scripts/app.js
-
-In here you will have to change all the references to `templates/default/views/*` to point to `templates/$MY_TEMPLATE_NAME/views/*`.
-
-For example:
-
-```
-when('/status/:tip_id', {
-    templateUrl: 'templates/default/views/status.html',
-    controller: 'StatusCtrl',
- }).
-```
-
-Becomes:
-```
-when('/status/:tip_id', {
-    templateUrl: 'templates/$MY_TEMPLATE_NAME/views/status.html',
-    controller: 'StatusCtrl',
- }).
-```
-
 # Build GLClient
 
 ## Automatically
