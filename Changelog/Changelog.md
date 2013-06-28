@@ -1,3 +1,189 @@
+## 0.2.0.21 (June 24, 2013)
+* receiver view updated with AdvSett
+* solved critical security flaw in Receiver auth
+* updated init guide examples related to network sandboxing
+* apparmor and a globaleaks profile is now installed automagically
+* fixed UT and updated DB with 283 and notification/files
+* globaleaks/plugins/notification.py
+* feat and test of https://github.com/globaleaks/GlobaLeaks/issues/268
+* session expire (for admin, Receivers and Whistleblowers) when used after the default lifetime https://github.com/globaleaks/GlobaLeaks/issues/269
+* enhanced unitTest helpers
+* Implemented migration system
+* better support for iptables (https://github.com/globaleaks/GlobaLeaks/issues/291)
+* default init.d script variables values moved to /etc/default/globaleaks
+* added globaleaks.default file used during packaging and setupped as /etc/default/globaleaks
+* added globaleaks.default file used during packaging and setupped as /etc/default/globaleaks (take two)
+* enhanced status checker
+* Continous integration with Travis improved
+* changed pip usage in package install procedure
+* added debian postinst test for /etc/apparmor.d/usr.sbin.tor existance
+* return code correct when quitting
+* updated .travis.yml with permissions corrections
+* clean the previous DB state
+* edited scripts to permit fine selection of branches/tags/commits
+* fixed/supported receiver notification preferences
+* Forcing headers: "Server:globaleaks", "X-Content-Type-Options:nosniff"
+* Forced header: "X-Download-Options:noopen" on Downloaded files
+* added some mitigation to information leakage on Browser/Proxy Cache
+* added mitigation to clickjacking attacks on iframes
+* implemented file/notification settings options
+* added conditional apparmor sandboxing based on a default config variable (currently set to disabled)
+* fixed the check to see if setup.py need to use a local glclient
+* init script fixed
+* extended -z option (devel mode)
+* updated setup.py with respect to actual master
+* updated requirements.txt
+* removed -shutil.rmtree(glclient_path) from setup.py
+* Fix globaleaks URL in notification
+* fixed title import bug: https://github.com/globaleaks/GlobaLeaks/issues/328
+* fixed an exception triggered when an email fail
+* Update README.md: simplified and unified to GLClient
+* fixed apparmor profile for tor
+* corrected setup.py to include translations.js (temporary fix before minification)
+* corrected setup.py to include translations.js (temporary fix before minification)
+* updated hardcoded email/password used for development purpose
+* fixed credential + 0.2.0.20
+* fixed -j (cyclone debug) bug
+* two cmdline arguments separated: --devel-mode(false/true), --glc_path(none/path)
+* minor fix to output formatting
+* fixed a mistakeable naming
+* fixed bool import for receiver preferences
+* submission and tip in context, expect hours and days, no more seconds
+* finally fixed jsondump -j/--io
+
+* partial supports of advanced settings context+main
+* https://github.com/globaleaks/GlobaLeaks/issues/249
+* works continue in receiver preferences
+* Fix configuration settings to work properly.
+* completed and cleaned context advaced settings
+* cleaned submission main
+* Make the templates a variable.
+* Add script that outputs javascript file of translations
+* add main controller to handle template loading
+* Add MD5 library.
+* improved and completed receiver prefs and delete/update key
+* enhanced Admin receiver interface with GPG I/O
+* Add support for language switching in GlobaLeaks UI.
+* Default to english language
+* Add built translation script
+* Add node-gettext as a development dependency
+* fixed view bugs and aligned new REST for admin
+* Revert "Add node-gettext as a development dependency"
+* added node-gettext 0.2.1 to grunt requirements
+* updated node-gettext requirement to version 0.2.11
+* added .travis.yml equal to GLBackend one with minor adaptations)
+* fixed/supported receiver notification preferences
+* added .travis.yml equal to GLBackend one with minor adaptations) ...
+* cleared GPG interface and fixed checkboxes behavior
+* supported mail subject modification by Admin
+* added translation of receiver prefs+GPG.
+* update localization
+* fixed two typos
+* dirty hack to make translations.js in index.html
+* fixed tor2web checkboxes for admin UI
+* .travis.yml updated
+* corrected some url from /img/ to /images/
+* fixed again checkboxes, and enhanced Tor2Web UI
+* fixed Gruntfile https://github.com/globaleaks/GlobaLeaks/issues/324
+* disabled GPG UI
+* really removed GPG UI, because Grunt built commented code (!)
+* .travis.yml updated
+* changed receiver preferences checkbox and resumed button
+* Fix translation generator to be a module
+* Delete deprecated python script for generating translations
+* Update Gruntfile to support extracting strings to localize
+* Fix some bugs in gruntfile
+* reverted a change of 12f4b66a0a8cd6fc057ed3d9f7d226a2c3973d19
+* Readme.md simplified and unified to GLBackend
+* Update README.md
+* Add functions for pushing and pulling source language file
+* Add support for fetching translations and importing them into GLClient
+* Improve gruntfile
+* Update all translation files with latest.
+* running successfully grunt makeTranslations
+* removed tag from UI, restored translation in advanced settings
+* integrated new advanced settings strings
+* Fix bug with travis.
+
+***
+
+## 0.2.0.19 (May 31, 2013)
+* updated SQL schema in order to supports advanced settings
+* update settings in order to keep default separated from runtime variables
+* updated serialization and REST to supports advanced settings
+* logging fixes
+* merged master & solved node.py conflict
+* updated GLSettings.memory_copy and .defaults
+* updated notification table with Title template
+* minor fixes
+* updated models, SQL, admin, anon, REST on new vars
+* fixed unitTest with new UI vars supports
+* fixed submission_abuses
+* fixed UT in test_models
+* minor fixes in unitTest (jobs, notification, tip)
+* fixed a debian postinst bug related to python code compiling.
+* fixed a logical bug in tor2web update
+* unicode with 'true' 'false' accepted as bool
+* added apparmor configuration made by Anatole
+* updated init.d script by Anatole
+* added apparmor configuration
+* updated init.d script
+* added Tor apparmor
+* made silent python errors
+* restored default receipt regexp: https://github.com/globaleaks/GlobaLeaks/issues/265
+* globaleaks version 0.2.0.19 (packaging fixed)
+
+* show version of GL system in admin Content Setting
+* Fix bug in receiver selection and submission
+* Properly visualize also special text fields.
+* updated Receiver,Node and Context to supports advanced conf
+* Update bootstrap version
+* Set the receivers of the selected context before creating submission
+* Implement comfort loader in all HTTP requests
+* Style the comfort loader
+* Change loader to be a spinner.
+* Display information on the fact that a tip does not exist of has expired
+* fix #50
+* Implement translation of texts support.
+* Add script for generating pot files
+
+***
+
+## 0.2.0.18 (May 24, 2013)
+* minor tweaking
+
+* fixed error reporting https://github.com/globaleaks/GlobaLeaks/issues/246
+* public API receivers and contexts return only usable data https://github.com/globaleaks/GlobaLeaks/issues/250
+* solved an exception triggered by exception notification. 'recursion: see recursion.'
+* updated tip REST to easily discern if WB or receiver has the data
+* made version reserved information https://github.com/globaleaks/GlobaLeaks/issues/135
+* handled group/user/both specification
+* added info messages and clean exits for db related errors in reference to: https://github.com/globaleaks/GlobaLeaks/issues/243
+* debian postinst updated to set correct home directory and shell for user globaleaks
+
+* Node logo reloaded runtime: https://github.com/globaleaks/GlobaLeaks/issues/251
+* cleaned discrimination between WB and receiver identification in status page
+* solved slow loading wrong message: https://github.com/globaleaks/GlobaLeaks/issues/209
+* submission do not make mistakes anymore about being configured or not, within Tor delay
+
+***
+
+## 0.2.0.16 (May 23, 2013)
+* minor tweaking
+
+* fixed inclusions in MANIFEST.in
+
+* added empty setup.cfg
+* trying to fix debian packaging
+
+* added support for notification errors logging (detected error + verbose traceback)
+* added an exception raise if db schema file is not accessible. this check is needed and does also avoid creation of empy db file
+* removed torrc from staticdata
+* fixed test_notification (added the sendmail_mock event argument)
+* removed torrc from files to be installed
+
+***
+
 ## 0.2.0.12 (May 22, 2013)
 * added requirements.txt to MANIFEST.in
 * addedd versioning in exception mail
