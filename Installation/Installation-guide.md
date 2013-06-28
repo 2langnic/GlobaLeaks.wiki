@@ -2,6 +2,8 @@ The following guidelines show how to install and run a GlobaLeaks on a Linux sys
 
 Before starting installing be sure to have read and satisfied the [[Technical Requirements]] .
 
+If you are installing on a Virtual Server, please read [OpenVZ Special Requirement](https://github.com/globaleaks/GlobaLeaks/wiki/Technical-requirements#openvz-special-requirements-nat)
+
 ### STEP 1 - Install Tor
 You must install Tor to properly expose GlobaLeaks as a Tor Hidden Service (HS)
 
