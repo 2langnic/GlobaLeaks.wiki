@@ -1,3 +1,25 @@
+## 0.2.0.4 (May 15, 2013)
+* glbackend version is now written into __init__.py and imported from other python scripts.
+* patch to zstorm to enable foreign keys and wal (https://code.launchpad.net/~evilaliv3/storm/storm)
+* ESMTP Errors are now logged using log.err()
+* minor safety corrections to debian postinst
+
+* Update home.html
+* Update privacybox.html
+* Delete cookies using $.removeCookie()
+
+***
+
+## 0.2.0.3 (May 10, 2013)
+* Fixed reciver-> receiver issue  
+* Debug log more readable
+* Fixed bug in admin file upload
+* Fixed notification.py: public site notification
+* Fixed unhandled exception ( https://github.com/globaleaks/GlobaLeaks/issues/212)
+* Fixed versions in setup.py, changelog and init
+
+***
+
 ## 0.2.0 (May 9, 2013) 
 
 First release of GlobaLeaks 0.2 Alpha.
