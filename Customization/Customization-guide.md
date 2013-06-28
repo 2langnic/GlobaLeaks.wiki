@@ -157,5 +157,5 @@ The notification event are three (New Tip, new Comment, or new file uploaded), a
 ### new File event 
 
   * %FileName%
-  * %FileType&: from the content type
+  * %FileType%: from the content type
   * %FileSize%: expressed in byte

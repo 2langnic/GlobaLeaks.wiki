@@ -6,6 +6,7 @@
 
 * [Build GLClient](https://github.com/globaleaks/GlobaLeaks/wiki/Customization-guide#build-glclient)
 
-    * [Update the installed GLClient version](https://github.com/globaleaks/GlobaLeaks/wiki/Customization-guide#update-the-installed-glclient-version)
+    * [Automatic Build](https://github.com/globaleaks/GlobaLeaks/wiki/Customization-guide#automatically)
+    * [Manual Build](https://github.com/globaleaks/GlobaLeaks/wiki/Customization-guide#manually
 
 * [Customize Notification template](https://github.com/globaleaks/GlobaLeaks/wiki/Customization-guide#customize-notification)
