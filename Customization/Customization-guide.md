@@ -12,11 +12,35 @@ The customization works in two step procedure
 
 # Customize GLClient
 
-First you will need to create a copy of the default GLClient template. This resides inside of `app/templates/default`.
+Although not strictly necessary, it is highly recommended for customizing GLClient a development environment for both GLBackend and GLClient. By doing so you will be able to preview in real time your template (without having to build it) on your local system.
+
+To do so read these two links: [Setting up GLBackend development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment) and [Setting up GLClient development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment).
+
+Now you will need to create a copy of the default GLClient template. This resides inside of `GLClient/app/templates/default`.
 
 ```
-cp -R app/templates/default app/templates/$MY_TEMPLATE_NAME
+cp -R GLClient/app/templates/default GLClient/app/templates/$MY_TEMPLATE_NAME
 ```
+
+You should then edit `GLClient/app/scripts/themes.js` and put in place of
+
+```
+      var selected_theme = 'default';
+```
+
+Place
+
+```
+      var selected_theme = '$MY_TEMPLATE_NAME';
+```
+
+You will then by able to preview your template by running GLBackend with:
+
+```
+./bin/globaleaks -z -k9 -d -t -n -l DEBUG
+```
+
+And then connecting to `127.0.0.1:8082`.
 
 ## Client Styling
 
