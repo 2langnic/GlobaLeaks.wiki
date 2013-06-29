@@ -1,3 +1,42 @@
+## 2.23 (June 28, 2013)
+* verifiy debug logs https://github.com/globaleaks/GlobaLeaks/issues/318
+* implemented scheduled session cleaner https://github.com/globaleaks/GlobaLeaks/issues/269
+* removed Pillow: https://github.com/globaleaks/GlobaLeaks/issues/247 https://github.com/globaleaks/GlobaLeaks/issues/246 https://github.com/globaleaks/GlobaLeaks/issues/146 + added a tribute for all the journalists
+* fixed [https://github.com/globaleaks/GlobaLeaks/issues/344], started [https://github.com/globaleaks/GlobaLeaks/issues/278]
+* Do dh_apparmor before dh_install
+* completed db migration 0 to 2 (languages) [https://github.com/globaleaks/GlobaLeaks/issues/278]
+* solved issue [https://github.com/globaleaks/GlobaLeaks/issues/351]
+* solved issue [https://github.com/globaleaks/GlobaLeaks/issues/351] (cherry picked from commit 3d3271ee8752a94b056bc5c6c6f871b376c377ae)
+* Change version to be >=
+* added conditional check to avoid duplicate edits of apparmor local system_tor file
+* fixed unitTest with languages: [https://github.com/globaleaks/GlobaLeaks/issues/278]
+* fixed session expiration: https://github.com/globaleaks/GlobaLeaks/issues/353
+* fixed migration bug https://github.com/globaleaks/GlobaLeaks/issues/342
+* fixed two bugs spotted in testing
+* Fix bug in context serialization.
+* Add script for generating error code handling in GLCLient
+* extended error communication with variable arguments https://github.com/globaleaks/GlobaLeaks/issues/281
+* completed notification selection: https://github.com/globaleaks/GlobaLeaks/issues/360
+* added storm >= 0.20 to requirements. removed strorm monkey patching related to "foreign keys"
+* removed from GLB relative date: https://github.com/globaleaks/GlobaLeaks/issues/356
+* Added little explanation about what's is done by the script
+* removed libjpeg-dev from the dependencies list
+
+* removed Pillow: https://github.com/globaleaks/GlobaLeaks/issues/247, https://github.com/globaleaks/GlobaLeaks/issues/246,  https://github.com/globaleaks/GlobaLeaks/issues/146
+* Disable switching step when file upload is in progress.
+* status view, checksum display, updated https://github.com/globaleaks/GlobaLeaks/issues/334
+* minor UI fixes
+* Refactoring of fileuploader
+* Implement cancel all uploads button
+* Don't change step while upload is in progress.
+* Move themes to themes script
+* Make the version of gettext be more flexible
+* Add marks for inserting glclient custom build styles
+* Using build keyword makes grunt a sad pig :(
+* Go for other route
+* Fix typo
+* Improve receipt acceptance page.
+
 ## 0.2.0.21 (June 24, 2013)
 * receiver view updated with AdvSett
 * solved critical security flaw in Receiver auth
