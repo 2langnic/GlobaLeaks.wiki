@@ -1,7 +1,7 @@
 ## 2.23 (June 28, 2013)
 * verifiy debug logs https://github.com/globaleaks/GlobaLeaks/issues/318
 * implemented scheduled session cleaner https://github.com/globaleaks/GlobaLeaks/issues/269
-* removed Pillow: https://github.com/globaleaks/GlobaLeaks/issues/247 https://github.com/globaleaks/GlobaLeaks/issues/246 https://github.com/globaleaks/GlobaLeaks/issues/146 + added a tribute for all the journalists
+* removed Pillow: https://github.com/globaleaks/GlobaLeaks/issues/247 https://github.com/globaleaks/GlobaLeaks/issues/246 https://github.com/globaleaks/GlobaLeaks/issues/146 + added a tribute for all the journalists (due to pillow removal, receivers' pictures may not resize correctly)
 * fixed https://github.com/globaleaks/GlobaLeaks/issues/344, started https://github.com/globaleaks/GlobaLeaks/issues/278
 * Do dh_apparmor before dh_install
 * completed db migration 0 to 2 (languages) https://github.com/globaleaks/GlobaLeaks/issues/278
@@ -22,7 +22,7 @@
 * Added little explanation about what's is done by the script
 * removed libjpeg-dev from the dependencies list
 
-* removed Pillow: https://github.com/globaleaks/GlobaLeaks/issues/247, https://github.com/globaleaks/GlobaLeaks/issues/246,  https://github.com/globaleaks/GlobaLeaks/issues/146
+* removed Pillow: https://github.com/globaleaks/GlobaLeaks/issues/247, https://github.com/globaleaks/GlobaLeaks/issues/246,  https://github.com/globaleaks/GlobaLeaks/issues/146 (due to pillow removal, receivers' pictures may not resize correctly)
 * Disable switching step when file upload is in progress.
 * status view, checksum display, updated https://github.com/globaleaks/GlobaLeaks/issues/334
 * minor UI fixes
