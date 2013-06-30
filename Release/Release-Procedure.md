@@ -63,7 +63,13 @@ And on the build machine rebuild it with:
     cd /data/globaleaks
     ./GlobaLeaks/scripts/build-glclient.sh -v "v0.2"
 
-The hash of the new GLClient build will be shown in the output of the command as well as the new .zip filename.
+The hash of the new GLClient build will be shown in the output of the command as well as the new .zip filename as follow:
+
+```
+GLClient build is now present in /home/buildbot/GLClient_tmp/glclient_build
+GLClient hash:
+3e76cb71247fe3b26fb19f9201e0dc2b0f700c30430bfa7cd84cc815  /home/buildbot/GLClient_tmp/glclient_build/glclient-v2.23.1.zip
+```
 
 ##### STEP 1.2 - Update GLBackend
 
