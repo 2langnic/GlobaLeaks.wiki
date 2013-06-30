@@ -23,6 +23,15 @@ Install GlobaLeaks Client development environment following the procedure at [Se
 
 Install GlobaLeaks Backend development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
 
+### STEP 0 - Update Translation
+
+You must first update the translation strings from transifex and commit them by running the following commands over the GLClient source code directory:
+
+     cd GLClient
+     grunt UpdateTranslations
+     git commit 
+     git push
+
 ### STEP 1 - Tag and Sign a GLClient/GLBackend Github release
 
 You must first create new tags for GLClient and GLBackend. Every time either one of these is updated a new incremental tag version must be created. In this example we will use "0.2".
@@ -52,7 +61,7 @@ You may **commit and tag GLClient** with:
 And on the build machine rebuild it with:
 
     cd /data/globaleaks
-    ./GlobaLeaks/scripts/build-glclient.sh -v "$NEW_GLCLIENT_TAG"
+    ./GlobaLeaks/scripts/build-glclient.sh -v "v0.2"
 
 The hash of the new GLClient build will be shown in the output of the command as well as the new .zip filename.
 
