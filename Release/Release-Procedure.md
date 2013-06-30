@@ -73,8 +73,9 @@ GLClient hash:
 
 ##### STEP 1.2 - Update GLBackend
 
-If you have updated GLBackend, you will need to first need to tag it and rebuild it also.
-This must be done also if GLClient client hash is changed.
+On your local computer you will need to sign the tag of GLBackend too and commit it.
+
+This must be done also if only GLClient client hash is changed.
 
 First edit in GLBackend the version described in [globaleaks/__init__.py](https://github.com/globaleaks/GLBackend/blob/master/globaleaks/__init__.py) changing the release tag version:
 
