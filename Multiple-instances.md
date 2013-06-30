@@ -1,3 +1,6 @@
+NOTE: This webpage is not updated and the multiple-instance method reasonably will not work. This method is not supported until official support for multiple instances is done.
+
+
 This section show how to deploy multiple GlobaLeaks instances on the same workstation by explaining the script: [create-gl-instance.sh](https://github.com/globaleaks/GlobaLeaks/blob/master/scripts/servicemode/create-gl-instance.sh)
 
 This guide assumes GlobaLeaks is installed systemwide as explained in [[Installation Guide]].
