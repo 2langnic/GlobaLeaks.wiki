@@ -1,12 +1,12 @@
 ## 2.23 (June 28, 2013)
-* verifiy debug logs https://github.com/globaleaks/GlobaLeaks/issues/318
-* implemented scheduled session cleaner https://github.com/globaleaks/GlobaLeaks/issues/269
+* authentication credentials and tokens are no more written into log files; enhanced login accountability/debug lines (https://github.com/globaleaks/GlobaLeaks/issues/318)
+* implemented scheduled session cleaner (https://github.com/globaleaks/GlobaLeaks/issues/269)
 * removed Pillow: https://github.com/globaleaks/GlobaLeaks/issues/247 https://github.com/globaleaks/GlobaLeaks/issues/246 https://github.com/globaleaks/GlobaLeaks/issues/146 + added a tribute for all the journalists (due to pillow removal, receivers' pictures may not resize correctly)
-* fixed https://github.com/globaleaks/GlobaLeaks/issues/344, started https://github.com/globaleaks/GlobaLeaks/issues/278
+* fixed bug in database migration, when more versions are upgraded at once (https://github.com/globaleaks/GlobaLeaks/issues/344)
+* Started support for configuring descriptive text, context related text and submission fields in multiple language (https://github.com/globaleaks/GlobaLeaks/issues/278)
 * Do dh_apparmor before dh_install
 * completed db migration 0 to 2 (languages) https://github.com/globaleaks/GlobaLeaks/issues/278
-* solved issue https://github.com/globaleaks/GlobaLeaks/issues/351
-* solved issue https://github.com/globaleaks/GlobaLeaks/issues/351 (cherry picked from commit 3d3271ee8752a94b056bc5c6c6f871b376c377ae)
+* Debian package override Tor files is solved (https://github.com/globaleaks/GlobaLeaks/issues/351)
 * Change version to be >=
 * added conditional check to avoid duplicate edits of apparmor local system_tor file
 * fixed unitTest with languages: [https://github.com/globaleaks/GlobaLeaks/issues/278]
