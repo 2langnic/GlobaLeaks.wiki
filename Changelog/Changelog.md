@@ -1,3 +1,12 @@
+## 2.23.1 (June 30, 2013)
+* insert a timebuffer to avoid Travis false negative
+
+* Sleeping is good for you. Race conditions are bad for you.
+* Review of text strings
+* updateTranslations
+
+***
+
 ## 2.23 (June 28, 2013)
 * authentication credentials and tokens are no more written into log files; enhanced login accountability/debug lines (https://github.com/globaleaks/GlobaLeaks/issues/318)
 * implemented scheduled session cleaner (https://github.com/globaleaks/GlobaLeaks/issues/269)
