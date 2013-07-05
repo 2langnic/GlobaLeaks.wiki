@@ -7,8 +7,6 @@
 
 ## 2.23.1 (June 30, 2013)
 * insert a timebuffer to avoid Travis false negative
-
-* Sleeping is good for you. Race conditions are bad for you.
 * Review of text strings
 * updateTranslations
 
