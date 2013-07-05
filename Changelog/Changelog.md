@@ -1,5 +1,5 @@
 ## 2.23.2 (July 5, 2013)
-* fixed issues 390, 389, 398, 229, 86, 153, 396, 412
+* fixed issues 390, 389, 398, 229, 86, 153, 396, 412, 298, 303, 396
 * implemented a GLClient password suggestions both on admin admin and receivers
 * implemented a minimal GLBackend password validation
 
