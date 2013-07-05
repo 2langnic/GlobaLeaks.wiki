@@ -34,7 +34,7 @@ You must first update the translation strings from transifex and commit them by 
 
 ### STEP 1 - Tag and Sign a GLClient/GLBackend Github release
 
-You must first create new tags for GLClient and GLBackend. Every time either one of these is updated a new incremental tag version must be created. In this example we will use "0.2".
+You must first create new tags for GLClient and GLBackend. Every time either one of these is updated a new incremental tag version must be created. In this example we will use "0.1".
 
 ##### STEP 1.1 - Update GLClient
 
@@ -45,7 +45,7 @@ First edit in GLClient version described in package.json changing the release ve
 
     {
       ...
-      "version": "0.2",
+      "version": "0.1",
       ...
     }
 
@@ -55,13 +55,13 @@ You may **commit and tag GLClient** with:
     
     git commit -a -m "commit before new tag message"
     git push origin
-    git tag -s v0.2 -m 'globaleaks version 0.2'
+    git tag -s v0.1 -m 'globaleaks version 0.1'
     git push origin --tags
 
 And on the build machine rebuild it with:
 
     cd /data/globaleaks
-    ./GlobaLeaks/scripts/build-glclient.sh -v "v0.2"
+    ./GlobaLeaks/scripts/build-glclient.sh -v "v0.1"
 
 The hash of the new GLClient build will be shown in the output of the command as well as the new .zip filename as follow:
 
@@ -82,7 +82,7 @@ First edit in GLBackend the version described in [globaleaks/__init__.py](https:
     cd /data/globaleaks/GLBackend
     vi globaleaks/__init__.py
 
-    __version__ = '0.2'
+    __version__ = '0.1'
 
 Then you will need to set the GLClient hash in [setup.py](https://github.com/globaleaks/GLBackend/blob/master/setup.py) in the lines:
 
@@ -105,7 +105,7 @@ To complete you may **commit and tag GLBackend** with:
 
     git commit -a -m "commit before new tag message"
     git push origin
-    git tag -s v0.2 -m 'globaleaks version 0.2'
+    git tag -s v0.1 -m 'globaleaks version 0.1'
     git push origin --tags
 
 ## Step by Step GlobaLeaks Release Packaging
@@ -154,9 +154,9 @@ Now login to your shiny build machine and run the script inside of the GlobaLeak
 Now run the build script:
 
     cd /data/globaleaks/
-    ./GlobaLeaks/scripts/build-glbackend.sh -v "$NEW_GLBACKEND_TAG"
+    ./GlobaLeaks/scripts/build-glbackend.sh -v "v0.1"
 
-This will create the build for the tag v0.2.
+This will create the build for the tag v0.1.
 
 ### STEP 2 - Test GlobaLeaks Package
 
