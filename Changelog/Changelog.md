@@ -1,3 +1,8 @@
+## 2.23.4 (July 5, 2013)
+* pip packages naming and version fixes
+
+***
+
 ## 2.23.3 (July 5, 2013)
 * pip packages naming and version fixes
 
