@@ -160,7 +160,7 @@ This will create the build for the tag v0.2.
 
 ### STEP 2 - Test GlobaLeaks Package
 
-Actually not test has been defined
+Actually no test has been defined
 
 ### STEP 3 - Add GlobaLeaks Package to repository and sign it
 
