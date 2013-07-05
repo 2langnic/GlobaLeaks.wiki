@@ -12,6 +12,8 @@
 * fixed issues 390, 389, 398, 229, 86, 153, 396, 412, 298, 303, 396
 * implemented a GLClient password suggestions both on admin admin and receivers
 * implemented a minimal GLBackend password validation
+* better implementation of HTTP Exception handling
+* fixed a bug related to keep-alive connections and protocol status variables.
 
 ***
 
