@@ -69,5 +69,8 @@ Physical Server with virtualization software to facilitate testing of VM images 
 * RAM: 4GB
 * SSH: 22076
 * OS: Debian 7.1 Kernel 3.2.46
+* Hypervisor: Linux KVM with qemu-kvm 1.1.2
+* Virtualization management daemon: Ganeti 2.5.2
+* Virtual machines administrative web GUI: ganeti-webmgr 0.10
 
 We would like to thanks [AS 250](http://as250.net), [Moritz Blatz](http://http://www.headstrong.de/) and [Luca of Grid32](http://grid32.com) for kindly sponsoring us servers for free.
