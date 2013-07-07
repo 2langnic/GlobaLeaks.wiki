@@ -15,7 +15,7 @@ add-apt-repository 'deb http://deb.torproject.org/torproject.org precise main'
 gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x886DDD89
 gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | apt-key add -
 apt-get update
-apt-get install tor tor-geoipdb torsocks curl
+apt-get install tor tor-geoipdb curl
 update-rc.d tor defaults # Set tor to automatically start on-boot
 ```
 
