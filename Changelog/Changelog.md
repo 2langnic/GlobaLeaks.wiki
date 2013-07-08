@@ -1,3 +1,9 @@
+## 2.23.7 (July 8, 2013)
+* various bugfix (421, 436, 425)
+* vietnamese language added
+
+***
+
 ## 2.23.4 (July 5, 2013)
 * pip packages naming and version fixes
 
