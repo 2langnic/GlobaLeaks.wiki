@@ -22,9 +22,9 @@ update-rc.d tor defaults # Set tor to automatically start on-boot
 ### STEP 2 - Install GlobaLeaks
 Now you are going to install globaleaks, all of the operations must be run as root.
 
-If you are running debian the install procedure is very simple. You will just have to run a script that will securely upgrade your version of pip (to 1.3) and install the required python dependencies via pip.
+If you are running Ubuntu 12.04 the install procedure is very simple. You will just have to run a script that will securely upgrade your version of pip (to 1.3) and install the required python dependencies via pip.
 ```
-# Run the globaleaks debian install script
+# Run the GlobaLeaks Ubuntu 12.04 install script
 apt-get install curl
 curl https://raw.github.com/globaleaks/GlobaLeaks/master/scripts/install-ubuntu-12_04.sh > install-ubuntu-12_04.sh
 chmod +x install-ubuntu-12_04.sh
