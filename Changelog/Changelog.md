@@ -1,3 +1,11 @@
+## 2.23.11 (July 14, 2013)
+* fixed test_models and made timetolive test more reliable
+* restored globaleaks exception email
+* solved a couple of FIXME related timetolive
+* forgotten update 2 to 3 DB version module
+
+***
+
 ## 2.23.10 (July 13, 2013)
 * Backend translation support in GLClient: reload the page when language changes (fix https://github.com/globaleaks/GlobaLeaks/issues/438
 and https://github.com/globaleaks/GlobaLeaks/issues/411)
