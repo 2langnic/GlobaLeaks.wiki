@@ -1,3 +1,8 @@
+## 2.23.8 (July 8, 2013)
+* fixed permissions to /var/globaleaks/torhs
+
+***
+
 ## 2.23.7 (July 8, 2013)
 * various bugfix (421, 436, 425)
 * vietnamese language added
