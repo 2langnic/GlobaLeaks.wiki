@@ -1,10 +1,45 @@
 ## 2.23.9 (July 13, 2013)
-* Backend translation support in GLClient:
-
-** Reload the page when language changes (fix https://github.com/globaleaks/GlobaLeaks/issues/438
+* Backend translation support in GLClient: reload the page when language changes (fix https://github.com/globaleaks/GlobaLeaks/issues/438
 and https://github.com/globaleaks/GlobaLeaks/issues/411)
+* Use the GL-Language header to keep track of current locale
+* added globaleaks favicon.ico and package aligned
+* unit tests fixed and aligned to latest localization changes
+* fixed some bugs related to localization updates
+* fixed some bugs related on fields validation https://github.com/globaleaks/GlobaLeaks/issues
+* sanity check in l10 function
+* updated DB to version 3 (fields translation supports)
+* localization fixes
+* Outline algorithm for migrating form fields from OLD to NEW
+* Add method for logging exceptions
+* Bugfix in:
+- submission creation.
+- node serialization
+- creation of receivers
+* Set the key value to be the name of the field
+* Comment out the stuff related to setting tip and submission expiration configuration
+* Remove reference to system_default_lang()
+* Remove unneeded imports
+* Major refactoring on multi language support in backend
+* Use a smarter pattern for nesting values inside the lang code key
+* Uniform the arguments that transact decorated functions take and pass a default argument to them
+* Fix unittests to work with the new code
 
-** Use the GL-Language header to keep track of current locale
+* Refactor defaults to not have a hardcoded language
+- Add default_language to GLSetting
+- Add languages_enabled to GLSetting
+- Reference GLSetting.error_reporting_* instead of using a hardcoded value
+- Place the sample submission fields in settings.py
+
+* fixed issue https://github.com/globaleaks/GlobaLeaks/issues/302
+* implemented acquire_localized text function
+* fixed a typo in mail template (%NoneName% -> %NodeName%)
+* implemented request https://github.com/globaleaks/GlobaLeaks/issues/443
+* improved login/logout unit testing
+* debian/globaleaks.apparmor-profile corrected (added some needed capabilities)
+* fixed a bug related to apparmor and default sys.excepthook
+* Fix group permissions on /var/run/globaleaks back to globaleaks
+* Fields now handle GL-Language https://github.com/globaleaks/GlobaLeaks/issues/411
+* Completed https://github.com/globaleaks/GlobaLeaks/issues/411 + all UT broken
 
 ***
 
