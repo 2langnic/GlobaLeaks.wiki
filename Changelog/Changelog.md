@@ -1,3 +1,13 @@
+## 2.23.9 (July 13, 2013)
+* Backend translation support in GLClient:
+
+** Reload the page when language changes (fix https://github.com/globaleaks/GlobaLeaks/issues/438
+and https://github.com/globaleaks/GlobaLeaks/issues/411)
+
+** Use the GL-Language header to keep track of current locale
+
+***
+
 ## 2.23.8 (July 8, 2013)
 * fixed permissions to /var/globaleaks/torhs
 
