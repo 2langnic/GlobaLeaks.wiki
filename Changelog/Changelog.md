@@ -12,9 +12,9 @@ and https://github.com/globaleaks/GlobaLeaks/issues/411)
 * Outline algorithm for migrating form fields from OLD to NEW
 * Add method for logging exceptions
 * Bugfix in:
-- submission creation.
-- node serialization
-- creation of receivers
+    * submission creation.
+    * node serialization
+    * creation of receivers
 * Set the key value to be the name of the field
 * Comment out the stuff related to setting tip and submission expiration configuration
 * Remove reference to system_default_lang()
@@ -25,10 +25,10 @@ and https://github.com/globaleaks/GlobaLeaks/issues/411)
 * Fix unittests to work with the new code
 
 * Refactor defaults to not have a hardcoded language
-- Add default_language to GLSetting
-- Add languages_enabled to GLSetting
-- Reference GLSetting.error_reporting_* instead of using a hardcoded value
-- Place the sample submission fields in settings.py
+    * Add default_language to GLSetting
+    * Add languages_enabled to GLSetting
+    * Reference GLSetting.error_reporting_* instead of using a hardcoded value
+    * Place the sample submission fields in settings.py
 
 * fixed issue https://github.com/globaleaks/GlobaLeaks/issues/302
 * implemented acquire_localized text function
