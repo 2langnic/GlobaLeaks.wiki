@@ -27,7 +27,46 @@ GlobaLeaks is distributed with a Debian Package that's digitally signed with [Gl
 This allow to securely install and upgrade globaleaks. The [[Installation Guide]] does explain how to do it.
 
 ### Source Code Signing
-TODO: Explain git tag signing policy used for sw release
+
+Every software release is signed in two ways:
+
+#### git tag signing
+
+A tag is created upon release on both GLClient and GLBackend:
+
+https://github.com/globaleaks/GLClient/releases
+
+https://github.com/globaleaks/GLBackend/releases
+
+These tags are signed with the personal PGP key of the developer signing the release.
+
+This can be one of the below people:
+
+```
+pub   4096R/150FE210 2011-10-23 [expires: 2014-05-04]
+      Key fingerprint = 46E5 EF37 DE26 4EA6 8DCF  53EA E3A2 1297 150F E210
+uid                  Arturo Filastò <art@torproject.org>
+uid                  Arturo Filastò <arturo.filasto@logioshermes.org>
+uid                  Arturo Filastò <arturo@filasto.net>
+uid                  Arturo Filastò <art@fuffa.org>
+uid                  Arturo Filastò <art@globaleaks.org>
+sub   4096R/F423B27C 2011-10-23 [expires: 2014-05-04]
+```
+
+XXX vecna e evil add your keys to the list
+
+#### debian repository signing
+
+The debian repository is then signed using the method described in the [securing debian howto](http://www.debian.org/doc/manuals/securing-debian-howto/ch7.en.html#s-deb-pack-sign).
+
+The PGP key being used is the following:
+
+```
+pub   4096R/24045008 2013-04-16 [expires: 2014-04-16]
+      Key fingerprint = B353 922A E445 7748 559E  7778 32E6 7926 2404 5008
+uid                  GlobaLeaks software signing key <info@globaleaks.org>
+sub   4096R/9D111F84 2013-04-16 [expires: 2014-04-16]
+```
 
 ### Python Dependency Downloading
 GlobaLeaks does require to download a set of Python Dependencies and [PIP](http://www.pip-installer.org/en/latest/), the application used to download it, is known to have security weakness in the older version shipped in many Linux distribution.
