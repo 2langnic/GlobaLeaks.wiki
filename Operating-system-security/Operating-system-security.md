@@ -66,7 +66,14 @@ sub   3360g/0x70D50BBA 2012-10-10 [expires: 2014-05-31]
 sub   3072g/0xE8157737 2009-08-25 [expires: 2014-05-31]
 ```
 
-XXX  evil add your keys to the list
+```
+pub   1024D/D9A950DE 2009-05-10 [expires: 2015-04-01]
+      Key fingerprint = C1ED 5C8F DB6A 1C74 A807  5695 91EC 9BB8 D9A9 50DE
+uid                  Giovanni 'evilaliv3' Pellerano <giovanni.pellerano@evilaliv3.org>
+uid                  Giovanni 'evilaliv3' Pellerano <evilaliv3@globaleaks.org>
+uid                  Giovanni 'evilaliv3' Pellerano <giovanni.pellerano@logioshermes.org>
+sub   4096g/50A7F150 2009-05-10 [expires: 2015-04-01]
+```
 
 #### debian repository signing
 
