@@ -53,7 +53,20 @@ uid                  Arturo Filastò <art@globaleaks.org>
 sub   4096R/F423B27C 2011-10-23 [expires: 2014-05-04]
 ```
 
-XXX vecna e evil add your keys to the list
+```
+pub   1024D/0xC6765430 2009-08-25 [expires: 2014-05-31]
+      Key fingerprint = 341F 1A8C E2B4 F4F4 174D  7C21 B842 093D C676 5430
+uid                    vecna <vecna@s0ftpj.org>
+uid                    Claudio Agosti <claudio.agosti@logioshermes.org>
+uid                    vecna (a Random GlobaLeks Developer) <vecna@globaleaks.org>
+uid                    vecna <vecna@delirandom.net>
+uid                    Planck's constant (6.626068) <vecna@winstonsmith.org>
+uid                    Claudio <vecna@sikurezza.org>
+sub   3360g/0x70D50BBA 2012-10-10 [expires: 2014-05-31]
+sub   3072g/0xE8157737 2009-08-25 [expires: 2014-05-31]
+```
+
+XXX  evil add your keys to the list
 
 #### debian repository signing
 
