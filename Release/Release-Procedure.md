@@ -29,7 +29,7 @@ You must first update the translation strings from transifex and commit them by 
 
      cd GLClient
      grunt updateTranslations
-     git commit 
+     git commit -a
      git push
 
 ### STEP 1 - Tag and Sign a GLClient/GLBackend Github release
