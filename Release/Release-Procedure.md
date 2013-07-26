@@ -28,7 +28,7 @@ Install GlobaLeaks Backend development environment following the procedure at [S
 You must first update the translation strings from transifex and commit them by running the following commands over the GLClient source code directory:
 
      cd GLClient
-     grunt UpdateTranslations
+     grunt updateTranslations
      git commit 
      git push
 
