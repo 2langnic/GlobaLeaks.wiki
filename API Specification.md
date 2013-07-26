@@ -1,3 +1,5 @@
+THIS PAGE IS OUTDATED! PLEASE DO NOT EDIT IT AND DO NOT CONSIDER IT AS A REFERENCE!
+
 # Summary
 
 This is a breif summary of the REST API specification, the intended audice is a web developer
