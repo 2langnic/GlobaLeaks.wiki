@@ -250,3 +250,16 @@ TORTRANSPORT=9040
 #   permits to configure a Tor DNS Port for outbound connections
 TORDNSPORT=5353
 ```
+
+
+## Cover traffic widget
+
+It is possible to generate cover traffic to your GlobaLeaks node by embedding a widget on various websites.
+
+It shall be loaded as an IFRAME and every viewer of your side will load it and perform random delayed and with random payload size requests to your tor2web node.
+
+The code snippet to deploy it is: 
+
+```
+<iframe src="https://myleaksite.tor2web.org/decoy.html"></iframe>
+```
