@@ -1,17 +1,18 @@
-Below are the technical requirements to be satisfied for a GlobaLeaks installation.
+Below are the technical requirements to be satisfied by a GlobaLeaks installation.
 
-You should carefully satisfy each of them as described in following sections
+You should carefully satisfy each of them, as described in following sections
 
 ## Operating System
-While GlobaLeaks is designed to run over multiple operating systems, we officially support two specific version of Linux:
+While GlobaLeaks is designed to run over multiple operating systems, we officially support now a specific version of Linux:
 * [Ubuntu 12.04 LTS](http://releases.ubuntu.com/precise/)
+In the near future, we hope to be able to support other linux flavours.
 
 You are advised to use one of these Linux distributions in order to achive better compatibility and reliability purposes.
 
 If for whatever reason you would like to experiment GlobaLeaks on another Linux distribution, be advised that you need at least Python 2.7 and AppArmor support, so you may encounter packaging-related issue.
 
 ## OpenVZ Special Requirements (NAT)
-GlobaLeaks does use iptables to enforce [network sandboxing](https://github.com/globaleaks/GlobaLeaks/wiki/Operating-system-security#network-firewall) and require to have full iptables support with NAT.
+GlobaLeaks uses iptables to enforce [network sandboxing](https://github.com/globaleaks/GlobaLeaks/wiki/Operating-system-security#network-firewall) and so require to have full iptables support, with NAT.
 
 Otherwise globaleaks will not install, failing to startup enabling network firewall.
 
@@ -37,7 +38,7 @@ The following characteristics must be considered also:
 - RAM size also impact the maximum file size that a node can handle in upload
 
 ## Email Account
-GlobaLeaks make use of email to andle Tip notificatio. To this aim you need an email account to be used to send Tip related notifications to the Receivers.
+GlobaLeaks make use of email to handle Tip notification. To this aim you need an email account to be used to send Tip related notifications to the Receivers.
 This email account needs to be available and the respective SMTP server must support SMTPS or SMTP/TLS in order to securely manage sending capabilities.
 
 ## Logo Image
