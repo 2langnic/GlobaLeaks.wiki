@@ -1,3 +1,71 @@
+## 2.24.2 (August 11, 2013)
+* update translations
+* Fix typo in download counter visualization
+
+## 2.24.1 (August 11, 2013)
+* Update Translations
+* Disable "Blow the whistle" button if the node does not support not anonymous submissions and we are not anon.
+* Disable submit button if not anonymous
+* implemeented pretty date where has been forgotten
+* Add some extra strings to be translated
+
+## 2.24.0 (August 11, 2013)
+* Disable "Add comment" button when no comment is present.
+* Fix typo
+* Stop using angular-cookies and just use jquery.
+* Move the setting of the rootScope whistleblower_id value up
+* Update Translations
+* Add support for handling Source Name and Source Email
+* grunt updateTranslations
+* Add some basic end to end tests
+* Disable file download button if the limit is reached
+* Fix visualization of receivers with long name.
+* fixed bug in previosu commits
+* fixed a wrong english sentence
+* In creation of a Context select all receivers by default
+* Properly visualize the multi select options
+* Fix some bugs in the submission form.
+* Add support for configuring from admin panel
+* Add support for having all receivers deselected by default
+* implemented issue https://github.com/globaleaks/GlobaLeaks/issues/319
+* Update some buggy translations. Thnx alx
+* Make requests timeout after 30 seconds and stop displaying progress bar
+* Make sure the images in the receiver selection page are always reloaded
+
+## 2.23.13 (August 9, 2013)
+* Copy decoy to build dir
+* Move index.html to decoy.html
+* Move everything into the index.html file
+* First implementation of decoy traffic generator
+
+## 2.23.12 (July 27, 2013)
+* removed node email UI, added GPG pref in admin: https://github.com/globaleaks/GlobaLeaks/issues/187
+* Update translations
+* Fix some bugs in the progress bar visualization
+* fixed a typ0 in translatable sentence
+* Improve the behavior of the Reciever and node logo file upload
+* fixed issue https://github.com/globaleaks/GlobaLeaks/issues/475
+* Make the submission steps translatable
+* Add support for picking the default language from the admin interface
+* Only display language selector if more than 1 language is available
+* Fix styling bugs introduced in previous commits
+* fixed PGP receiver preferences view
+* english sentence corrected
+* removed multipart encoding from form configuration
+* fixed a bug related to checkbox in receiver preferences
+* Fix bug in language selection switching
+* .travis.yml aligned to GlobaLeaks repository
+* fixed tor2web security settings configuration
+* Fix bug in language selection switching
+* fixed regexp_receipt (missing escape for backslash)
+* enhanced admin view for https://github.com/globaleaks/GlobaLeaks/issues/187
+* completed Admin UI for https://github.com/globaleaks/GlobaLeaks/issues/416
+* .travis.yml aligned to GlobaLeaks repository
+* modify starting page with https://github.com/globaleaks/GlobaLeaks/issues/416
+* customization message https://github.com/globaleaks/GlobaLeaks/issues/418
+* added the default value for receipt_regexp=[A-Z]{4}\+[0-9]{5}
+* restored GPG in GLClient: https://github.com/globaleaks/GlobaLeaks/issues/187
+
 ## 2.23.11 (July 14, 2013)
 * fixed test_models and made timetolive test more reliable
 * restored globaleaks exception email
