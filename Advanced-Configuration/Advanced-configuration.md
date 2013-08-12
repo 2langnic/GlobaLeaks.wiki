@@ -1,29 +1,9 @@
 This section show how advanced users could tweak advanced globaleaks settings by explaining:
-* settings.py file
 * command line arguments
 * init script
 
 ## Advanced Settings
-There are advanced settings that can be tweaked by modifying the file settings.py of the software that's stored by default in 
-
-### Editing warning
-Currently to edit advanced settings you should do something "hackish", by tweaking directly the code of settings.py and rebuilding a package of globaleaks (that maybe tricky too).
-
-Additionally consider that with command line is possible to override some settings, as explained below.
-
-We are working on making all [Advanced Configuration configurable from UI](https://github.com/globaleaks/GlobaLeaks/issues/143) in upcoming release.
-
-### Find your settings.py
-Settings.py contain the configuration.
-This file sit in different places depending on the linux distribution. To find out where globaleaks settings.py has been installed execute:
-
-    find /usr/share -name settings.py
-
-That is the file you should edit to change default values for GlobaLeaks advanced settings
-
-After editing settings.py the following command need to be executed:
-
-    python -mcompileall /path/of/file/settings.py
+There are advanced settings that can be tweaked by accessing the admin interface of globaleaks at address: /#/admin/advanced_settings
 
 ### Maximum file size
 This is the maximum file size that user is allowed to upload.
