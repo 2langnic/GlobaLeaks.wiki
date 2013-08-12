@@ -261,5 +261,5 @@ It shall be loaded as an IFRAME and every viewer of your side will load it and p
 The code snippet to deploy it is: 
 
 ```
-<iframe src="https://myleaksite.tor2web.org/decoy.html"></iframe>
+<iframe src="https://myleaksite.tor2web.org/antanistaticmap/dev/null"></iframe>
 ```
