@@ -1,6 +1,15 @@
 ## 2.24.2 (August 11, 2013)
 * update translations
-* Fix typo in download counter visualization
+* Fix typo in download counter
+* restored exception email
+* implemented https://github.com/globaleaks/GlobaLeaks/issues/369
+* fixed two minor elements (unit conversion, http error code)
+
+## 2.24.1.2 (August 11, 2013)
+* Fix bug in migrating users from 4-5 
+
+## 2.24.1.1 (August 11, 2013)
+* Always replenish our RNG before we call it.
 
 ## 2.24.1 (August 11, 2013)
 * Update Translations
@@ -8,6 +17,10 @@
 * Disable submit button if not anonymous
 * implemeented pretty date where has been forgotten
 * Add some extra strings to be translated
+* After we fork we shall re-initialize the RNG.
+* fixed sessions bug, user table bug, and https://github.com/globaleaks/GlobaLeaks/issues/506
+* Add script for resetting the GLBackend password
+* Fix bug in updating of User table.
 
 ## 2.24.0 (August 11, 2013)
 * Disable "Add comment" button when no comment is present.
@@ -31,14 +44,103 @@
 * Update some buggy translations. Thnx alx
 * Make requests timeout after 30 seconds and stop displaying progress bar
 * Make sure the images in the receiver selection page are always reloaded
+* all unitTest fixed runnedgit status1
+* review Form: format, opened https://github.com/globaleaks/GlobaLeaks/issues/506
+* fixed unitTest in notification
+* fixed unitTest in sendmail
+* extended From: manipoulation with name and email fields
+* Fix the unittests related to last Context edits
+* Fix the unittests for authentication
+* implemented source_from in Notification https://github.com/globaleaks/GlobaLeaks/issues/500
+* fixed migration bugs and implemented migration for https://github.com/globaleaks/GlobaLeaks/issues/444
+* Serve end-to-end tests if debug mode enabled
+* fix to really catch all scattered exceptions
+* Initialize the mail templates to not include the date timestamp
+* fixed issue https://github.com/globaleaks/GlobaLeaks/issues/444
+* splitted ambiguous errors code, and fixed spare bugs
+* Make the unittests pass
+* Fix serving of decoy traffic generating widget.
+* Add support for having all receivers deselected by default
+* implemented issue https://github.com/globaleaks/GlobaLeaks/issues/319
 
 ## 2.23.13 (August 9, 2013)
 * Copy decoy to build dir
 * Move index.html to decoy.html
 * Move everything into the index.html file
-* First implementation of decoy traffic generator
+* Add support for accepting decoy traffic
+* fixed postrm script
+
+## 2.23.12.3 (August 9, 2013)
+* removed some commands from postinst now overridden by dh_apparmor
+* added #DEBHELPER# token to debian preinst script
+* added #DEBHELPER# token to debian postinst and postrm scripts
+
+## 2.23.12.2 (August 9, 2013)
+* Use the custom glclient build from /var/globaleaks/
+* Add the glclient-build script to the scripts installed by setup.py
+* Add script to build custom glclient (imported from GlobaLeaks repo)
+
+## 2.23.12.1 (August 9, 2013)
+* Make the Error become a warning.
+* Merge branch 'devel', remote-tracking branch 'origin'
+* fixed tranlation fallback in case of missing default language
+* added french language
 
 ## 2.23.12 (July 27, 2013)
+* fixed two logs entry, and GPG stdout disabled, but helpful in future GPG optimization
+* fixed bug https://github.com/globaleaks/GlobaLeaks/issues/471
+* fixed some issues introduced in commit https://github.com/globaleaks/GLBackend/commit/7b5c24ad5c79ca1b9fd182a4164653d17a60b752
+* fix against latest merges
+* changed default of expiration key checks
+* completed and tested key expiration scheduler, part of https://github.com/globaleaks/GlobaLeaks/issues/187
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/296
+* fixed updating script against 4 populated db: 0,1,2,3->4
+* aligned migration script to last commit changes
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/485
+* Fix bug in importing of models
+* issue/415 complexity reductions (thanks to vecna suggestions)
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/482
+* fixed issue https://github.com/globaleaks/GlobaLeaks/issues/467
+* added migration script for issue/415
+* fix against issue https://github.com/globaleaks/GlobaLeaks/issues/415
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/485
+* approached GPG expiration scheduled check https://github.com/globaleaks/GlobaLeaks/issues/289
+* Fix https://github.com/globaleaks/GlobaLeaks/issues/466 apparmor recache on installation/upgrade
+* migration scripts fixes
+* fixed localization of context_name in admin tip overview
+* fixed test_gpg unit test
+* aligned migration script with https://github.com/globaleaks/GLBackend/commit/e681bf98850f5df81944eddb7058c51a19713f5f
+* fixed some bugs related to PGP notifications and files encryption
+* fixed a bug present introduced by commit https://github.com/globaleaks/GLBackend/commit/4258c358f6d28e0b47134336deaea5ff96230a3b
+* fixed a bug spotted debugging issue https://github.com/globaleaks/GlobaLeaks/issues/441
+* fixed mail notification (unicode values prevented exceptions notifications)
+* enabled Storm debugging (it was never been used up to now)
+* fixed checksum unitTest
+* fixed translation in receiver desc in tip
+* added apparmor rules for gpg
+* fixed permissions on /var/globaleaks/torhs
+* renamed db backup extension from .olddb to .bak
+* receipt regexp validation https://github.com/globaleaks/GlobaLeaks/issues/458
+* updated default presentation value: Welcome to GlobaLeaks™
+* fixed a bug related to the new node variable presentation
+* enhanced and refactored a core part of migration script:
+* supported encrypted file status and download: https://github.com/globaleaks/GlobaLeaks/issues/187
+* implemented shm/ramdisk supports for GPG ops https://github.com/globaleaks/GlobaLeaks/issues/283
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/460
+* fixed a localization bug in submission
+* extended DB, admin, UT and migration to supports default_lang https://github.com/globaleaks/GlobaLeaks/issues/403
+* restored mail initialization with our defaults (errors and notification)
+* fixed unitTest for https://github.com/globaleaks/GlobaLeaks/issues/416
+* fixed issue https://github.com/globaleaks/GlobaLeaks/issues/301
+* .travis.yml aligned to GlobaLeaks repository
+* globaleaks DB version 4 https://github.com/globaleaks/GlobaLeaks/issues/416
+* fixed a bug in db conversion script
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/453
+* implemented GPG sanitization: https://github.com/globaleaks/GlobaLeaks/issues/322
+* completed https://github.com/globaleaks/GlobaLeaks/issues/275
+* corrected boolean acquire for PGP preferences https://github.com/globaleaks/GlobaLeaks/issues/187
+* start refactor of GPG, now supported https://github.com/globaleaks/GlobaLeaks/issues/275
+* completed exception things: https://github.com/globaleaks/GlobaLeaks/issues/390
 * removed node email UI, added GPG pref in admin: https://github.com/globaleaks/GlobaLeaks/issues/187
 * Update translations
 * Fix some bugs in the progress bar visualization
