@@ -19,7 +19,7 @@ here is an example of usage:
 
     gl-reset-password --file /var/globaleaks/db/glbackend.db
 
-    Editing DB at path workingdir/db/glbackend.db
+    Editing DB at path /var/globaleaks/db/glbackend.db
     =================================
     ||   Your new admin password   ||
     =================================
