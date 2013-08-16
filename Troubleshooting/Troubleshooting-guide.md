@@ -1,5 +1,32 @@
 Troubleshooting has the goal to enhance your GlobaLeaks administration skill, in order to investigate in the issues that may happen, and supply to us with more detailed report.
 
+## Change password
+If the admin password is forgotten, having access to the db is possible to change it by using a script called gl-reset-password
+
+    gl-reset-password --help
+
+    Usage: gl-reset-password [options]
+
+    Options:
+      -h, --help            show this help message and exit
+      -f DB_PATH, --file=DB_PATH
+                            change password on a provided db file
+                            [default: /var/globaleaks/db/glbackend-5.db]
+      -v, --verbose         enable verbose output of executed commands
+                            [default: False]
+
+here is an example of usage:
+
+    gl-reset-password --file /var/globaleaks/db/glbackend.db
+
+    Editing DB at path workingdir/db/glbackend.db
+    =================================
+    ||   Your new admin password   ||
+    =================================
+         Username: admin
+         Password: 7cJjfDJBMwp3JnBG
+    =================================
+
 ## Installation issue
 If you encounter installation issue and you are not able to successfully access GlobaLeaks web interface, you should always:
 - Be sure to follow strictly the [[Installation Guide]] for installation
