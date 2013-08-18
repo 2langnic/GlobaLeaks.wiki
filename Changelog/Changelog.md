@@ -1,12 +1,27 @@
+## 2.24.9 (August 18, 2013)
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/514
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/498
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/509
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/440
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/509
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/511
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/491
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/316
+
+## 2.24.3 (August 14, 2013)
+* updated translations
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/514
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/520
+
 ## 2.24.2 (August 11, 2013)
-* update translations
+* updated translations
 * Fix typo in download counter
 * restored exception email
 * implemented https://github.com/globaleaks/GlobaLeaks/issues/369
 * fixed two minor elements (unit conversion, http error code)
 
 ## 2.24.1.2 (August 11, 2013)
-* Fix bug in migrating users from 4-5 
+* Fixed bug in migrating users from 4-5 
 
 ## 2.24.1.1 (August 11, 2013)
 * Always replenish our RNG before we call it.
