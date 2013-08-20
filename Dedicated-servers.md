@@ -73,6 +73,6 @@ Physical Server with virtualization software to facilitate testing of VM images 
 * Virtualization management daemon: Ganeti 2.5.2
 * Virtual machines administrative web GUI: ganeti-webmgr 0.10
 
-[Notes about this server](VirtualServer)
+[Notes about this server](Notes-about-virtual.globaleaks.org-server)
 
 We would like to thanks [AS 250](http://as250.net), [Moritz Blatz](http://http://www.headstrong.de/) and [Luca of Grid32](http://grid32.com) for kindly sponsoring us servers for free.
