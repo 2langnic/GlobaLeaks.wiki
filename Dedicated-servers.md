@@ -64,13 +64,15 @@ It host https://globaleaks.org and http://deb.globaleaks.org .
 Physical Server with virtualization software to facilitate testing of VM images during sw development
 
 * IPv4: 65.112.221.76 (also .77 .78 .79 .80)
-* RSA key fingerprint is c5:17:af:29:f3:a2:1b:47:37:5d:03:ea:29:5d:5a:95
+* RSA key fingerprint is c7:c3:fb:02:e5:d0:41:92:73:8c:b1:09:18:bf:b9:fe
 * HD: 80GB
 * RAM: 4GB
 * SSH: 22076
 * OS: Debian 7.1 Kernel 3.2.46
-* Hypervisor: Linux KVM with qemu-kvm 1.1.2
+* Hypervisor: xen-pvm 4.1.4
 * Virtualization management daemon: Ganeti 2.5.2
 * Virtual machines administrative web GUI: ganeti-webmgr 0.10
+
+[Notes about this server](VirtualServer)
 
 We would like to thanks [AS 250](http://as250.net), [Moritz Blatz](http://http://www.headstrong.de/) and [Luca of Grid32](http://grid32.com) for kindly sponsoring us servers for free.
