@@ -13,4 +13,5 @@ As the requirement for globaleaks actually are just to test software on Ubuntu 1
 But xen-pvm on ganeti have another little limitation: no VNC console is provided/supported for guests.
 We use ganeti-webmgr to serve a web based administration gui on top of ganeti, and usually ganeti-webmgr serve also an HTML5 based VNC client to connect to the guests console/display. With xen-pvm hypervisor on ganeti, there is no VNC console, so, the web-vnc doesn't work.
 
-To access the console you must first login by ssh on the host and then perform a "gnt-instance console machinename" command. To access the GUI of the guests a vnc server installed in the guest is needed, it must be exposed on a public ip, and then you can connect to it using a stand-alone vnc client of your choice.
+To access the console you must first login by ssh on the host and then perform a 
+"gnt-instance console machinename" command. To access the GUI of the guests a vnc server installed in the guest is needed, it must be exposed on a public ip, and then you can connect to it using a stand-alone vnc client of your choice.
