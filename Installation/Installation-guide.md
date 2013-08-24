@@ -59,6 +59,7 @@ echo "HiddenServicePort 80 127.0.0.1:8082" >> /etc/tor/torrc
 ```
 * Restart Tor
 ```
+/etc/init.d/apparmor recache
 /etc/init.d/tor restart
 ```
 * Read a file containing your Tor HS hostname (that's a Tor generated files upon restart)
