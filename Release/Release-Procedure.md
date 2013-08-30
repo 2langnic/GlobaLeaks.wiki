@@ -38,10 +38,19 @@ You must first create new tags for GLClient and GLBackend. Every time either one
 
 ##### STEP 1.1 - Update GLClient
 
-First edit in GLClient version described in package.json changing the release version:
+First edit in GLClient version described in package.json and in bower.json changing the release version:
 
     cd /data/globaleaks/GLClient
     vi package.json
+
+    {
+      ...
+      "version": "0.1",
+      ...
+    }
+
+
+    vi bower.json
 
     {
       ...
