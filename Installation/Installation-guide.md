@@ -96,7 +96,7 @@ Please note that starting up globaleaks, will enforce with iptables:
 Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
 
 ### STEP 7 - Setup GlobaLeaks to run automatically
-When all the previous steps are fine and you are confident with the configuration, GlobaLeaks can be configured to start automatically on system boot
+When all the previous steps are fine and you are confident with the configuration, GlobaLeaks can be configured to start automatically on boot
 
 ```
 update-rc.d globaleaks defaults # Set globaleaks to automatically start on-boot
