@@ -84,19 +84,12 @@ This handles how the submission interface looks like (this page includes the sub
 
 This is the recommended method for customizing your installation of GLCLient. You should run all the following commands on the machine where globaleaks is installed.
 
-First clone the GlobaLeaks repository:
-
-```
-git clone https://github.com/globaleaks/GlobaLeaks.git GlobaLeaks
-cd GlobaLeaks
-```
-
-Then copy your templates directory over to the globaleaks server and put it in a directory (let's say for this example `~/my_custom_template`).
+Copy your templates directory over to the globaleaks server and put it in a directory (let's say for this example `~/my_custom_template`).
 
 To then update the version of GLClient currently running with the custom one you shall do:
 
 ```
-./scripts/build-custom-glclient.sh -b ~/my_custom_template/
+glclient-build -b ~/my_custom_template/
 ```
 
 To restore to the factory settings default GLClient installation do
