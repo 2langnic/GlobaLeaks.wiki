@@ -95,7 +95,7 @@ glclient-build -b ~/my_custom_template/
 To restore to the factory settings default GLClient installation do
 
 ```
-./scripts/build-custom-glclient.sh -r
+glclient-build -r
 ```
 
 ## Manually
