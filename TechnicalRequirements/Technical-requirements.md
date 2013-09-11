@@ -11,6 +11,10 @@ You are advised to use one of these Linux distributions in order to achive bette
 
 If for whatever reason you would like to experiment GlobaLeaks on another Linux distribution, be advised that you need at least Python 2.7 and AppArmor support, so you may encounter packaging-related issue.
 
+## Physical management
+
+GlobaLeaks server, to guarantee its security properties, has to run in a physical server instead a virtual server. Security properties are not feature perceived by the system users, therefore if your goal is provide a demo or a test service, a virtual environment its enough. When the system goes in production, you have to move in a physical server (you can always migrate your GlobaLeaks installation)
+
 ## OpenVZ Special Requirements (NAT)
 GlobaLeaks uses iptables to enforce [network sandboxing](https://github.com/globaleaks/GlobaLeaks/wiki/Operating-system-security#network-firewall) and so require to have full iptables support, with NAT.
 
