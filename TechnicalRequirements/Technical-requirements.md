@@ -11,10 +11,6 @@ You are advised to use one of these Linux distributions in order to achive bette
 
 If for whatever reason you would like to experiment GlobaLeaks on another Linux distribution, be advised that you need at least Python 2.7 and AppArmor support, so you may encounter packaging-related issue.
 
-## Physical management
-
-GlobaLeaks server, to guarantee its security properties, has to run in a physical server instead a virtual server. Security properties are not feature perceived by the system users, therefore if your goal is provide a demo or a test service, a virtual environment its enough. When the system goes in production, you have to move in a physical server (you can always migrate your GlobaLeaks installation)
-
 ## OpenVZ Special Requirements (NAT)
 GlobaLeaks uses iptables to enforce [network sandboxing](https://github.com/globaleaks/GlobaLeaks/wiki/Operating-system-security#network-firewall) and so require to have full iptables support, with NAT.
 
@@ -27,6 +23,7 @@ If you need to install it anyway and you know what you are doing:
 * after installing: edit /etc/default/globaleaks and set NETWORK_SANDBOXING=0
 
 ## Server Sizing
+
 GlobaLeaks does need to have a dedicated server to properly and securely run with enough resources.
 Depending on the [[Architecture]] you may need one or two server to be allocated to GlobaLeaks.
 The two server architecture require that you use different datacenters for the two hosting.
@@ -40,6 +37,14 @@ As minimum confiration requirements we suggest:
 The following characteristics must be considered also:
 - Hard Disk size depending on your data retention policy and expected traffic
 - RAM size also impact the maximum file size that a node can handle in upload
+
+## Server security considerations
+
+It is very important to consider wisely where you decide to host your GlobaLeaks instance. While it is true that the location of your GlobaLeaks instance is not known, if an adversary is able to identify where it is located and it is hosted on a VPS this can lead to some risks.
+
+If you decide to host it on a VPS you have some added risks due given by [Virtual machine escapes](https://en.wikipedia.org/wiki/Virtual_machine_escape). There have been in the past known cases of virtual machine exploits [even in the hands of very sketchy companies](http://www.vupen.com/blog/20120904.Advanced_Exploitation_of_Xen_Sysret_VM_Escape_CVE-2012-0217.php).
+
+It is important that when making this choice you carefully consider how powerful is the kind of adversary you want to protect against and when in doubt go for the most highly paranoid solution. In this case that is **not** host globaleaks on a virtual machine, but to use **dedicated hardware** for hosting your instance.
 
 ## Email Account
 GlobaLeaks make use of email to handle Tip notification. To this aim you need an email account to be used to send Tip related notifications to the Receivers.
