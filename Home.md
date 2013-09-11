@@ -37,7 +37,7 @@ To get a deeper understanding of GlobaLeaks' architecture you should read the
 For a general understanding of the project at large, you can read the [GlobaLeaks Project Plan](https://docs.google.com/document/d/1vJDGwebP8GOavZ6EniAnKeAwBBc6lHkMJ-ux1AHxCc8/pub)
 
 You can subscribe to the following mailing lists to stay in touch:
- * [GlobaLeaks Talk](http://lists.globaleaks.org/listinfo/globaleaks-talk) for discussion on globaleaks uses and development
+ * [GlobaLeaks Development](http://lists.globaleaks.org/info/dev) for development
  * [GlobaLeaks Commits](http://lists.globaleaks.org/listinfo/globaleaks-commits) to receive notification of all code commits across all repositories
 
 ### GLobaLeaks Backend
