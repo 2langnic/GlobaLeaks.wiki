@@ -53,7 +53,7 @@ Fill the following data:
 We suggest you to setup a dedicated email account to send out notifications of GlobaLeaks.
 
 Fill the following data:
-* **Username**: The email account your are going to use as a username to authenticated to send email
+* **Username**: The email account you are going to use as a username to authenticated to send email
 * **Password**: Password of the email account
 * **SMTP Server**: The SMTP server you use to send email with this account
 * **SMTP Port**: The port used to send email out (It maybe 465 or 587 depending on server settings)
@@ -63,7 +63,7 @@ Fill the following data:
 **Click on Receiver**. Now you should add the Receivers, that are the people handling the Submission from Whistleblowers.
 
 Add the first receiver by filling the following data then click **Add** .
-* **Name**: The email account your are going to use as a username to authenticated to send email
+* **Name**: The email account you are going to use as a username to authenticated to send email
 * **Email**: Password of the email account
 * **Password**: The password that the receiver will use
 
@@ -75,7 +75,7 @@ Now you should add some other detail for the receiver and then click **Save**
 **Click on Context Configuration** . 
 
 On this step you will edit:
-* **Context**: Represent the different topic for which your GlobaLeaks node accept Submissions
+* **Context**: Represent the different topic for which your GlobaLeaks node accepts Submissions
 * **Submission fields**: Represent the web form inquiry and data you are asking to the Whistleblower
 
 The Context configuration procedure is as follow:
