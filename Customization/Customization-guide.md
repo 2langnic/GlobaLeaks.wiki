@@ -105,6 +105,7 @@ You will need to have [setup the GLClient development environment](https://githu
 To build a new version of GLClient you will simply need to run from the root of the GLClient repository the following command:
 
 ```
+bower update -f
 grunt build
 ```
 
