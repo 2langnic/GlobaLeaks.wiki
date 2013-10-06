@@ -99,10 +99,12 @@ Globaleaks, following twisted's unit-testing workflow, uses [trial](http://twist
 
 Check that everything is ok running the unit tests:
 
+    cd /data/globaleaks/
+    source glenv/bin/activate
     cd /data/globaleaks/GLBackend
     trial globaleaks
 
-In case of error, please consider solving it and then reporting to https://github.com/globaleaks/GLBackend/issues
+In case of error, please consider solving it and then reporting to https://github.com/globaleaks/globaleaks /issues
 
 ### Code
 Congratulations! You are now ready to contribute to the Globaleaks project.
