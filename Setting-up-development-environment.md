@@ -39,8 +39,7 @@ NOTE: Preliminar dependencies may differ from distributions, a reference guide t
 ### Setup GLClient Javascript dependencies
     
     cd /data/globaleaks/GLClient
-    sudo npm install -g grunt-cli
-    sudo npm install -d -g
+    sudo npm install -g grunt-cli bower
     bower update -f
 
 ### Setup GLBackend Python Virtual Environment
