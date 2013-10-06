@@ -50,7 +50,7 @@ This permit to install python package not in the system environment, but in a sp
 
 Set up a virtualenv called _glenv_ and install GLBackend's dependencies with the following commands:
 
-    cd /data/globaleaks/GLBackend
+    cd /data/globaleaks/
     sudo apt-get install python-dev build-essential python-virtualenv python-pip libssl-dev
     virtualenv -p python2.7 glenv
     source glenv/bin/activate
@@ -63,8 +63,10 @@ Usually the init script provided by the [GlobaLeaks package](https://github.com/
 
 In this environment, you can't rely on these path, therefore you need to specify that the path are changed. This can be done with the options "-z" (development mode) that look for the GLClient in the path ../GLClient relative the GLBackend root directory, then:
 
-    (pyenv) data/globaleaks $ cd /data/globaleaks/GLBackend
-    (pyenv) data/globaleaks/GLBackend $ bin/globaleaks -z -d -n
+    cd /data/globaleaks/
+    source glenv/bin/activate
+    cd /data/globaleaks/GLBackend
+    bin/globaleaks -z -d -n
 
 This cause the creation of the directory /data/globaleaks/GLBackend/workingdir that contain all the data of your testing globaleaks instance (static file served, database files, logs and uploaded files)
 
