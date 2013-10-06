@@ -107,6 +107,6 @@ Check that everything is ok running the unit tests:
 In case of error, please consider solving it and then reporting to https://github.com/globaleaks/globaleaks /issues
 
 ### Code
-Congratulations! You are now ready to contribute to the Globaleaks project.
+Congratulations! You are now ready to contribute to the Globaleaks project or to customize your own Globaleaks Client installation.
 
-You now may continue to [[Code Structure]] to get a basic idea of how the code is organized and why. If you've some issue, please check the [Troubleshooting Guide](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide)
+If you've some issue, please check the [Troubleshooting Guide(https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide)
