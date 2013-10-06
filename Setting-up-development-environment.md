@@ -35,7 +35,7 @@ This procedure apply only to Ubuntu 12.04
     sudo apt-get update
     sudo apt-get install git nodejs
 
-NOTE: Preliminar dependencies may differ from distributions, a reference guide to install node can be found here(https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager#ubuntu):
+NOTE: Preliminar dependencies may differ from distributions, a reference guide to install nodeJS [can be found here](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager#ubuntu) :
 
 ### Setup GLClient Javascript dependencies
     
