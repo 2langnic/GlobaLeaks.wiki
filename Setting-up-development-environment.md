@@ -50,6 +50,7 @@ This permit to install python package not in the system environment, but in a sp
 
 Set up a virtualenv called _glenv_ and install GLBackend's dependencies with the following commands:
 
+    cd /data/globaleaks/GLBackend
     sudo apt-get install python-dev build-essential python-virtualenv python-pip libssl-dev
     virtualenv -p python2.7 glenv
     source glenv/bin/activate
