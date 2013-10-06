@@ -30,6 +30,7 @@ In this example we use /data/globaleaks as container directory of the projects, 
 
 This procedure apply only to Ubuntu 12.04
 
+    sudo apt-get install python-software-properties
     sudo add-apt-repository ppa:chris-lea/node.js
     sudo apt-get update
     sudo apt-get install git nodejs
