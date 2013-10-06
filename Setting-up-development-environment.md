@@ -6,7 +6,7 @@ In this guide (evolving during the development) you will find updated informatio
 
 ### Requirements
 We assume that
-* A little practice with _unix_ environments;
+* A little practice with Linux;
 * [Python](http://python.org/download/) version 2.7 already available on your system;
 * Build-essential and python-dev packages are installed on the system;
 * [Python Virtualenv](http://pypi.python.org/pypi/virtualenv) up and configured;
