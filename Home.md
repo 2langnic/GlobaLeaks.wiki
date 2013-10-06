@@ -17,7 +17,6 @@ The following documents are the technical and operational corpus for setting up 
  * [[Customization Guide]] on how to customize GlobaLeaks's interfaces to adjust for your whistleblowing site
  * [[Troubleshooting Guide]] on how to debug GlobaLeaks if something doesn't work
  * [[Advanced Configuration]] on how to tweak deeply how globaleaks works (settings.py, commandline, init script)
- * [[Multiple Instances]] on how to deploy multiple globaleaks instances on the same server.
  * [[Upgrade Guide]] on how to properly upgrade a globaleaks system
 
 ## Security
@@ -35,6 +34,8 @@ project, is the [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossar
 To get a deeper understanding of GlobaLeaks' architecture you should read the
 [Architecture Document](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture).
 For a general understanding of the project at large, you can read the [GlobaLeaks Project Plan](https://docs.google.com/document/d/1vJDGwebP8GOavZ6EniAnKeAwBBc6lHkMJ-ux1AHxCc8/pub)
+
+To setup the build environment you need follow the [Setting Up GlobaLeaks Software Development](https://github.com/globaleaks/GlobaLeaks/wiki/Setting-up-development-environment)
 
 You can subscribe to the following mailing lists to stay in touch:
  * [GlobaLeaks Development](http://lists.globaleaks.org/info/dev) for development
