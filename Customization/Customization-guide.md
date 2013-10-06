@@ -12,9 +12,10 @@ The customization works in two step procedure
 
 # Customize GLClient
 
-Although not strictly necessary, it is highly recommended for customizing GLClient a development environment for both GLBackend and GLClient. By doing so you will be able to preview in real time your template (without having to build it) on your local system.
+Although not strictly necessary, it is highly recommended for customizing GLClient a development environment for both GLBackend and GLClient. 
+By doing so you will be able to preview in real time your template (without having to build it) on your local system. The Sysadmin can provide to the Web Designer access to the template file via FTP/SFTP to facilitate customization workflow.
 
-To do so read these two links: [Setting up GLBackend development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment) and [Setting up GLClient development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment).
+First you need to [Setup the GlobaLeaks Development Environment](https://github.com/globaleaks/GlobaLeaks/wiki/Setting-up-development-environment) with GlobaLeaks Client running from source code (uncompressed).
 
 Now you will need to create a copy of the default GLClient template. This resides inside of `GLClient/app/templates/default`.
 
