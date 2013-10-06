@@ -36,16 +36,17 @@ This procedure apply only to Ubuntu 12.04
 
 NOTE: Preliminar dependencies may differ from distributions, a reference guide to install node can be found here(https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager#ubuntu):
 
-### Setup GLClient Javascript dependencies (via npm & grunt)
+### Setup GLClient Javascript dependencies
     
     cd /data/globaleaks/GLClient
     sudo npm install -g grunt-cli
     sudo npm install -d -g
     bower update -f
 
-### Setup a GLBackend Python Virtual Environment
+### Setup GLBackend Python Virtual Environment
 
-**virtualenv** is an optional, but suggested, way to develop python application. This permit to install python package not in the system environment, but in a specific project dir. Using virtualenv is helpful to avoid eventually conflicts with other package versions and requirements.
+**virtualenv** is the way to develop python application.
+This permit to install python package not in the system environment, but in a specific project dir. Using virtualenv is helpful to avoid eventually conflicts with other package versions and requirements.
 
 Set up a virtualenv called _glenv_ and install GLBackend's dependencies with the following commands:
 
