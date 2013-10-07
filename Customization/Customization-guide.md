@@ -6,9 +6,15 @@ This procedure is not immediate like modifying a single .html file because "Glob
 
 The customization works in two step procedure
 
-1) Customize the GLClient
+1) Setup Development Environment from source code (on development server with globaleaks from source code)
 
-2) Build your local GLClient
+2) Customize the GLClient source code (on development server with globaleaks from source code) 
+
+3) Build your local GLClient (on production server with globaleaks from package)
+
+Development environment should be installed on a different serve and it's needed mostly to develop the template because it run GLBackend with GLClient running from sources, unbuild.
+That way you can iteratively modify it and hit Refresh on the browser, without having to goes trough the GLClient build process.
+Then, when you are satisfied with your custom template developed, you can move to your production server and follow the "automatic build procedure" just to build it.
 
 # Customize GLClient
 
