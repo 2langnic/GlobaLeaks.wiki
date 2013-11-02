@@ -41,6 +41,7 @@ NOTE: Preliminar dependencies may differ from distributions, a reference guide t
     
     cd /data/globaleaks/GLClient
     sudo npm install -g grunt-cli bower
+    npm install -d
     bower update -f
 
 ### Setup GLBackend Python Virtual Environment
