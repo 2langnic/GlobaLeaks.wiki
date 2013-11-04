@@ -82,8 +82,8 @@ This URL will let your globaleaks to became immediately accessible from Tor and 
 
     Example: http://2rwejhgkn3c2z56g.tor2web.org (or your own or .tor2web.fi or .tor2web.blutmagie.de)
 
-### STEP 5 - Start globaleaks
-Now start globaleaks and check in the output that the application is starting properly.
+### STEP 5 - Start GlobaLeaks
+Now start GlobaLeaks and check in the output that the application is starting properly.
 ```
 /etc/init.d/globaleaks start
 ```
