@@ -36,7 +36,7 @@ As minimum confiration requirements we suggest:
 
 The following characteristics must be considered also:
 - Hard Disk size depending on your data retention policy and expected traffic
-- RAM size also impact the maximum file size that a node can handle in upload
+- RAM size does not impact the maximum file size that a node can handle in upload
 
 ## Server security considerations
 
