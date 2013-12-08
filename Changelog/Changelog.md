@@ -1,3 +1,5 @@
+## 2.30
+
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/703
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/704
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/705
@@ -8,17 +10,35 @@
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/708
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/709
 
+## 2.29
+* updated to Angular 1.2.0, js codebase reduced (~700~ -> ~400k)
+* implemented UI to view/delete custom uploaded files.
+* added authentication over file download and collection download
+
 ## 2.28.3
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/698
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/696
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/697
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/695
 
 ## 2.27.25
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/690
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/603
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/497
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/568
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/576
 
 ## 2.27.20
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/629
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/630
+
+## 2.27.15
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/656
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/658
+
+## 2.27.14
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/560
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/338
 
 ## 2.27.13
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/620
@@ -30,6 +50,10 @@
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/547
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/647
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/648
+
+## 2.27.12
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/630
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/629
 
 ## 2.27.11
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/635
@@ -52,6 +76,7 @@
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/613
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/617
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/614
+* added Czech translation
 
 ## 2.27
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/598
@@ -59,6 +84,7 @@
 
 ## 2.26
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/166
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/605
 
 ## 2.25
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/600
@@ -68,6 +94,7 @@
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/572
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/571
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/592
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/575
 
 ## 2.24.13
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/565
