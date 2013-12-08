@@ -1,4 +1,4 @@
-## 2.30
+## 2.30 (December 5, 2013)
 
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/703
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/704
