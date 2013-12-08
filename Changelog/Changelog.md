@@ -1,3 +1,74 @@
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/703
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/704
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/705
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/701
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/700
+* upgraded Twisted to 13.2.0 and txsocsx to 1.13.0.1
+* added ZipStream from https://github.com/SpiderOak/ZipStream
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/708
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/709
+
+## 2.28.3
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/698
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/696
+
+## 2.27.25
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/690
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/603
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/497
+
+## 2.27.20
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/629
+
+## 2.27.13
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/620
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/576
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/629
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/638
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/650
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/649
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/547
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/647
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/648
+
+## 2.27.11
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/635
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/625
+
+## 2.27.4
+* added new translations (Serbian, Serbian@latin, German)
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/631
+
+## 2.27.3
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/597
+
+## 2.27.2
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/612
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/596
+
+## 2.27.1
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/566
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/611
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/613
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/617
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/614
+
+## 2.27
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/598
+* Add some code useful for debugging memory leaks and such https://github.com/globaleaks/GLBackend/commit/31d846fef388b14463dd30ba1ccf4e7f7c695901
+
+## 2.26
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/166
+
+## 2.25
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/600
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/606
+
+## 2.24.15
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/572
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/571
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/592
+
 ## 2.24.13
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/565
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/561
