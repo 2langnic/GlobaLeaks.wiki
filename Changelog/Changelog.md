@@ -9,6 +9,12 @@
 * added ZipStream from https://github.com/SpiderOak/ZipStream
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/708
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/709
+* added capability for configuring custom CSS from admin panel
+* added capability for configuring custom translations from admin panel
+* added capability for uploading/deleting custom files from admin panel
+* added capability for deleting submission and postponing their expiry time
+* ui for submission status page restyled to achieve better user experience
+* ui for submission tip list restyled to achieve better user experience
 
 ## 2.29
 * updated to Angular 1.2.0, js codebase reduced (~700~ -> ~400k)
