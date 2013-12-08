@@ -1,3 +1,30 @@
+## 2.24.13
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/565
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/561
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/564
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/570
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/569
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/585
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/581
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/589
+
+## 2.24.10
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/512
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/510
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/498
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/483
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/518
+* added possibility to resfresh session by doing a GET on the /authentication API https://github.com/globaleaks/GLBackend/commit/e74a474df69116e6f6c9595ea65fbfb802a88700
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/300
+* removed decoy traffic handler and related staff (completely moved to tor2web) https://github.com/globaleaks/GLBackend/commit/1e40a53b82b09e2ca0af45208fef8ca676b37b01
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/513
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/515
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/515
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/550
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/548
+* implemented date extension and system comment https://github.com/globaleaks/GLBackend/commit/e4cfc73a53f0a84b41c982f4d561c480a568f5d3
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/558
+
 ## 2.24.9 (August 18, 2013)
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/514
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/498
