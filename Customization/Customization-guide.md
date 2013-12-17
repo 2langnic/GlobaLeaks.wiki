@@ -1,8 +1,8 @@
 This guide let you customize the GlobaLeaks user interface by changing:
 * Text of the interface
-* Look and Feel (CSS)
+* Look and Feel (CSS, Fonts, Images)
 
-This procedure is not immediate like modifying a single .html file because "GlobaLeaks Client" is a javascript application Optimized for use over Tor Hidden Service, trough a "build process" 
+This procedure is not immediate like modifying a single .html file because "GlobaLeaks Client" is a javascript application Optimized for use over Tor Hidden Service, through a "build process".
 
 The customization works in two step procedure
 
