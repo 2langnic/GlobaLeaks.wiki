@@ -138,13 +138,14 @@ The notification event are three (New Tip, new Comment, or new file uploaded), a
 
 ### Shared keyword available to all events
 
+  * %EventTime%
   * %NodeName%
   * %HiddenService%
   * %PublicSite%
   * %ReceiverName%
   * %ReceiverUsername%
   * %ContextName%
-  * %EventTime%
+  * %TipFields%
 
 ### new Tip event
 
