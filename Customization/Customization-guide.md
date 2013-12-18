@@ -1,10 +1,10 @@
 This guide let you customize the GlobaLeaks user interface by changing.
 Currently GlobaLeaks offers two customization possibilities:
-* Base Customization Guide (suggested)
+* Basic Customization Guide (suggested)
 * Advanced Customization Guide
 
-# Safe Customization Guide 
-The Safe Customization Cuide enables you to customize all the most important features of the application like for example:
+# Basic Customization Guide 
+The Basic Customization Guide enables you to customize all the most important features of the application like for example:
 * texts of the interface;
 * the look and feel (CSS, Fonts, Logos, Background);
 All this settings are available through the admin panel offered by the application and so represent the safe way to customize the application.
