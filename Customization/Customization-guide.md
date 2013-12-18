@@ -1,10 +1,21 @@
-This guide let you customize the GlobaLeaks user interface by changing:
-* Text of the interface
-* Look and Feel (CSS, Fonts, Images)
+This guide let you customize the GlobaLeaks user interface by changing.
+Currently GlobaLeaks offers two customization possibilities:
+* Base Customization Guide (suggested)
+* Advanced Customization Guide
 
-This procedure is not immediate like modifying a single .html file because "GlobaLeaks Client" is a javascript application Optimized for use over Tor Hidden Service, through a "build process".
+# Safe Customization Guide 
+The Safe Customization Cuide enables you to customize all the most important features of the application like for example:
+* texts of the interface;
+* the look and feel (CSS, Fonts, Logos, Background);
+All this settings are available through the admin panel offered by the application and so represent the safe way to customize the application.
 
-The customization works in two step procedure
+## Advanced Customization Guide
+The Advanced Customization Guide enables you to customize every aspect of the GlobaLeaks application features of the application like for example:
+* tweaking every settings;
+* adding additional text or features by raw edit of the application core.
+This procedure is not immediate like modifying a single .html file because "GlobaLeaks Client" is a javascript application Optimized for use over Tor Hidden Service, through a "build process"; So it's suggested to follow this guide only to advanced GlobaLeaks users aware of the possible security risks of the procedure.
+
+The steps needed to accomplish the Advanced Customization Guide are the following:
 
 1) Setup Development Environment from source code (on development server with globaleaks from source code)
 
@@ -12,8 +23,8 @@ The customization works in two step procedure
 
 3) Build your local GLClient (on production server with globaleaks from package)
 
-Development environment should be installed on a different serve and it's needed mostly to develop the template because it run GLBackend with GLClient running from sources, unbuild.
-That way you can iteratively modify it and hit Refresh on the browser, without having to goes trough the GLClient build process.
+Development environment should be installed on a different serve and it's needed mostly to develop the template because it run GLBackend with GLClient running from sources.
+That way you can iteractively modify it and hit Refresh on the browser, without having to go through the GLClient build process.
 Then, when you are satisfied with your custom template developed, you can move to your production server and follow the "automatic build procedure" just to build it.
 
 # Customize GLClient
@@ -21,7 +32,7 @@ Then, when you are satisfied with your custom template developed, you can move t
 Although not strictly necessary, it is highly recommended for customizing GLClient a development environment for both GLBackend and GLClient. 
 By doing so you will be able to preview in real time your template (without having to build it) on your local system. The Sysadmin can provide to the Web Designer access to the template file via FTP/SFTP to facilitate customization workflow.
 
-First you need to [Setup the GlobaLeaks Development Environment](https://github.com/globaleaks/GlobaLeaks/wiki/Setting-up-development-environment) with GlobaLeaks Client running from source code (uncompressed).
+First you need to [Setup the GlobaLeaks Development Environment](https://github.com/globaleaks/GlobaLeaks/wiki/Setting-up-development-environment) with GlobaLeaks Client running from source code.
 
 Now you will need to create a copy of the default GLClient template. This resides inside of `GLClient/app/templates/default`.
 
