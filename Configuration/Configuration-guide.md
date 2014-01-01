@@ -95,7 +95,9 @@ Now save the receiver by clicking
 ### STEP 7 - Create new Context & Submission fields
 **Click on Context Configuration** . 
 
-The Context represent the topic / category of your whistleblowing site. It maybe a representation of a vertical topic for which you specifically want to have:
+The Context represent the topic / category of your whistleblowing site. 
+
+It maybe a representation of a vertical topic (Corruption, Human Rights Abuse, etc) or of a geographical area for which you MUST carefully define:
 - A set of **Context Description** that will be shown to the whistleblower (such as Name, Description)
 - A set of **Submission fields** that represent the questions you want to ask to the whistleblower
 - A set of **Receivers** (that would take care of the submission for that specific topic)
