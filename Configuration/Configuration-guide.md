@@ -41,11 +41,17 @@ Fill the following data:
 * **Logo**: You should upload your logo in 140x140 pixel, png format 
   * Select File
   * Click Upload
-* **Name**: The name of your Node initiative (will appear in the main page)
-* **Description**: The description of your node (will appear in the main page) 
+* **Node Name**: The name of your Node initiative (will appear in the header)
+* **Node Subtitle**: The payoff to be shown under your Node Name  (will appear in the header)
+* **Description**: The description of your node  (will appear in the header)
 * **Email**: The email of the node maintainer (Currently not used by the software)
-* **Tor Hidden Service**: Your Tor Hidden Service hostname (Used in notification email)
-* **Tor2web Public Site**: Your Tor2web Public Site (Used in notification email)
+* **Presentation**: The text shown on the main entry page
+* **Footer**: The footer shown on each page
+* **Tor Hidden Service**: Your Tor Hidden Service hostname with HTTP:// (Used in notification email)
+* **Tor2web Public Site**: Your Tor2web Public Site with HTTPS:// (Used in notification email)
+
+Please consider that currently GlobaLeaks does only allow "text" editing with no formatting or url linking. We will improve in future those editing with a dual WYSIWYG rich text editor, enabling markdown manual tweaking as per https://github.com/globaleaks/GlobaLeaks/issues/618 . 
+If you want to help us improving this functionality please consider making a donation at http://logioshermes.org/home/about-mission/support-us/ .
 
 ### STEP 5 - Configure Email Notification
 **Click on Notification Settings** . Now you should configure the email account and related server configuration parameters, that will be used by GlobaLeaks to send out notifications related to Submission to the Receivers.
@@ -62,21 +68,44 @@ Fill the following data:
 ### STEP 6 - Create new Receivers
 **Click on Receiver**. Now you should add the Receivers, that are the people handling the Submission from Whistleblowers.
 
+Each Receiver has to be associated to one or more than one Context, this can be done both from the Receiver Configuration page and from the Context Configuration page after the creation of the first context.
+
+So let's first create at least one receiver.
+
 Add the first receiver by filling the following data then click **Add** .
 * **Name**: The email account you are going to use as a username to authenticated to send email
 * **Email**: Password of the email account
 * **Password**: The password that the receiver will use
 
-Now you should add some other detail for the receiver and then click **Save**
+Now you should add some other detail for the receiver
 * **Picture**: Upload the picture of the receiver (this will be shown on Whistleblower submission interface)
 * **Description**: A brief description of the Receiver
+
+Then you should add the Receiver's PGP key by clicking **Configure PGP Key** . 
+The PGP key must be loaded with a cut&paste of the text-ascii version of PGP public key of the receiver.
+
+As a last step you may configure the extra authority of the receiver:
+* **Permit the Receiver to postpone expiration date of the Tips**
+* ** Permit the Receiver to delete Tips**
+
+Now save the receiver by clicking
+* **Save**
+
 
 ### STEP 7 - Create new Context & Submission fields
 **Click on Context Configuration** . 
 
+The Context represent the topic / category of your whistleblowing site. It maybe a representation of a vertical topic for which you specifically want to have:
+- A set of **Context Description** that will be shown to the whistleblower (such as Name, Description)
+- A set of **Submission fields** that represent the questions you want to ask to the whistleblower
+- A set of **Receivers** (that would take care of the submission for that specific topic)
+- A set of **Advanced Configurations** to customize various Security/Authorization criteria & Behaviors of UI
+
 On this step you will edit:
 * **Context**: Represent the different topic for which your GlobaLeaks node accepts Submissions
+* **Receivers**: The receivers that are part of this Context and that will receive submissions
 * **Submission fields**: Represent the web form inquiry and data you are asking to the Whistleblower
+* **Context Configuration**: Security, Authorization and UI behavior specific for that context
 
 The Context configuration procedure is as follow:
 * Type the name of your Context and then click **Add**
@@ -95,10 +124,29 @@ The submission fields can be configured to create the submission forms with the 
 * **Type:** Radio Buttons, Drop Menu (Select), Multi-Select, Checkboxes, Paragraph(s), Number, Url, Phone, Email
 
 The fields will be shown exactly in the order that's here defined.
+Still it's possible to change the order by dragging the context with the mouse and dropping to the appropriate order. It's also possible to change the order of the Contexts trough the UI with drag & drop.
 
-By default there are two Fields (that can be modified):
+It's very important to mark at least a couple of the most relevant fields as "Preview". 
+Those will be shown to the Receiver in it's Tip List interface, to provide better sorting and understanding of each Tip available into the system.
+
+By default there are two Fields (that MUST be modified):
 * Headline
 * Description
+* Description of file 
+
+Note: "Description of file" will became a dedicated field associated to each file uploaded with implementation of https://github.com/globaleaks/GlobaLeaks/issues/719 . If you want to help us improving this functionality please consider making a donation at http://logioshermes.org/home/about-mission/support-us/ .
+
+In the context advanced settings is possible to modify all of the following values and behaviours:
+* **Require at least one file to be uploaded**: It's mandatory to upload at least one file to submit a submission on this context?
+* **Select all receivers by default**: Should all receiver be selected by default for the submission on this context? (The whistleblower can always deselect them)
+* **Show small receiver cards on submission interface**: If there are many receivers and you want to improve the visualization, enable it to display receiver's cards in lines of 4.
+* **Permit Receivers to postpone expiration date of the Tips**: Can all of the receivers of this context be able to postpone the expiration of a Tip? (To avoid a Tip expire while dealing with a whistleblower for more days than the expiration time)
+* **Permit Receivers to delete Tips**: Can all of the receivers of this context be able to delete Tips?
+* **Incomplete submissions expiry time (hours)**: After how much time an incomplete submission need to be self-deleted
+* **Maximum file downloads**: How many times a file can be downloaded by receivers
+* **Submitted Tip expiry time (days)**: When the Tip will self-delete (default 2 weeks)
+* **Receipt format (regular expression)**: Which format is the receipt (default 10 digits)
+
 
 ### STEP 8 - Tweak Advanced Settings
 You may need to adjust some advanced settings depending on your needs.
@@ -108,6 +156,12 @@ Those you may be most interested in are:
 * **Data Retention Policy**: After how many days the submissions will get cleaned up and automatically deleted
 -deleted (default 15 days)
 * **Error Reporting**: Where to send software exception if the software hit an unexpected bug (default info@globaleaks.org)
+
+If you like to have one of the actors to be able to interact with the node via Tor2web:
+* **Permit Admin access via Tor2web**
+* **Permit Receivers access via Tor2web**
+* **Permit Whistleblower submissions via Tor2web**
+* **Permit access of public resources via Tor2web**
 
 Read [[Advanced Configuration]] to know how to change that settings.
 
