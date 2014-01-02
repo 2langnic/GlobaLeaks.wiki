@@ -8,10 +8,6 @@ All of there are advanced settings that can be tweaked either from the Web Admin
 
 The globaleaks init script is configurable in several parameters depending on your setup requirements.
 
-You can edit them directly in /etc/default/globaleaks , in near future we should split those info to a dedicated config file.
-
-In particular init let you customize:
-
 ### Data Settings
 Where all the globaleaks data (database, files, logs, torhs key) will be written.
 
