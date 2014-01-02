@@ -1,7 +1,6 @@
 This section show how advanced users could tweak advanced globaleaks settings by explaining:
-* settings.py file
+* advanced settings file
 * command line arguments
-* init script
 
 ## Advanced Settings
 All of there are advanced settings that can be tweaked either from the Web Administration interface either from /etc/default/globaleaks for some very specific system/network related parameters.
