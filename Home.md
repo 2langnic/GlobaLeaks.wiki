@@ -9,7 +9,7 @@ Here the you can access the [[Changelog]] detailing Feature improvements and bug
 
 We want to help organization willing to setup a Whistleblowing Initiative for good purposes, we do recommend to follow our [GlobaLeaks Fast Track Program](https://docs.google.com/document/d/1uUQXCpM-9Oc0o5ICD8jAEhSABa2tnx0XQNnmoU0E5mM/pub) to follow a workflow of work together to get your GlobaLeaks quickly up & running.
 
-GlobaLeaks it's released with [Free Affero GPL License](https://github.com/globaleaks/GlobaLeaks/blob/master/LICENSE) .
+GlobaLeaks it's released under Free [Affero GPL License](https://github.com/globaleaks/GlobaLeaks/blob/master/LICENSE) .
  
 ## Setup guide
 The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site by someone with basic Linux knowledge.
