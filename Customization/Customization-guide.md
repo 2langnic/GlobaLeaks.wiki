@@ -76,26 +76,6 @@ Add as many lines like this as the number of CSS files you have created.
 
 You are then able to customize the content and structure of certain pages by editing the following files:
 
-#### app/templates/$MY_TEMPLATE_NAME/views/about.html
-
-This will be displayed when visiting `/about`
-
-#### app/templates/$MY_TEMPLATE_NAME/views/home.html
-
-This will be displayed on the submission interface homepage.
-
-#### app/templates/$MY_TEMPLATE_NAME/views/status.html
-
-This will be displayed when a tip is being visualized (`/status/$TIP_ID`)
-
-#### app/templates/$MY_TEMPLATE_NAME/views/submission/form.html
-
-This handles how the submission form fields are visualized.
-
-#### app/templates/$MY_TEMPLATE_NAME/views/submission/main.html
-
-This handles how the submission interface looks like (this page includes the submission form page).
-
 # Build GLClient
 
 ## Automatically
