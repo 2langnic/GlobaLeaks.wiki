@@ -5,15 +5,15 @@ All this settings are available through the admin panel offered by the applicati
 
 This is the safe and suggested guide to customize GlobaLeaks.
 
-# Customiza Node Title
+# Node Title Customization
 
-# Customiza Node Description
+# Node Description Customization
 
-# Customizze CSS
+# CSS Customization
 
-# Customize Translations
+# Translations Customization
 
-# Customize Notification Templates
+# Notification Templates Customization
 
 The notification mail can be customized using the Admin web interface. In exampling, defining a notification email with:
 
