@@ -30,10 +30,10 @@ First you need to [Setup the GlobaLeaks Development Environment](https://github.
 
 GLClient build process allows you to override any setting and style of the GLClient; to override a GLCLient file you simply need to:
 
-1) create a directory for your customization (e.g., custom_glclient)
-2) recreate GLClient directory tree down to the file you want to override (e.g., custom_glclient/dir/dir/file_to_customize
-3) rebuild the glclient by executing: 'glclient-build -b /path/to/custom_glclient'
-4) the glclient will be now available in GLClient/build directory
+* create a directory for your customization (e.g., custom_glclient)
+* recreate GLClient directory tree down to the file you want to override (e.g., custom_glclient/dir/dir/file_to_customize
+* rebuild the glclient by executing: 'glclient-build -b /path/to/custom_glclient'
+* the glclient will be now available in GLClient/build directory
 
 You will then by able to preview your template by running GLBackend with:
 
