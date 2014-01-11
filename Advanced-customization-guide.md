@@ -28,49 +28,24 @@ By doing so you will be able to preview in real time your template (without havi
 
 First you need to [Setup the GlobaLeaks Development Environment](https://github.com/globaleaks/GlobaLeaks/wiki/Setting-up-development-environment) with GlobaLeaks Client running from source code.
 
-Now you will need to create a copy of the default GLClient template. This resides inside of `GLClient/app/templates/default`.
+GLClient build process allows you to override any setting and style of the GLClient; to override a GLCLient file you simply need to:
 
-```
-cp -R GLClient/app/templates/default GLClient/app/templates/$MY_TEMPLATE_NAME
-```
-
-You should then edit `GLClient/app/scripts/themes.js` and put in place of
-
-```
-      var selected_theme = 'default';
-```
-
-Place
-
-```
-      var selected_theme = '$MY_TEMPLATE_NAME';
-```
+1) create a directory for your customization (e.g., custom_glclient)
+2) recreate GLClient directory tree down to the file you want to override (e.g., custom_glclient/dir/dir/file_to_customize
+3) rebuild the glclient by executing: 'glclient-build -b /path/to/custom_glclient'
+4) the glclient will be now available in GLClient/build directory
 
 You will then by able to preview your template by running GLBackend with:
 
 ```
-./bin/globaleaks -z -k9 -d -t -n -l DEBUG
+./bin/globaleaks -z -k9 -d -t -n -l DEBUG -C /path/to/GLClient/build
 ```
 
 And then connecting to `127.0.0.1:8082`.
 
-## Client Styling
-
-All your custom themes should be placed inside of `app/templates/$MY_TEMPLATE_NAME/styles/`. You should create a new .css file there called `app/templates/$MY_TEMPLATE_NAME/styles/$MY_TEMPLATE_NAME.css`.
-
-You should then include this `.css` file in the main GLClient index by editing `app/index.html` and adding the following at the beginning of the file (after all the stylesheet includes).
-
-```
-<link rel="stylesheet" href="templates/$MY_TEMPLATE_NAME/styles/app/$MY_TEMPLATE_NAME.css"/>
-```
-
-Add as many lines like this as the number of CSS files you have created.
-
-## Client page customization
-
-You are then able to customize the content and structure of certain pages by editing the following files:
-
 # Build GLClient
+
+    glclient-build -b /path/to/custom_glclient
 
 ## Automatically
 
