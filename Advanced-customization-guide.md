@@ -9,6 +9,8 @@ For the safe way to do it please refer to the [Basic Customization Guide](https:
 
 The steps needed to accomplish the Advanced Customization Guide are the following:
 
+# Advanced customization steps
+
 1) Setup Development Environment from source code (on development server with globaleaks from source code)
 
 2) Customize the GLClient source code (on development server with globaleaks from source code) 
