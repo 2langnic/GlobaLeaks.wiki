@@ -47,6 +47,14 @@ And then connecting to `127.0.0.1:8082`.
 
     glclient-build -b /path/to/custom_glclient
 
+# Deploy GLClient
+
+    glclient-build -d /path/to/custom_glclient_build
+
+# Restore GLClient
+
+    glclient-build -r
+
 ## Automatically
 
 This is the recommended method for customizing your installation of GLCLient. You should run all the following commands on the machine where globaleaks is installed.
