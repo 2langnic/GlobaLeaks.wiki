@@ -4,13 +4,14 @@ The Advanced Customization Guide enables you to customize every aspect of the Gl
 This procedure is not immediate like modifying a single .html file because "GlobaLeaks Client" is a javascript application Optimized for use over Tor Hidden Service, through a "build process"; So it's suggested to follow this guide only to advanced GlobaLeaks users aware of the possible security risks of the procedure.
 
 This is not the best way to customize Globaleaks.
+
 For the safe way to do it please refer to the [Basic Customization Guide](https://github.com/globaleaks/GlobaLeaks/wiki/Basic-customization-guide).
 
 The steps needed to accomplish the Advanced Customization Guide are the following:
 
 # Advanced customization steps
 
-1) Setup Development Environment from source code (on development server with globaleaks from source code)
+1) Setup Development Environment
 
 2) Customize the GLClient source code (on development server with globaleaks from source code) 
 
