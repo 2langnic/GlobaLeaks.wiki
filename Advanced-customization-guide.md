@@ -1,4 +1,3 @@
-## Advanced Customization Guide
 The Advanced Customization Guide enables you to customize every aspect of the GlobaLeaks application features of the application like for example:
 * tweaking every settings;
 * adding additional text or features by raw edit of the application core.
