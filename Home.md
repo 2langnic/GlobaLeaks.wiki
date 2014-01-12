@@ -28,8 +28,7 @@ Listed in the following are the documents relevant to the GlobaLeaks security an
  * [[Operating System Security]] features that are applied by GlobaLeaks
 
 ## Software Development
-GlobaLeaks 0.2 development is split into two repositories: [GLClient](https://github.com/globaleaks/GLClient.git) and
-[GLBackend](https://github.com/globaleaks/GLBackend.git).
+GlobaLeaks 0.2 development is split into two repositories: [GLBackend](https://github.com/globaleaks/GLBackend.git) and [GLClient](https://github.com/globaleaks/GLClient.git).
 
 The first thing to look at, in order to understand the jargon used across the
 project, is the [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
