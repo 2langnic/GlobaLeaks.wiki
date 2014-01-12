@@ -45,7 +45,7 @@ And then connecting to `127.0.0.1:8082`.
 
 # Build GLClient
 
-    glclient-build -b /path/to/custom_glclient
+    glclient-build -b /path/to/custom_glclient [ -v tag ]
 
 # Deploy GLClient
 
