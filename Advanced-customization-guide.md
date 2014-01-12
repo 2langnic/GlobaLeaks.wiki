@@ -11,13 +11,17 @@ The steps needed to accomplish the Advanced Customization Guide are the followin
 
 # Advanced customization steps
 
-1) Setup Development Environment
+1) [Setup Development Environment](https://github.com/globaleaks/GlobaLeaks/wiki/Setting-up-development-environment) (on development workstation)
 
-2) Customize the GLClient source code (on development server with globaleaks from source code) 
+2) Customize the GLClient source code (on development workstation)
 
-3) Build your local GLClient (on production server with globaleaks from package)
+3) Build your local GLClient (on development workstation)
 
-Development environment should be installed on a different serve and it's needed mostly to develop the template because it run GLBackend with GLClient running from sources.
+3) Deploy the built GLClient (on production server)
+
+# Development Environment
+
+[Development environment](https://github.com/globaleaks/GlobaLeaks/wiki/Setting-up-development-environment) should be installed on a different serve and it's needed mostly to develop the template because it run GLBackend with GLClient running from sources.
 That way you can iteractively modify it and hit Refresh on the browser, without having to go through the GLClient build process.
 Then, when you are satisfied with your custom template developed, you can move to your production server and follow the "automatic build procedure" just to build it.
 
