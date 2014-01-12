@@ -21,6 +21,7 @@ On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Ma
 ## Look and Feel Customization
 
 On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Theme Customization" it's possible to customize the look and feel by uploading a custom CSS.
+
 The file uploaded permits to override all the default Globaleaks's CSS directives.
 
 On the same page it's possible to upload a custom file "Load Custom File", in order to load custom favicon.ico, robots.txt and other files like images used by the custom CSS.
@@ -30,6 +31,7 @@ On the same page it's possible to upload a custom file "Load Custom File", in or
 GlobaLeaks is currently translated in a lot of languages thanks to the [Transifex community Effort](https://www.transifex.com/projects/p/globaleaks/).
 
 Translations are added to the Globaleaks package upon a new language reach more than 50% of translated sentences; if your language is missing the best you can do is to [help translating](https://www.transifex.com/projects/p/globaleaks/) it!
+
 On age [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Translation Customization" it's possible to enable current translation languages and eventually load custom translations.
 
 ## Notification Templates Customization
