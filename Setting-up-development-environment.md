@@ -67,11 +67,11 @@ In this environment, you can't rely on these path, therefore you need to specify
     cd /data/globaleaks/
     source glenv/bin/activate
     cd /data/globaleaks/GLBackend
-    bin/globaleaks -z -d -n
+    ./bin/globaleaks -z -d -n
 
 If you want to run globaleaks over the server ethernet IP address, useful if you are running it into a VM and would like to access it, you need to add the "-a" and "-i" options as follow (assuming the IP of the VM running globaleaks is 172.16.225.238):
 
-    bin/globaleaks -z -d -n -i 172.16.225.238 -a 172.16.225.238
+    ./bin/globaleaks -z -d -n -i 172.16.225.238 -a 172.16.225.238
 
 This cause the creation of the directory /data/globaleaks/GLBackend/workingdir that contain all the data of your testing globaleaks instance (static file served, database files, logs and uploaded files)
 
