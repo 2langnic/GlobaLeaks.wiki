@@ -1,5 +1,29 @@
-## 2.30 (December 5, 2013)
+## 2.52 (January 17, 2014)
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/619
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/676
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/484
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/766
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/765
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/743
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/740
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/756
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/751
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/740
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/729
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/736
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/742
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/543
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/540
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/594
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/551
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/594
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/726
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/737
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/745
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/731
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/732
 
+## 2.30 (December 5, 2013)
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/703
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/704
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/705
