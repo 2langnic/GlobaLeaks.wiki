@@ -14,12 +14,12 @@ GlobaLeaks its released under Free [Affero GPL License](https://github.com/globa
 ## Setup guide
 The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site by someone with basic Linux knowledge.
  * [[Technical Requirements]] to setup GlobaLeaks
- * [[Installation Guide]] on how securely setup Globaleaks
+ * [[Installation Guide]] on how securely setup GlobaLeaks
  * [[Configuration Guide]] on how to configure GlobaLeaks
  * [[Customization Guide]] on how to customize GlobaLeaks's interfaces to adjust for your whistleblowing site
  * [[Troubleshooting Guide]] on how to debug GlobaLeaks if something doesn't work
- * [[Advanced Configuration]] on how to tweak deeply how globaleaks works (settings.py, commandline, init script)
- * [[Upgrade Guide]] on how to properly upgrade a globaleaks system
+ * [[Advanced Configuration]] on how to tweak deeply how GlobaLeaks works (settings.py, commandline, init script)
+ * [[Upgrade Guide]] on how to properly upgrade a GlobaLeaks system
 
 ## Security
 Listed in the following are the documents relevant to the GlobaLeaks security and anonymity protection
@@ -48,19 +48,19 @@ You can subscribe to the following mailing lists to stay in touch:
    * [Code structure](https://github.com/globaleaks/GLBackend/wiki/Code-structure): it's a list of all the python files with a brief explanation of their content.
    * [Code styling guidelines](https://github.com/globaleaks/GLBackend/wiki/Code-styling-guidelines)
 
-### GLobaleaks Client
+### GLobaLeaks Client
  * [GLClient documentation wiki](https://github.com/globaleaks/GLClient/wiki)
    * [Setting up a development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment)
    * [Code structure](https://github.com/globaleaks/GLClient/wiki/Code-structure)
    * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
 
 ### GlobaLeaks Release 
- * [[Release Procedure]] on how to prepare and release a globaleaks version
+ * [[Release Procedure]] on how to prepare and release a GlobaLeaks version
 
 ## Our Architecture
 GlobaLeaks use a set of cloud services and own linux server to manage various stuff related to our project.
 
 This section describe our own infrastructure. Please note that we do not accept leaks or submission and this infrastructure is only for the project development.
 
- * [[Cloud Services]] that keep running globaleaks stuff
- * [[Dedicated Servers]] that keep running globaleaks stuff
+ * [[Cloud Services]] that keep running GlobaLeaks stuff
+ * [[Dedicated Servers]] that keep running GlobaLeaks stuff
