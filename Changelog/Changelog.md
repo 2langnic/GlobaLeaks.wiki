@@ -13,7 +13,6 @@
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/736
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/742
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/594
-* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/594
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/726
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/737
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/745
