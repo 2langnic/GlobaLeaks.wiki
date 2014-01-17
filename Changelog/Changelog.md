@@ -1,4 +1,5 @@
 ## 2.52 (January 17, 2014)
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/722
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/619
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/676
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/484
