@@ -110,4 +110,4 @@ In case of error, please consider solving it and then reporting to https://githu
 ### Code
 Congratulations! You are now ready to contribute to the Globaleaks project or to customize your own Globaleaks Client installation.
 
-If you've some issue, please check the [Troubleshooting Guide(https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide)
+If you've some issue, please check the [Troubleshooting Guide](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide)
