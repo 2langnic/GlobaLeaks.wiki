@@ -93,6 +93,20 @@ TORTRANSPORT=9040
 TORDNSPORT=5353
 ```
 
+## Tor and Internet exposition 
+Parameter usable to specify the Tor Hidden Service (enabled by default)
+
+```
+# TOR_DIR
+#   this contain the Tor hidden service directory
+TOR_DIR=/var/globaleaks/torhs/
+```
+
+This parameter specify where the Tor hidden service hostname is fetch. The hidden service address is refreshed every time this address change (and update the database value, used in notification URLs). 
+If the public website (commonly the tor2web version of the HS) is not configured, is generated a Tor2Web URL using the proxy services of **onion.to**
+
+If the public website is already configured, is never replaced. Therefore a dedicated public site can be configured without being replaced.
+
 ## Command Line Options
 
 GlobaLeaks can be started with many different settings, several useful for debugging while others useful to override particular way of using it.
@@ -132,6 +146,16 @@ Below all the Command Line Options to start globaleaks
 
       -d                          enable Tor Socks for notifications
       --disable-tor-socks
+
+      -D TOR_DIR, --tor-dir=TOR_DIR
+                                  tor directory, acquire hidden service and set onion.to
+                                  proxy [default: None]
+
+      -H HIDDEN_SERVICE, --hidden-service=HIDDEN_SERVICE
+                                  hidden service (http:// needed) [default: None]
+
+      -T PUBLIC_WEBSITE, --tor2web=PUBLIC_WEBSITE
+                                  public website url (https:// needed) [default: None]
 
       -u USER                     set the user to run as
       --user=USER
