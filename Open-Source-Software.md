@@ -1,4 +1,4 @@
-GlobaLeaks its released under Free [Affero GPL License]
+GlobaLeaks is released under Free [Affero GPL License](https://github.com/globaleaks/GlobaLeaks/blob/master/LICENSE).
 
 GlobaLeaks makes use of a plethora of selected Open Source Software.
 
