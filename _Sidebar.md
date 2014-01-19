@@ -5,6 +5,7 @@
   * [[Setup Guide]]
   * [[Security]]
   * [[Software Development]]
+  * [[Our Architecture]]
 
 **Security**
   * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub)
