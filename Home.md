@@ -21,7 +21,7 @@ The following sections represent GlobaLeaks documentation:
 * [Setup Guide](#setup_guide) section provides setup guidelines
 * [Software Security](#software_security) section provides description of Globaleaks security features
 * [Software Development](#software_development) section documents Globaleaks Software development
-* [Our Infrastructure](#our_infrastructure)
+* [Our Infrastructure](#our_infrastructure) section describes our own development architecture
 
 <a name="setup_guide"/>
 ## Setup Guide
