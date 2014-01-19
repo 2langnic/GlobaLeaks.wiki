@@ -1,3 +1,5 @@
+GlobaLeaks its released under Free [Affero GPL License]
+
 GlobaLeaks makes use of a plethora of selected Open Source Software.
 
 This section lists the various software used.
