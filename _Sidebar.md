@@ -1,4 +1,4 @@
-**GlobaLeaks starting documentation**
+**GlobaLeaks Documentation**
 
   * [[Glossary]]
   * [[Architecture]]
