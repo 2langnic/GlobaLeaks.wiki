@@ -10,7 +10,7 @@ We keep out project issue tracking (bug, features, etc) on Github at [https://gi
 
 ### Documentation
 
-We keep out setup and development documentation on Wiki of Github at [https://github.com/globaleaks/globaleaks/wiki](https://github.com/globaleaks/globaleaks/wiki)
+We keep out setup and development documentation on Wiki of Github at [https://github.com/globaleaks/globaleaks/wiki](https://github.com/globaleaks/globaleaks/wiki).
 
 ### Continuous Integration
 
