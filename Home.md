@@ -1,4 +1,4 @@
-# GlobaLeaks Documentation
+# GlobaLeaks
 GlobaLeaks is a project aimed at creating a secure and anonymous Whistleblowing platform.
 
 You can read our [Guidelines for Whistleblowing Initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) for GlobaLeaks adopters as a non technical user to plan and organize your whistleblowing initiative.
@@ -12,6 +12,9 @@ We want to help organization willing to setup a Whistleblowing Initiative for go
 GlobaLeaks is an Open Source software released under Free [Affero GPL License](https://github.com/globaleaks/GlobaLeaks/blob/master/LICENSE).
 
 GlobaLeaks makes use of a plethora of selected Open Source Software. For the list of software used in GlobaLeaks refer to [[Open Source Software]].
+
+# GlobaLeaks Documentation
+
 
 ## Our Architecture
 In GlobaLeaks we make use of a set of Cloud Services and of an own Linux Server to manage various stuff related to the project.
