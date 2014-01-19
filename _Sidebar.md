@@ -3,7 +3,7 @@
   * [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary)
   * [Architecture](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture)
 
-**[Globaleaks Setup Guide]**
+**[[Globaleaks Setup Guide]]**
 
   * [Installation](https://github.com/globaleaks/GlobaLeaks/wiki/Installation-guide)
   * [Configuration](https://github.com/globaleaks/GlobaLeaks/wiki/Configuration-guide)
