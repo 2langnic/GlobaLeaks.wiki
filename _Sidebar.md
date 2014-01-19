@@ -1,11 +1,10 @@
 **GlobaLeaks starting documentation**
 
-  * [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary)
-  * [Architecture](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture)
-
-**[[Setup Guide]]**
-
-**[[Security]]**
+  * [[Glossary]]
+  * [[Architecture]]
+  * [[[Setup Guide]]
+  * [[Security]]
+  * [[Software Development]]
 
 **Security**
   * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub)
