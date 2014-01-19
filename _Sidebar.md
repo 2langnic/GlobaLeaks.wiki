@@ -2,7 +2,7 @@
 
   * [[Glossary]]
   * [[Architecture]]
-  * [[[Setup Guide]]
+  * [[Setup Guide]]
   * [[Security]]
   * [[Software Development]]
 
