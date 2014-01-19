@@ -12,7 +12,7 @@ We want to help organization willing to setup a Whistleblowing Initiative for go
 ### Open Source Software
 GlobaLeaks is released under Free [Affero GPL License](https://github.com/globaleaks/GlobaLeaks/blob/master/LICENSE).
 
-GlobaLeaks makes use of a plethora of selected OpenSource Software. For the list of software used in GlobaLeaks refer to [[Open Source Software]].
+GlobaLeaks makes use of a plethora of selected Open Source Software. For the list of software used in GlobaLeaks refer to [[Open Source Software]].
 
 ## Setup guide
 The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site by someone with basic Linux knowledge.
