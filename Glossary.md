@@ -2,8 +2,6 @@ This is a list of jargon that is used inside of the GlobaLeaks software. Here we
 
 # GlobaLeaks Glossary
 
-This text is related with GlobaLeaks release 0.2.0.0, May 2013
-
 ### GlobaLeaks
 Our project, a FLOSS, security focused and flexible whistleblowing platform.
 
