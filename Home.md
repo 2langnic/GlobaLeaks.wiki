@@ -58,10 +58,10 @@ You can subscribe to the following mailing lists to stay in touch:
  * [[Release Procedure]] on how to prepare and release a GlobaLeaks version
 
 ### Open Source
- * [[Open Source Software]] that keep running GlobaLeaks stuff
+GlobaLeaks makes use of a plethora of selected OpenSource Software. For the list of software used in GlobaLeaks refer to [[Open Source Software]]  
 
 ## Our Architecture
-GlobaLeaks use a set of cloud services and own linux server to manage various stuff related to our project.
+In GlobaLeaks we make use of a set of Cloud Services and of an own Linux Server to manage various stuff related to the project.
 
 This section describe our own infrastructure. Please note that we do not accept leaks or submission and this infrastructure is only for the project development.
 
