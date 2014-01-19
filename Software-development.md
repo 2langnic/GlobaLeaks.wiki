@@ -14,8 +14,8 @@ You can subscribe to the following mailing lists to stay in touch:
 
 ### GLobaLeaks Backend
  * [GLBackend documentation wiki](https://github.com/globaleaks/GLBackend/wiki)
-   * [Setting up a development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment), may help a developer in setup GlobaLeaks to perform test, patch and so on.
-   * [Code structure](https://github.com/globaleaks/GLBackend/wiki/Code-structure): it's a list of all the python files with a brief explanation of their content.
+   * [Setting up a development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
+   * [Code structure](https://github.com/globaleaks/GLBackend/wiki/Code-structure)
    * [Code styling guidelines](https://github.com/globaleaks/GLBackend/wiki/Code-styling-guidelines)
 
 ### GLobaLeaks Client
