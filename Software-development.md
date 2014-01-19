@@ -1,4 +1,3 @@
-## Software Development
 GlobaLeaks development is split into two repositories: [GLBackend](https://github.com/globaleaks/GLBackend.git) and [GLClient](https://github.com/globaleaks/GLClient.git).
 
 The first thing to look at, in order to understand the jargon used across the
