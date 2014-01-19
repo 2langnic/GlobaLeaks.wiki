@@ -1,4 +1,6 @@
 ## 2.52 (Not Jet Released)
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/395
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/722
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/722
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/619
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/676
@@ -26,6 +28,7 @@
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/730
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/729
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/716
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/769
 
 ## 2.30 (December 5, 2013)
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/703
