@@ -16,7 +16,7 @@ GlobaLeaks makes use of a plethora of selected Open Source Software. For the lis
 # GlobaLeaks Documentation
 The following sections represent GlobaLeaks documentation:
 
-* [Glossary](https://docs.google.com/a/evilaliv3.org/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) section describes GlobaLeaks jarong
+* [Glossary](https://docs.google.com/a/evilaliv3.org/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) section describes GlobaLeaks jargon
 * [Architecture](https://docs.google.com/a/evilaliv3.org/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub) section defines GlobaLeaks security architecture
 * [Setup Guide](#setup_guide) section provides setup guidelines
 * [Software Security](#software_security) section provides description of Globaleaks security features
