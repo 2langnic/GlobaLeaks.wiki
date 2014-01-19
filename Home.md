@@ -23,6 +23,7 @@ The following sections represent GlobaLeaks documentation:
 * [[Software Development]] section documents Globaleaks Software development
 * [[Our Architecture]] section describes our own development architecture
 
+<a name="setup_guide"/>
 ## Setup Guide
 The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site by someone with basic Linux knowledge.
  * [[Technical Requirements]] to setup GlobaLeaks
@@ -33,6 +34,7 @@ The following documents are the technical and operational corpus for setting up 
  * [[Advanced Configuration]] on how to tweak deeply how GlobaLeaks works (settings.py, commandline, init script)
  * [[Upgrade Guide]] on how to properly upgrade a GlobaLeaks system
 
+<a name="software_development"/>
 ## Software Development
 GlobaLeaks development is split into two repositories: [GLBackend](https://github.com/globaleaks/GLBackend.git) and [GLClient](https://github.com/globaleaks/GLClient.git).
 
@@ -63,6 +65,7 @@ You can subscribe to the following mailing lists to stay in touch:
 ### GlobaLeaks Release 
  * [[Release Procedure]] on how to prepare and release a GlobaLeaks version.
 
+<a name="our_infrastructure"/>
 ## Our Infrastracture
 
 In GlobaLeaks we make use of a set of Cloud Services and of an own Linux Server to manage various stuff related to the project.
