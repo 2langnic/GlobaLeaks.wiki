@@ -34,4 +34,4 @@ To chat we are on IRC at irc://irc.oftc.net on #globaleaks channel
 
 ### Mailing List
 
-For mailing list we use Mailman with GlobaLeaks-Talk at [http://lists.globaleaks.org/listinfo/globaleaks-talk ](http://lists.globaleaks.org/listinfo/globaleaks-talk ).
+For mailing list we use Mailman with GlobaLeaks-Talk at [http://lists.globaleaks.org/listinfo/globaleaks-talk ](http://lists.globaleaks.org/listinfo/globaleaks-talk).
