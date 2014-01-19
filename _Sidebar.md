@@ -1,8 +1,8 @@
 **GlobaLeaks Documentation**
 
-  * [[Glossary]]
-  * [[Architecture]]
-  * [[Setup Guide]]
-  * [[Security]]
-  * [[Software Development]]
-  * [[Our Architecture]]
+* [Glossary](https://docs.google.com/a/evilaliv3.org/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub)
+* [Architecture](https://docs.google.com/a/evilaliv3.org/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub)
+* [Setup Guide](#setup_guide)
+* [Software Security](#software_security)
+* [Software Development](#software_development)
+* [Our Infrastructure](#our_infrastructure)
