@@ -57,6 +57,9 @@ You can subscribe to the following mailing lists to stay in touch:
 ### GlobaLeaks Release 
  * [[Release Procedure]] on how to prepare and release a GlobaLeaks version
 
+### Open Source
+ * [[Open Source Software]] that keep running GlobaLeaks stuff
+
 ## Our Architecture
 GlobaLeaks use a set of cloud services and own linux server to manage various stuff related to our project.
 
