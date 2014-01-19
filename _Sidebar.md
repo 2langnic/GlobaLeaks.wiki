@@ -5,12 +5,7 @@
 
 **[[Globaleaks Setup Guide]]**
 
-  * [Installation](https://github.com/globaleaks/GlobaLeaks/wiki/Installation-guide)
-  * [Configuration](https://github.com/globaleaks/GlobaLeaks/wiki/Configuration-guide)
-  * [Customization](https://github.com/globaleaks/GlobaLeaks/wiki/Customization-guide)
-  * [Troubleshooting](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide)
-  * [Advanced Configuration](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration)
-  * [Multiple Instances](https://github.com/globaleaks/GlobaLeaks/wiki/Multiple-instances)
+**[[Globaleaks Security]]
 
 **Security**
   * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub)
