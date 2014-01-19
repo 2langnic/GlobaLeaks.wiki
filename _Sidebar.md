@@ -5,7 +5,7 @@
 
 **[[Globaleaks Setup Guide]]**
 
-**[[Security]]
+**[[Security]]**
 
 **Security**
   * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub)
