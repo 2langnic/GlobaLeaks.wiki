@@ -14,16 +14,6 @@ GlobaLeaks is released under Free [Affero GPL License](https://github.com/global
 
 GlobaLeaks makes use of a plethora of selected Open Source Software. For the list of software used in GlobaLeaks refer to [[Open Source Software]].
 
-## Setup guide
-The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site by someone with basic Linux knowledge.
- * [[Technical Requirements]] to setup GlobaLeaks
- * [[Installation Guide]] on how securely setup GlobaLeaks
- * [[Configuration Guide]] on how to configure GlobaLeaks
- * [[Customization Guide]] on how to customize GlobaLeaks's interfaces to adjust for your whistleblowing site
- * [[Troubleshooting Guide]] on how to debug GlobaLeaks if something doesn't work
- * [[Advanced Configuration]] on how to tweak deeply how GlobaLeaks works (settings.py, commandline, init script)
- * [[Upgrade Guide]] on how to properly upgrade a GlobaLeaks system
-
 ## Security
 Listed in the following are the documents relevant to the GlobaLeaks security and anonymity protection
  * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) of GlobaLeaks with overall security consideration
