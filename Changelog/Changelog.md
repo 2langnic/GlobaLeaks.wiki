@@ -1,4 +1,4 @@
-## 2.52 (Not Jet Released)
+## 2.52 (Not Yet Released)
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/395
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/722
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/722
