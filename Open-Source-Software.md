@@ -16,9 +16,9 @@ This section lists the various software used.
 ## Software used to develop GlobaLeaks
 ### Software used to develop GLBackend
 
-* [Pycharm](http://www.jetbrains.com/pycharm/), a powerful IDE by [Jetbrains](http://www.jetbrains.com/) with complete set of tools for productive coding with Python. Professional Edition License donate by [Jetbrains](http://www.jetbrains.com/).
+* [Pycharm](http://www.jetbrains.com/pycharm/), a powerful IDE with complete set of tools for productive coding with Python. Professional Edition License donate by [Jetbrains](http://www.jetbrains.com/).
 ### Software used to develop GLClient
 
-* [Webstorm](http://www.jetbrains.com/webstorm/), a powerful IDE by [Jetbrains](http://www.jetbrains.com/) with complete set of tools for productive coding for Web Developers. Professional Edition License donate by [Jetbrains](http://www.jetbrains.com/).
+* [Webstorm](http://www.jetbrains.com/webstorm/), a powerful IDE with complete set of tools for productive coding for Web Developers. Professional Edition License donate by [Jetbrains](http://www.jetbrains.com/).
 * [Grunt](http://gruntjs.com/), a JavaScript Task Runner
 * [Bower](http://bower.io/), A package manager for the web
