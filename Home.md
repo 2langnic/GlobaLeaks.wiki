@@ -16,9 +16,9 @@ GlobaLeaks makes use of a plethora of selected Open Source Software. For the lis
 # GlobaLeaks Documentation
 The following sections represent GlobaLeaks documentation:
 
-* [[Glossary]] section decribes GlobaLeaks jarong
+* [[Glossary]] section describes GlobaLeaks jarong
 * [[Architecture]] section defines GlobaLeaks security architecture
 * [[Setup Guide]] section provides setup guidelines
-* [[Security]] section provides descriptin of Globaleaks security features
+* [[Security]] section provides description of Globaleaks security features
 * [[Software Development]] section documents Globaleaks Software development
-* [[Our Architecture]] section describe our own development architecture
+* [[Our Architecture]] section describes our own development architecture
