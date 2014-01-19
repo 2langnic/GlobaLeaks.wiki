@@ -25,7 +25,7 @@ The following sections represent GlobaLeaks documentation:
 
 <a name="setup_guide"/>
 ## Setup Guide
-The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site by someone with basic Linux knowledge.
+The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site by someone with basic Linux knowledge:
  * [[Technical Requirements]] to setup GlobaLeaks
  * [[Installation Guide]] on how securely setup GlobaLeaks
  * [[Configuration Guide]] on how to configure GlobaLeaks
