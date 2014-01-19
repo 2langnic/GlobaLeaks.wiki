@@ -58,7 +58,7 @@ You can subscribe to the following mailing lists to stay in touch:
    * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
 
 ### GlobaLeaks Release 
- * [[Release Procedure]] on how to prepare and release a GlobaLeaks version
+ * [[Release Procedure]] on how to prepare and release a GlobaLeaks version.
 
 ## Our Architecture
 In GlobaLeaks we make use of a set of Cloud Services and of an own Linux Server to manage various stuff related to the project.
