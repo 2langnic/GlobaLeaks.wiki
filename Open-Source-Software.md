@@ -21,3 +21,4 @@ This section lists the various software used.
 
 * [Webstorm](http://www.jetbrains.com/webstorm/), a powerful IDE by [Jetbrains](http://www.jetbrains.com/) with complete set of tools for productive coding for Web Developers. Professional Edition License donate by [Jetbrains](http://www.jetbrains.com/).
 * [Grunt](http://gruntjs.com/), a JavaScript Task Runner
+* [Bower](http://bower.io/), A package manager for the web
