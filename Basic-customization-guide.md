@@ -24,7 +24,9 @@ On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Th
 
 The file uploaded permits to override all the default Globaleaks's CSS directives.
 
-On the same page it's possible to upload a custom file "Load Custom File", in order to load custom  files  (e.g., a custom favicon.ico, a robots.txt or a background.png)
+On the same page it's possible to upload a custom file "Load Custom File", in order to load custom  files  (e.g., a custom favicon.ico, a robots.txt or a background.png).
+
+Uploaded files will be accessible in the /static path (e.g., static/file.ext).
 
 ### Background Customization Example
 This CSS example shows how to customize the Background of the application.
