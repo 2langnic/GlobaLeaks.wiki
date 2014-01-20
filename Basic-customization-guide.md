@@ -61,25 +61,32 @@ For example, by defining a notification email with:
 
 the receiver would get an email with %ReceiverName% substituted with its configured name, and %ContextName% with the name of the appropriate context.
 
-The keyword can be freely used inside of the template and also multiple times. 
+The notification event are four (New Tip, new Comment, new Message or new File uploaded) + .zip file download, and each different event has available some different keywords. If a notification, Tip, Comment, Message or File, is sent as encrypted, new keyword can be used inside of the template.
 
-The notification event are three (New Tip, new Comment, or new File uploaded), and each different  event has available some different keywords as exposed in the following:
+**The keyword available in encrypted template are shall contain sensitive data**
 
-### Shared keyword available to all events
+To use a keyword, just write them with the percentage signs.
 
-  * %EventTime%
-  * %NodeName%
-  * %HiddenService%
-  * %PublicSite%
-  * %ReceiverName%
-  * %ReceiverUsername%
-  * %ContextName%
-  * %TipFields%
+### Shared keyword available to all notification
 
-### new Tip event
+Notification: Encrypted or Plaintext mail about a new Tip, File, Message, Comment.
 
-  * %TipTorURL%
-  * %TipT2WURL%
+  * %EventTime%: Pretty timedate based with english Month name (no localization available)
+  * %NodeName%: The name of your node
+  * %HiddenService%: The URL of the hidden service configured
+  * %PublicSite%: The URL of the URL that can be reach from outside
+  * %ReceiverName%: The name of the Receiver
+  * %ContextName%: The name of the context related (every Tip is always under one and only one context)
+
+### Tip event
+
+  * %TipTorURL%: URL of the hidden service + the Tip ID, usable by the receiver (prior authentication) to access the tip.
+  * %TipT2WURL%: This URL use the Public Website (default a tor2web extenal website) usable to reach the Tip. This is actually available only if the Node is configured in order to permit Receivers access via Tor2Web (default is deny, check in admin advanced settings -> tor2web accessibility)
+  * %TipNum%: an "unique" number of three digit assigned to every Tip. Every Receiver has a different %TipNum% for evert Tip. Shall be used to be put in the mail subject, in order to follow easily the 
+
+### Encrypted Tip Event
+
+  * %TipFields%: The dump of the submission fields! This is sensitive, check the security consideration here: https://docs.google.com/a/apps.globaleaks.org/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/edit#heading=h.la9gjvhg62sq 
 
 ### new Comment event
 
