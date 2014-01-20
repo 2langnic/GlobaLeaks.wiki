@@ -29,15 +29,17 @@ On the same page it's possible to upload a custom file "Load Custom File", in or
 ### Background Customization Example
 This CSS example shows how to customize the Background of the application.
 Upload a background image through the "Load Custom File button"; let's suppose 'background.png'.
+
 Let's create a file styles.css as follow:
-   body
-   {
-      background-image:url('/static/background.jpg');
-      background-color: #EBEBEB;
-      background-repeat: repeat;
-      background-position: top center;
-      background-attachment: fixed;
-   }   
+
+    body
+    {
+       background-image:url('/static/background.jpg');
+       background-color: #EBEBEB;
+       background-repeat: repeat;
+       background-position: top center;
+       background-attachment: fixed;
+    }   
 
 ## Translations Customization
 
