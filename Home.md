@@ -13,9 +13,11 @@ GlobaLeaks is an Open Source software released under Free [Affero GPL License](h
 
 GlobaLeaks makes use of a plethora of selected Open Source Software. For the list of software used in GlobaLeaks refer to [[Open Source Software]].
 
+<a name="globaleaks_documentation"/>
 # GlobaLeaks Documentation
 The following sections represent GlobaLeaks documentation:
 
+<a name="setup_guide"/>
 * [Glossary](https://docs.google.com/a/evilaliv3.org/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) section describes GlobaLeaks jargon
 * [Architecture](https://docs.google.com/a/evilaliv3.org/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub) section defines GlobaLeaks security architecture
 * [Setup Guide](#setup_guide) section provides setup guidelines
