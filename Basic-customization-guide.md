@@ -88,12 +88,44 @@ Notification: Encrypted or Plaintext mail about a new Tip, File, Message, Commen
 
   * %TipFields%: The dump of the submission fields! This is sensitive, check the security consideration here: https://docs.google.com/a/apps.globaleaks.org/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/edit#heading=h.la9gjvhg62sq 
 
-### new Comment event
+### Comment event
 
-  * %CommentSource%: shall be "Whistleblower" or "Receiver"
+  * %CommentSource%: is "Whistleblower" or "Receiver", just is useful to specify which is the source of the comment.
+  * + all the Tip event keywords
 
-### new File event 
+### Encrypted Comment Event
 
-  * %FileName%
-  * %FileType%: from the content type
-  * %FileSize%: expressed in byte
+  * %CommentContent%: This contain the entire *comments content*, can be sensitive, can became from either whistleblower and receiver.
+
+### File event 
+
+  * %FileName%: The name of the file
+  * %FileType%: the content type of the file
+  * %FileSize%: The size expressed in bytes
+  * + all the Tip event keywords
+
+### Encrypted File event
+
+  * (Not yet implemented, %FileDescription%, would contain the description of the file provided by the WB)
+
+### Message event
+
+  * %MessageSource%: is a fixed string, at the moment. just 'whistleblower' can be, because Message are direct between one Receiver and the WB, and only Receiver can get Notification,
+  * + all the Tip event keywords
+
+### Encrypted Message event
+
+  * %MessageContent%:  This contain the entire *messages content*, can be sensitive, became directly from the whistleblower.
+
+## Non notification template
+
+When a receiver download the full collection of the available file (in .zip format) a file named DESCRIPTION.txt is append to the archive.
+
+This file can be customized in content and has its own set of Keyword (beside the Shared Keywork above)
+
+### Collection Description
+
+  * %FileList%: list of the file download
+  * %FilesNumber%: number of the files
+  * %TotalSize%: total size of the files
+
