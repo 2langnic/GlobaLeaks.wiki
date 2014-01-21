@@ -12,8 +12,8 @@ Where all the globaleaks data (database, files, logs, Tor HS key) will be writte
 WORKING_DIR=/var/globaleaks/
 ```
 
-### Systems Settings
-Many systems settings related to the environment and technical parameters with which globaleaks is run.
+### System Settings
+Many system settings related to the environment and technical parameters with which globaleaks is run.
 
 ```
 # USER = [user_name]
