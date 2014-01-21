@@ -1,11 +1,8 @@
 This section show how advanced users could tweak advanced globaleaks settings by explaining:
-* command line arguments
+* Init Script Settings
+* Command Line Arguments
 
-## Advanced Settings
-All of there are advanced settings that can be tweaked either from the Web Administration interface either from /etc/default/globaleaks for some very specific system/network related parameters.
-
-The globaleaks init script is configurable in several parameters depending on your setup requirements.
-
+## Init Script Settings
 ### Data Settings
 Where all the globaleaks data (database, files, logs, Tor HS key) will be written.
 
@@ -106,7 +103,7 @@ If the public website (commonly the tor2web version of the HS) is not configured
 
 If the public website is already configured, is never replaced. Therefore a dedicated public site can be configured without being replaced.
 
-## Command Line Options
+## Command Line Arguments
 
 GlobaLeaks can be started with many different settings, several useful for debugging while others useful to override particular way of using it.
 
