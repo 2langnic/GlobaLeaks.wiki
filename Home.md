@@ -18,10 +18,10 @@ The following sections represent GlobaLeaks documentation:
 
 * [Glossary](https://docs.google.com/a/evilaliv3.org/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) section describes GlobaLeaks jargon
 * [Architecture](https://docs.google.com/a/evilaliv3.org/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub) section defines GlobaLeaks security architecture
-* [Setup Guide](#setup_guide) section provides setup guidelines
-* [Software Security](#software_security) section provides description of Globaleaks security features
-* [Software Development](#software_development) section documents Globaleaks Software development
-* [Our Infrastructure](#our_infrastructure) section describes our own development architecture
+* [Setup Guide](https://github.com/globaleaks/GlobaLeaks/wiki#setup_guide) section provides setup guidelines
+* [Software Security](https://github.com/globaleaks/GlobaLeaks/wiki#software-security) section provides description of Globaleaks security features
+* [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#software-development) section documents Globaleaks Software development
+* [Our Infrastructure](https://github.com/globaleaks/GlobaLeaks/wiki#our-infrastructure) section describes our own development architecture
 
 ## Setup Guide
 The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site by someone with basic Linux knowledge:
