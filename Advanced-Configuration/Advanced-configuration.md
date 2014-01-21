@@ -185,15 +185,19 @@ Below all the Command Line Options to start GlobaLeaks
       -v                              show the version of the software
       --version
 
-### Default Settings
+### Default Settings-j
 
 | Commandline   | Default  | Note
-| ------------- |:-------------:| -------------:| 
+| ------------- |:-------------:| -------------:|
+| --nodaemon   | False | To avoid globaleaks going in background |
 | --working-path | TODO:      |  Data directory where globaleaks will write db, files and logs |
 | --port | 8082      |   Port where globaleaks should listen |
 | --loglevel | NONE      |  Log Level NONE, CRITICAL, ERROR, INFO, DEBUG |
+| --storm      | False      |  Enable database debug |
 | --http-log | -1 (disabled)     |  Enable dump of HTTP I/O |
-| --accept-host | 127.0.0.1,localhost      |  Web Virtualhost to which GlobaLeaks answer ||
+| --ip | 127.0.0.1 | IP to which GlobaLeaks answers |
+| --port | 8082 | PORT to which GlobaLeaks answers |
+| --accept-host | 127.0.0.1,localhost      |  Web Virtualhost to which GlobaLeaks answers ||
 | --socks-host | 127.0.0.1      |  Socks Server hostname for Tor Anonymity ||
 | --socks-port | 9050      |  Socks Server port for Tor Anonymity ||
 | --disable-tor-socks | N/A      |  Disable use of Tor for Anonymity |
@@ -201,8 +205,6 @@ Below all the Command Line Options to start GlobaLeaks
 | --group | if not specified runs as current user      |  Run globaleaks as this specific group |
 | --start-clean | N/A      | Cleanup globalaeks installation |
 | --kill | if not specified sends 0 signal      | Kill running globaleaks |
-| --nodaemon   | False | To avoid globaleaks going in background |
-| --storm      | False      |  TODO: What does it do |
 
 ## Cover traffic widget
 
