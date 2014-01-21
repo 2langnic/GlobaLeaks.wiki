@@ -123,13 +123,13 @@ Below all the Command Line Options to start GlobaLeaks
       -s,                             enable storm debugging    
       --storm
 
-      -j HTTP_LOG,                     enable HTTP I/O logging
-      --http-log=HTTP_LOG             (-1=disabled, 0=unlimited)
+      -j HTTP_LOG,                    enable HTTP I/O logging
+      --http-log=HTTP_LOG
 
       -i IP                           IP address(s) used for listening                     
       --ip=IP
 
-      -p PORT                         set TCP port used for listening
+      -p PORT                         TCP port used for listening
       --port=PORT
 
       -a HOST_LIST                    set the list comma separated of hostname acceptable
