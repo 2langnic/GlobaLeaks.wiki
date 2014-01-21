@@ -151,12 +151,12 @@ Below all the Command Line Options to start GlobaLeaks
       --disable-tor-socks
 
       -D TOR_DIR                      Tor directory, acquire hidden service and set onion.to
-      --tor-dir=TOR_DIR               proxy [default: None]
+      --tor-dir=TOR_DIR               proxy
 
-      -H HIDDEN_SERVICE               hidden service (http:// needed) [default: None]
+      -H HIDDEN_SERVICE               hidden service (http:// needed)
       --hidden-service=HIDDEN_SERVICE
 
-      -T PUBLIC_WEBSITE               public website url (https:// needed) [default: None]
+      -T PUBLIC_WEBSITE               public website url (https:// needed)
       --tor2web=PUBLIC_WEBSITE
 
 
@@ -172,7 +172,7 @@ Below all the Command Line Options to start GlobaLeaks
       -c                              start a clean globaleks install
       --start-clean
 
-      -k KILL                         send specified signal to the current twisted.pid process (if exists)
+      -k KILL                         send specified signal to the running globaleaks process (if exists)
       --kill=KILL
 
       -C GLC_PATH                     specify GLClient path
@@ -198,7 +198,7 @@ Below all the Command Line Options to start GlobaLeaks
 | --socks-host | 127.0.0.1 | Socks Server hostname for Tor Anonymity |
 | --socks-port | 9050 | Socks Server port for Tor Anonymity |
 | --disable-tor-socks | N/A | Disable use of Tor for Anonymity |
-| --tor-dir | /var/globaleaks/torhs | Set tor directory from wich acquire hidden service and set onion.to                         proxy |
+| --tor-dir | /var/globaleaks/torhs | Set tor directory from which acquire hidden service and set onion.to                         proxy |
 | --hidden-service | None | Specify Hidden Service to use |
 | --public-service | None | Specify Tor2web URL to use |
 | --working-path | /var/globaleaks | Data directory where globaleaks will write db, files and logs |
