@@ -197,7 +197,7 @@ Below all the Command Line Options to start GlobaLeaks
 | --accept-host | 127.0.0.1,localhost | Web Virtualhost to which GlobaLeaks answers |
 | --socks-host | 127.0.0.1 | Socks Server hostname for Tor Anonymity |
 | --socks-port | 9050 | Socks Server port for Tor Anonymity |
-| --disable-tor-socks | N/A | Disable use of Tor for Anonymity |
+| --disable-tor-socks | None | Disable use of Tor for Anonymity |
 | --tor-dir | /var/globaleaks/torhs | Set tor directory from which acquire hidden service and set onion.to                         proxy |
 | --hidden-service | None | Specify Hidden Service to use |
 | --public-service | None | Specify Tor2web URL to use |
