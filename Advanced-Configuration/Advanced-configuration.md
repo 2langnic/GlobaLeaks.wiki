@@ -112,7 +112,7 @@ If the public website is already configured, is never replaced. Therefore a dedi
 GlobaLeaks can be started with many different settings, several useful for debugging while others useful to override particular way of using it.
 
 ### Options
-Below all the Command Line Options to start globaleaks
+Below all the Command Line Options to start GlobaLeaks
 
     Options:
       -h                          show this help message and exit
@@ -121,17 +121,20 @@ Below all the Command Line Options to start globaleaks
       -n                          don't daemonize
       --nodaemon
 
-      -s,                         enable storm debugging    
-      --storm
-
-      -p PORT                     set TCP port used for listening
-      --port=PORT
-
       -l LOGLEVEL,                set log level
       --loglevel=LOGLEVEL
 
-      -i IO                       enable JSON I/O logging and limits number of
-      --io=IO                     logged Requests/Responses (-1=disabled, 0=unlimited)
+      -s,                         enable storm debugging    
+      --storm
+
+      -j HTTP_LOG                 enable HTTP I/O logging
+      --http-log=HTTP_LOG         (-1=disabled, 0=unlimited)
+
+      -i IP                       IP address(s) used for listening                     
+      --ip=IP
+
+      -p PORT                     set TCP port used for listening
+      --port=PORT
 
       -a HOST_LIST                set the list comma separated of hostname acceptable
       --accept-host=HOST_LIST     by thehe HTTP server. If some hosts
@@ -151,11 +154,13 @@ Below all the Command Line Options to start globaleaks
                                   tor directory, acquire hidden service and set onion.to
                                   proxy [default: None]
 
-      -H HIDDEN_SERVICE, --hidden-service=HIDDEN_SERVICE
-                                  hidden service (http:// needed) [default: None]
+      -H HIDDEN_SERVICE           hidden service (http:// needed) [default: None]
+      --hidden-service=HIDDEN_SERVICE
 
-      -T PUBLIC_WEBSITE, --tor2web=PUBLIC_WEBSITE
-                                  public website url (https:// needed) [default: None]
+
+      -T PUBLIC_WEBSITE           public website url (https:// needed) [default: None]
+      --tor2web=PUBLIC_WEBSITE
+
 
       -u USER                     set the user to run as
       --user=USER
@@ -172,6 +177,9 @@ Below all the Command Line Options to start globaleaks
       -k KILL                     send specified signal to the current twisted.pid process (if exists)
       --kill=KILL
 
+      -C GLC_PATH                 specify GLClient path
+      --glcpath=GLC_PATH
+
       -v                          show the version of the software
       --version
 
@@ -182,7 +190,7 @@ Below all the Command Line Options to start globaleaks
 | --working-path | TODO:      |  Data directory where globaleaks will write db, files and logs |
 | --port | 8082      |   Port where globaleaks should listen |
 | --loglevel | NONE      |  Log Level NONE, CRITICAL, ERROR, INFO, DEBUG |
-| --jsondump | -1 (disabled)     |  Enable dump of JSON I/O |
+| --http-log | -1 (disabled)     |  Enable dump of HTTP I/O |
 | --accept-host | 127.0.0.1,localhost      |  Web Virtualhost to which GlobaLeaks answer ||
 | --socks-host | 127.0.0.1      |  Socks Server hostname for Tor Anonymity ||
 | --socks-port | 9050      |  Socks Server port for Tor Anonymity ||
