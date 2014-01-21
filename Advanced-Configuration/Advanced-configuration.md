@@ -159,7 +159,6 @@ Below all the Command Line Options to start GlobaLeaks
       -T PUBLIC_WEBSITE               public website url (https:// needed)
       --tor2web=PUBLIC_WEBSITE
 
-
       -u USER                         set the user to run as
       --user=USER
 
