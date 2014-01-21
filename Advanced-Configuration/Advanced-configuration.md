@@ -1,6 +1,6 @@
 This section show how advanced users could tweak advanced globaleaks settings by explaining:
-* Init Script Settings
-* Command Line Arguments
+* [Init Script Settings](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#init-script-settings)
+* [Command Line Arguments](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#command-line-arguments)
 
 ## Init Script Settings
 ### Data Settings
