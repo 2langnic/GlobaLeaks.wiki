@@ -1,5 +1,4 @@
 This section show how advanced users could tweak advanced globaleaks settings by explaining:
-* advanced settings file
 * command line arguments
 
 ## Advanced Settings
@@ -8,7 +7,7 @@ All of there are advanced settings that can be tweaked either from the Web Admin
 The globaleaks init script is configurable in several parameters depending on your setup requirements.
 
 ### Data Settings
-Where all the globaleaks data (database, files, logs, torhs key) will be written.
+Where all the globaleaks data (database, files, logs, Tor HS key) will be written.
 
 ```
 # WORKING_DIR
