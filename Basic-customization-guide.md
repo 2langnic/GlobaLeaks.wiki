@@ -53,21 +53,25 @@ Translations are added to the Globaleaks package upon a new language reach more 
 
 ## Notification Templates Customization
 
-On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tabs "Plaintext Notification Templates" and "Encrypted Notification Templates" its possible to configure mail templates for plaintext and encrypted notification respectively.
+On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tabs "Plaintext Notification Templates" and "Encrypted Notification Templates" it's possible to configure mail templates for plaintext and encrypted notification respectively.
 
-For example, by defining a notification email with:
+For example, by defining a notification template email with:
 
     "Hello %ReceiverName%, you got a new Tip for you in %ContextName%"
 
-the receiver would get an email with %ReceiverName% substituted with its configured name, and %ContextName% with the name of the appropriate context.
+the receiver would get an email with %ReceiverName% replaced with his configured name, and %ContextName% with the name of the Context of the submission.
 
-The notification event are four (New Tip, new Comment, new Message or new File uploaded) + .zip file download, and each different event has available some different keywords. If a notification, Tip, Comment, Message or File, is sent as encrypted, new keyword can be used inside of the template.
+The notification events are four (New Tip, new Comment, new Message or new File uploaded) and for each one is possible to configure a specific mail template. In addition it's also possible to configure the template for a txt file that will be included in all collection archives downloaded through the platform.
 
-**The keyword available in encrypted template are shall contain sensitive data**
+For each specific template are available some specific keyword; for example, encrypted version of the templates allows more keywords.
+
+**The keyword available in encrypted template could contain sensitive data**
 
 To use a keyword, just write them with the percentage signs.
 
-### Shared keyword available to all notification
+The following is the list of all the availalbe keywords
+
+### Shared keywords available in all notification templates
 
 Notification: Encrypted or Plaintext mail about a new Tip, File, Message, Comment.
 
@@ -119,11 +123,11 @@ Notification: Encrypted or Plaintext mail about a new Tip, File, Message, Commen
 
 ## Non notification template
 
-When a receiver download the full collection of the available file (in .zip format) a file named DESCRIPTION.txt is append to the archive.
+When a receiver download the full collection of the available files (in .zip format) a file named DESCRIPTION.txt is append to the archive.
 
 This file can be customized in content and has its own set of Keyword (beside the Shared Keywork above)
 
-### Collection Description
+### Collection Archive Description
 
   * %FileList%: list of the file download
   * %FilesNumber%: number of the files
