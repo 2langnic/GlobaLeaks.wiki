@@ -13,11 +13,9 @@ GlobaLeaks is an Open Source software released under Free [Affero GPL License](h
 
 GlobaLeaks makes use of a plethora of selected Open Source Software. For the list of software used in GlobaLeaks refer to [[Open Source Software]].
 
-<a name="globaleaks_documentation"/>
 # GlobaLeaks Documentation
 The following sections represent GlobaLeaks documentation:
 
-<a name="setup_guide"/>
 * [Glossary](https://docs.google.com/a/evilaliv3.org/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) section describes GlobaLeaks jargon
 * [Architecture](https://docs.google.com/a/evilaliv3.org/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub) section defines GlobaLeaks security architecture
 * [Setup Guide](#setup_guide) section provides setup guidelines
@@ -25,7 +23,6 @@ The following sections represent GlobaLeaks documentation:
 * [Software Development](#software_development) section documents Globaleaks Software development
 * [Our Infrastructure](#our_infrastructure) section describes our own development architecture
 
-<a name="setup_guide"/>
 ## Setup Guide
 The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site by someone with basic Linux knowledge:
  * [[Technical Requirements]] to setup GlobaLeaks
@@ -36,7 +33,6 @@ The following documents are the technical and operational corpus for setting up 
  * [[Advanced Configuration]] on how to tweak deeply how GlobaLeaks works (settings.py, commandline, init script)
  * [[Upgrade Guide]] on how to properly upgrade a GlobaLeaks system
 
-<a name="software_security"/>
 ## Software Security
 Listed in the following are the documents relevant to the GlobaLeaks security and anonymity protection:
 
@@ -44,7 +40,6 @@ Listed in the following are the documents relevant to the GlobaLeaks security an
 *[Application Security Design and Details](https://docs.google.com/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub) of GlobaLeaks
 * [Operating System Security](https://github.com/globaleaks/GlobaLeaks/wiki/Operating-system-security) features that are applied by GlobaLeaks
 
-<a name="software_development"/>
 ## Software Development
 GlobaLeaks development is split into two repositories: [GLBackend](https://github.com/globaleaks/GLBackend.git) and [GLClient](https://github.com/globaleaks/GLClient.git).
 
@@ -75,7 +70,6 @@ You can subscribe to the following mailing lists to stay in touch:
 ### GlobaLeaks Release 
  * [[Release Procedure]] on how to prepare and release a GlobaLeaks version.
 
-<a name="our_infrastructure"/>
 ## Our Infrastracture
 
 In GlobaLeaks we make use of a set of Cloud Services and of an own Linux Server to manage various stuff related to the project.
