@@ -115,10 +115,10 @@ GlobaLeaks can be started with many different settings, several useful for debug
 Below all the Command Line Options to start GlobaLeaks
 
     Options:
-      -h                              show this help message and exit
+      -h,                             show this help message and exit
       --help
 
-      -n                              don't daemonize
+      -n,                             don't daemonize
       --nodaemon
 
       -l LOGLEVEL,                    set log level
@@ -127,7 +127,7 @@ Below all the Command Line Options to start GlobaLeaks
       -s,                             enable storm debugging    
       --storm
 
-      -j HTTP_LOG                     enable HTTP I/O logging
+      -j HTTP_LOG,                     enable HTTP I/O logging
       --http-log=HTTP_LOG             (-1=disabled, 0=unlimited)
 
       -i IP                           IP address(s) used for listening                     
@@ -155,7 +155,6 @@ Below all the Command Line Options to start GlobaLeaks
 
       -H HIDDEN_SERVICE               hidden service (http:// needed) [default: None]
       --hidden-service=HIDDEN_SERVICE
-
 
       -T PUBLIC_WEBSITE               public website url (https:// needed) [default: None]
       --tor2web=PUBLIC_WEBSITE
@@ -190,24 +189,24 @@ Below all the Command Line Options to start GlobaLeaks
 | Commandline   | Default  | Note
 | ------------- |:-------------:| -------------:|
 | --nodaemon   | False | To avoid globaleaks going in background |
-| --port | 8082      |   Port where globaleaks should listen |
-| --loglevel | None      |  Log Level NONE, CRITICAL, ERROR, INFO, DEBUG |
-| --storm      | False      |  Enable database debug |
-| --http-log | -1 (disabled)     |  Enable dump of HTTP I/O |
+| --loglevel | None | Log Level NONE, CRITICAL, ERROR, INFO, DEBUG |
+| --storm | False | Enable database debug |
+| --http-log | -1 (disabled) | Enable dump of HTTP I/O |
 | --ip | 127.0.0.1 | IP to which GlobaLeaks answers |
 | --port | 8082 | PORT to which GlobaLeaks answers |
-| --accept-host | 127.0.0.1,localhost      |  Web Virtualhost to which GlobaLeaks answers |
-| --socks-host | 127.0.0.1      |  Socks Server hostname for Tor Anonymity |
-| --socks-port | 9050      |  Socks Server port for Tor Anonymity |
-| --disable-tor-socks | N/A      |  Disable use of Tor for Anonymity |
-| --tor-dir | None | Set tor directory from wich acquire hidden service and set onion.to                         proxy |
-| --hidden-service | None      |  Specify Hidden Service to use |
-| --public-service | None     |  Specify Tor2web URL to use |
-| --working-path | TODO:      |  Data directory where globaleaks will write db, files and logs |
-| --user | if not specified runs as current user      |  Run globaleaks as this specific user | 
-| --group | if not specified runs as current user      |  Run globaleaks as this specific group |
-| --start-clean | N/A      | Cleanup globalaeks installation |
-| --kill | if not specified sends 0 signal      | Kill running globaleaks |
+| --accept-host | 127.0.0.1,localhost | Web Virtualhost to which GlobaLeaks answers |
+| --socks-host | 127.0.0.1 | Socks Server hostname for Tor Anonymity |
+| --socks-port | 9050 | Socks Server port for Tor Anonymity |
+| --disable-tor-socks | N/A | Disable use of Tor for Anonymity |
+| --tor-dir | /var/globaleaks/torhs | Set tor directory from wich acquire hidden service and set onion.to                         proxy |
+| --hidden-service | None | Specify Hidden Service to use |
+| --public-service | None | Specify Tor2web URL to use |
+| --working-path | /var/globaleaks | Data directory where globaleaks will write db, files and logs |
+| --user | if not specified runs as current user | Run globaleaks as this specific user | 
+| --group | if not specified runs as current user | Run globaleaks as this specific group |
+| --start-clean | None | Cleanup globalaeks installation |
+| --kill | if not specified sends 0 signal | Kill running globaleaks |
+| --ram-disk | None | Optionally specify a path used by GnuGP operations
 
 ## Cover traffic widget
 
