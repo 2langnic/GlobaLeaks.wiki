@@ -115,72 +115,74 @@ GlobaLeaks can be started with many different settings, several useful for debug
 Below all the Command Line Options to start GlobaLeaks
 
     Options:
-      -h                          show this help message and exit
+      -h                              show this help message and exit
       --help
 
-      -n                          don't daemonize
+      -n                              don't daemonize
       --nodaemon
 
-      -l LOGLEVEL,                set log level
+      -l LOGLEVEL,                    set log level
       --loglevel=LOGLEVEL
 
-      -s,                         enable storm debugging    
+      -s,                             enable storm debugging    
       --storm
 
-      -j HTTP_LOG                 enable HTTP I/O logging
-      --http-log=HTTP_LOG         (-1=disabled, 0=unlimited)
+      -j HTTP_LOG                     enable HTTP I/O logging
+      --http-log=HTTP_LOG             (-1=disabled, 0=unlimited)
 
-      -i IP                       IP address(s) used for listening                     
+      -i IP                           IP address(s) used for listening                     
       --ip=IP
 
-      -p PORT                     set TCP port used for listening
+      -p PORT                         set TCP port used for listening
       --port=PORT
 
-      -a HOST_LIST                set the list comma separated of hostname acceptable
-      --accept-host=HOST_LIST     by thehe HTTP server. If some hosts
-                                  are specified, defaults are not more included in the
-                                  allowed list)
+      -a HOST_LIST                    set the list comma separated of hostname acceptable
+      --accept-host=HOST_LIST         by the HTTP server. If some hosts
+                                      are specified, defaults are not more included in the
+                                      allowed list)
 
-      -o SOCKS_HOST               set Socks host to use for Tor
+      -o SOCKS_HOST                   set Socks host to use for Tor
       --socks-host=SOCKS_HOST 
 
-      -P SOCKS_PORT               set Socks port to use for Tor
+      -P SOCKS_PORT                   set Socks port to use for Tor
       --socks-port=SOCKS_PORT
 
-      -d                          enable Tor Socks for notifications
+      -d                              enable Tor Socks for notifications
       --disable-tor-socks
 
-      -D TOR_DIR, --tor-dir=TOR_DIR
-                                  tor directory, acquire hidden service and set onion.to
-                                  proxy [default: None]
+      -D TOR_DIR                      Tor directory, acquire hidden service and set onion.to
+      --tor-dir=TOR_DIR               proxy [default: None]
 
-      -H HIDDEN_SERVICE           hidden service (http:// needed) [default: None]
+      -H HIDDEN_SERVICE               hidden service (http:// needed) [default: None]
       --hidden-service=HIDDEN_SERVICE
 
 
-      -T PUBLIC_WEBSITE           public website url (https:// needed) [default: None]
+      -T PUBLIC_WEBSITE               public website url (https:// needed) [default: None]
       --tor2web=PUBLIC_WEBSITE
 
 
-      -u USER                     set the user to run as
+      -u USER                         set the user to run as
       --user=USER
 
-      -g GROUP                    set the group to run as
+      -g GROUP                        set the group to run as
       --group=GROUP
 
-      -w WORKING_PATH             set the glbackend working directory
+      -w WORKING_PATH                 set the glbackend working directory
       --working-path=WORKING_PATH
 
-      -c                          start a clean globaleks install
+      -c                              start a clean globaleks install
       --start-clean
 
-      -k KILL                     send specified signal to the current twisted.pid process (if exists)
+      -k KILL                         send specified signal to the current twisted.pid process (if exists)
       --kill=KILL
 
-      -C GLC_PATH                 specify GLClient path
+      -C GLC_PATH                     specify GLClient path
       --glcpath=GLC_PATH
 
-      -v                          show the version of the software
+      -R RAMDISK                      optionally specify a path used by GnuGP operations
+      --ram-disk=RAMDISK
+
+      -v                              show the version of the software
       --version
 
 ### Default Settings
