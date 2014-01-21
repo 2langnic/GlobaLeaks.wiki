@@ -70,7 +70,7 @@ You can subscribe to the following mailing lists to stay in touch:
 ### GlobaLeaks Release 
  * [[Release Procedure]] on how to prepare and release a GlobaLeaks version.
 
-## Our Infrastracture
+## Our Infrastructure
 
 In GlobaLeaks we make use of a set of Cloud Services and of an own Linux Server to manage various stuff related to the project.
 
