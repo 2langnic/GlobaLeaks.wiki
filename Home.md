@@ -55,21 +55,21 @@ You can subscribe to the following mailing lists to stay in touch:
  * [GlobaLeaks Development](http://lists.globaleaks.org/info/dev) for development
  * [GlobaLeaks Commits](http://lists.globaleaks.org/listinfo/globaleaks-commits) to receive notification of all code commits across all repositories
 
-### GLobaLeaks Backend
+### GLBackend
  * [GLBackend documentation wiki](https://github.com/globaleaks/GLBackend/wiki)
    * [Setting up a development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
    * [Code structure](https://github.com/globaleaks/GLBackend/wiki/Code-structure)
    * [Code styling guidelines](https://github.com/globaleaks/GLBackend/wiki/Code-styling-guidelines)
 
-### GLobaLeaks Client
+### GLClient
  * [GLClient documentation wiki](https://github.com/globaleaks/GLClient/wiki)
    * [Setting up a development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment)
    * [Code structure](https://github.com/globaleaks/GLClient/wiki/Code-structure)
    * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
 
-### Globaleaks Unit Testing
+### Unit-Testing
 
-### GlobaLeaks Release 
+### Release Procedure 
  * [[Release Procedure]] on how to prepare and release a GlobaLeaks version.
 
 ## Our Infrastructure
