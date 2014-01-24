@@ -72,9 +72,9 @@ GlobaLeaks codebase is keept continously under Unit Testing thanks to the [Travi
 
 | Repository | Status |
 | ------------- |:-------------:|
-| [GlobaLeaks Unit-Testing](https://travis-ci.org/globaleaks/GlobaLeaks) | ![Build Status](https://travis-ci.org/globaleaks/GlobaLeaks.png?branch=master)](http://travis-ci.org/globaleaks/GlobaLeaks) |
-| [GLBackend Unit-Testing](https://travis-ci.org/globaleaks/GLBackend) | [![Build Status](https://travis-ci.org/globaleaks/GLBackend.png?branch=master)](http://travis-ci.org/globaleaks/GLBackend) |
-| [GLClient Unit-Testing](https://travis-ci.org/globaleaks/GLClient) | [![Build Status](https://travis-ci.org/globaleaks/GLClient.png?branch=master)](http://travis-ci.org/globaleaks/GLClient) |
+| [GlobaLeaks](https://travis-ci.org/globaleaks/GlobaLeaks) | [![Build Status](https://travis-ci.org/globaleaks/GlobaLeaks.png?branch=master)](http://travis-ci.org/globaleaks/GlobaLeaks) |
+| [GLBackend](https://travis-ci.org/globaleaks/GLBackend) | [![Build Status](https://travis-ci.org/globaleaks/GLBackend.png?branch=master)](http://travis-ci.org/globaleaks/GLBackend) |
+| [GLClient](https://travis-ci.org/globaleaks/GLClient) | [![Build Status](https://travis-ci.org/globaleaks/GLClient.png?branch=master)](http://travis-ci.org/globaleaks/GLClient) |
 
 ### Release Procedure 
  * [[Release Procedure]] on how to prepare and release a GlobaLeaks version.
