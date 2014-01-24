@@ -16,9 +16,9 @@
   * [Operating System Security](https://github.com/globaleaks/GlobaLeaks/wiki/Operating-system-security)
 
 * [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#software-development)
-  * [GLBackend](https://github.com/globaleaks/GlobaLeaks#wiki-glbackend)
-  * [GLClient](https://github.com/globaleaks/GlobaLeaks#wiki-glclient)
-  * [Unit-Testing](https://github.com/globaleaks/GlobaLeaks#wiki-unit-testing)
-  * [Release Procedure](https://github.com/globaleaks/GlobaLeaks#wiki-release-procedure)
+  * [GLBackend](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-glbackend)
+  * [GLClient](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-glclient)
+  * [Unit-Testing](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-unit-testing)
+  * [Release Procedure](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-release-procedure)
 
 * [Our Infrastructure](https://github.com/globaleaks/GlobaLeaks/wiki#our-infrastructure)
