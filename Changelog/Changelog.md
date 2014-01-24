@@ -1,4 +1,4 @@
-## 2.52 (Not Yet Released)
+## 2.52 (January 24, 2014)
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/395
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/722
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/722
