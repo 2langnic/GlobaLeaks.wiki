@@ -28,8 +28,18 @@ On the same page it's possible to upload a custom file "Load Custom File", in or
 
 Uploaded files will be accessible in the /static path (e.g., static/file.ext).
 
-### Background Customization Example
-This CSS example shows how to customize the Background of the application.
+### Background Color Customization Example
+This CSS example shows how to customize the Background Color of the application.
+
+Let's create a file styles.css as follow:
+
+    body
+    {
+       background-color: red;
+    }
+
+### Background Image Customization Example
+This CSS example shows how to customize the Background Image of the application.
 Upload a background image through the "Load Custom File button"; let's suppose 'background.png'.
 
 Let's create a file styles.css as follow:
@@ -37,7 +47,6 @@ Let's create a file styles.css as follow:
     body
     {
        background-image:url('/static/background.jpg');
-       background-color: #EBEBEB;
        background-repeat: repeat;
        background-position: top center;
        background-attachment: fixed;
