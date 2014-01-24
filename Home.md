@@ -67,6 +67,8 @@ You can subscribe to the following mailing lists to stay in touch:
    * [Code structure](https://github.com/globaleaks/GLClient/wiki/Code-structure)
    * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
 
+### Globaleaks Unit Testing
+
 ### GlobaLeaks Release 
  * [[Release Procedure]] on how to prepare and release a GlobaLeaks version.
 
