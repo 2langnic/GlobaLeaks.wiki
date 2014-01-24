@@ -29,6 +29,8 @@
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/729
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/716
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/769
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/770
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/744
 
 ## 2.30 (December 5, 2013)
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/703
