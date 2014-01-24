@@ -43,6 +43,25 @@ Let's create a file styles.css as follow:
        background-attachment: fixed;
     }   
 
+### Font Customization Example
+This CSS example shows how to customize the Font of the application.
+Upload a custom font through the "Load Custom File button"; let's suppose 'antani.ttf'.
+
+Let's create a file styles.css as follow:
+
+    @font-face {
+        font-family: 'Antani';
+        src: url('static/antani.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+
+    body {
+        font-family: 'Antani', Helvetica, Arial, Sans;
+        font-size: 16px;
+    }
+   
+
 ## Translations Customization
 
 On age [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Translation Customization" it's possible to enable current translation languages and eventually load custom translations.
