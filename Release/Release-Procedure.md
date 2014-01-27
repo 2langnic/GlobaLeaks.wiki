@@ -84,20 +84,12 @@ GLClient hash:
 
 On your local computer you will need to sign the tag of GLBackend too and commit it.
 
-This must be done also if only GLClient client hash is changed.
-
 First edit in GLBackend the version described in [globaleaks/__init__.py](https://github.com/globaleaks/GLBackend/blob/master/globaleaks/__init__.py) changing the release tag version:
 
     cd /data/globaleaks/GLBackend
     vi globaleaks/__init__.py
 
     __version__ = '0.1'
-
-Then you will need to set the GLClient hash in [setup.py](https://github.com/globaleaks/GLBackend/blob/master/setup.py) in the lines:
-
-    def verify_glclient():
-        print "[+] Checking GLClient hash..."
-        glclient_hash = "$GLCLIENT_HASH"
 
 Then you will need to update the [[Changelog]] file and the GLBackend version [GLBackend/debian/changelog](https://github.com/globaleaks/GLBackend/blob/master/debian/changelog) with a description of all the changes of the software. Be sure to keep both files aligned. The changelog should be structured as following:
 
