@@ -82,7 +82,10 @@ Translations are added to the Globaleaks package upon a new language reach more 
 ### Translated links useful for landing pages
 
 Globaleaks offers the possibility to provide users links automatically localized in a chosen language in order to avoid users to switch tha language manually.
-For every link (i.e., [http://[...]/#/admin/submission](/#/submission)) it would be possible to provide localized links by simply appending the short code of the language to the url (i.e., [http://[...]/#/admin/submission/it](/#/submission/it) for Italian page, [http://[...]/#/admin/submission/ru](/#/submission/ru) for Russian page).
+For every link (i.e., [http://[...]/#/admin/submission](/#/submission)) it would be possible to provide localized links by simply appending the short code of the language to the url such as for example:
+
+- [http://[...]/#/admin/submission/it](/#/submission/it) for Italian page
+- [http://[...]/#/admin/submission/ru](/#/submission/ru) for Russian page
 
 For the full list of the languages code available please refer to the application page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Translation Customization". 
 
