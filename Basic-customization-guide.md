@@ -73,11 +73,18 @@ Let's create a file styles.css as follow:
 
 ## Translations Customization
 
-On age [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Translation Customization" it's possible to enable current translation languages and eventually load custom translations.
+On page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Translation Customization" it's possible to enable current translation languages and eventually load custom translations.
 
 GlobaLeaks is currently translated in a lot of languages thanks to the [Transifex community Effort](https://www.transifex.com/projects/p/globaleaks/).
 
 Translations are added to the Globaleaks package upon a new language reach more than 50% of translated sentences; if your language is missing the best you can do is to [help translating](https://www.transifex.com/projects/p/globaleaks/) it!
+
+### Translated links useful for landing pages
+
+Globaleaks offers the possibility to provide users links automatically localized in a chosen language in order to avoid users to switch tha language manually.
+For every link (i.e., [http://[...]/#/admin/submission](/#/submission)) it would be possible to provide localized links by simply appending the short code of the language to the url (i.e., [http://[...]/#/admin/submission/it](/#/submission/it) for Italian page, [http://[...]/#/admin/submission/ru](/#/submission/ru) for Russian page).
+
+For the full list of the languages code available please refer to the application page [http://[...]/#/admin/content](http://[...]/#/admin/content), on tab "Translation Customization". 
 
 ## Notification Templates Customization
 
