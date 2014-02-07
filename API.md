@@ -9,8 +9,8 @@ Wizard fields description:
             "it": "nome"
         },
         "localized_hint": {
-            "en": "thenameofthesubject",
-            "it": "ernomedeltizio"
+            "en": "the name of the subject",
+            "it": "er nome del tizio"
         },
         "type": "text",
         "trigger": [
@@ -26,8 +26,8 @@ Wizard fields description:
             "it": "ruolo"
         },
         "localized_hint": {
-            "en": "theroleofthesubject",
-            "it": "ertitolodeltizio"
+            "en": "the role of the subject",
+            "it": "er titolo del tizio"
         },
         "type": "radio",
         "trigger": [],
@@ -66,8 +66,8 @@ Wizard fields description:
             "it": "dipartimento"
         },
         "localized_hint": {
-            "en": "thedepartmentwiththeissue",
-            "it": "erdipartimentoimmerdatooo"
+            "en": "the department with the issue",
+            "it": "er dipartimento immerdatooo"
         },
         "type": "radio",
         "trigger": [],
@@ -85,8 +85,8 @@ Wizard fields description:
                 "value": "b",
                 "name": "b",
                 "localized_name": {
-                    "en": "informationtechnology",
-                    "it": "inerd!"
+                    "en": "information technology",
+                    "it": "i nerd!"
                 }
             }
         ]
