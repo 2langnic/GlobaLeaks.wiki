@@ -1,4 +1,5 @@
 Wizard fields description:
+
 [
     {
         "incremental_number": 0,
