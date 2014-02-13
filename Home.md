@@ -69,7 +69,7 @@ You can subscribe to the following mailing lists to stay in touch:
    * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
 
 ### Unit-Testing
-GlobaLeaks codebase is keept continously under Unit Testing thanks to the [Travis CI](https://travis-ci.org/) Cloud Service.
+GlobaLeaks codebase is keept continously under Unit Testing thanks to the [Travis CI](https://travis-ci.org/) and [Coveralls](https://coveralls.io/) cloud services.
 
 | Repository | Master Branch | Devel Branch
 | ------------- |:-------------:|:-------------:|
