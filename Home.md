@@ -73,9 +73,9 @@ GlobaLeaks codebase is keept continously under Unit Testing thanks to the [Travi
 
 | Repository | Master Branch | Devel Branch
 | ------------- |:-------------:|:-------------:|
-| [GlobaLeaks](https://github.com/globaleaks/GlobaLeaks) | [![Build Status](https://travis-ci.org/globaleaks/GlobaLeaks.png?branch=master)](http://travis-ci.org/globaleaks/GlobaLeaks) ||
-| [GLBackend](https://github.com/globaleaks/GLBackend) | [![Build Status](https://travis-ci.org/globaleaks/GLBackend.png?branch=master)](http://travis-ci.org/globaleaks/GLBackend) | [![Build Status](https://travis-ci.org/globaleaks/GLBackend.png?branch=devel)](http://travis-ci.org/globaleaks/GLBackend) |
-| [GLClient](https://github.com/globaleaks/GLClient) | [![Build Status](https://travis-ci.org/globaleaks/GLClient.png?branch=master)](http://travis-ci.org/globaleaks/GLClient) | [![Build Status](https://travis-ci.org/globaleaks/GLClient.png?branch=devel)](http://travis-ci.org/globaleaks/GLClient) |
+| [GlobaLeaks](https://github.com/globaleaks/GlobaLeaks) | [![Build Status](https://travis-ci.org/globaleaks/GlobaLeaks.png?branch=master)](http://travis-ci.org/globaleaks/GlobaLeaks) [![Coverage Status](https://coveralls.io/repos/globaleaks/GlocaLeaks/badge.png)](https://coveralls.io/r/globaleaks/GlobaLeaks) ||
+| [GLBackend](https://github.com/globaleaks/GLBackend) | [![Build Status](https://travis-ci.org/globaleaks/GLBackend.png?branch=master)](http://travis-ci.org/globaleaks/GLBackend) [![Coverage Status](https://coveralls.io/repos/globaleaks/GLBackend/badge.png)](https://coveralls.io/r/globaleaks/GLBackend)| [![Build Status](https://travis-ci.org/globaleaks/GLBackend.png?branch=devel)](http://travis-ci.org/globaleaks/GLBackend) [![Coverage Status](https://coveralls.io/repos/globaleaks/GLBackend/badge.png)](https://coveralls.io/r/globaleaks/GLBackend)|
+| [GLClient](https://github.com/globaleaks/GLClient) | [![Build Status](https://travis-ci.org/globaleaks/GLClient.png?branch=master)](http://travis-ci.org/globaleaks/GLClient) [![Coverage Status](https://coveralls.io/repos/globaleaks/GLClient/badge.png)](https://coveralls.io/r/globaleaks/GLClient) | [![Build Status](https://travis-ci.org/globaleaks/GLClient.png?branch=devel)](http://travis-ci.org/globaleaks/GLClient) [![Coverage Status](https://coveralls.io/repos/globaleaks/GLClient/badge.png)](https://coveralls.io/r/globaleaks/GLClient)|
 
 GlobaLeaks Code Coverage: [![Coverage Status](https://coveralls.io/repos/globaleaks/GlocaLeaks/badge.png)](https://coveralls.io/r/globaleaks/GlobaLeaks)
 
