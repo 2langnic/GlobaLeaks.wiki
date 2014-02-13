@@ -77,6 +77,9 @@ GlobaLeaks codebase is keept continously under Unit Testing thanks to the [Travi
 | [GLBackend](https://github.com/globaleaks/GLBackend) | [![Build Status](https://travis-ci.org/globaleaks/GLBackend.png?branch=master)](http://travis-ci.org/globaleaks/GLBackend) | [![Build Status](https://travis-ci.org/globaleaks/GLBackend.png?branch=devel)](http://travis-ci.org/globaleaks/GLBackend) |
 | [GLClient](https://github.com/globaleaks/GLClient) | [![Build Status](https://travis-ci.org/globaleaks/GLClient.png?branch=master)](http://travis-ci.org/globaleaks/GLClient) | [![Build Status](https://travis-ci.org/globaleaks/GLClient.png?branch=devel)](http://travis-ci.org/globaleaks/GLClient) |
 
+GlobaLeaks Code Coverage: [![Coverage Status](https://coveralls.io/repos/globaleaks/GlocaLeaks/badge.png)](https://coveralls.io/r/globaleaks/GlobaLeaks)
+
+
 ### Release Procedure 
  * [[Release Procedure]] on how to prepare and release a GlobaLeaks version.
 
