@@ -5,5 +5,5 @@ The features offered by GlobaLeaks whisleblowing platform are the following:
 - Configurable Receivers;
 - Temporary file encryption with AES encryption standard;
 - Configurable secure submission delivery with PGP;
-- Support for common DB systems: SQLite, MySQL
+- Support for common DB systems: SQLite, MySQL, PostgreSQL
 - Rich configuration options;
