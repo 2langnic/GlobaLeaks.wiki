@@ -17,7 +17,7 @@
   * [Application Security Design and Details](https://docs.google.com/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub)
   * [Operating System Security](https://github.com/globaleaks/GlobaLeaks/wiki/Operating-system-security)
 
-* [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#software-development)
+* [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-software-development)
   * [GLBackend](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-glbackend)
   * [GLClient](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-glclient)
   * [Unit-Testing](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-unit-testing)
