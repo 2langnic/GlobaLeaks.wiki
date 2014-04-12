@@ -17,7 +17,7 @@ In the following we list all issues with their status and reference to GitHub co
 * [Issue G. Unescaped Characters Put Into Content-Disposition Header](https://github.com/globaleaks/GlobaLeaks/issues/832)
 * [Issue H. Plaintext File Kept on Server when Whistleblower Does Not Finish  Submitting Tip](https://github.com/globaleaks/GlobaLeaks/issues/828)
 * [Issue I. User Input Written to Logs ](https://github.com/globaleaks/GlobaLeaks/issues/829)
-* [Issue J: Attacker May Be Able To Extract Secrets Through Side-Channel Attacks(https://github.com/globaleaks/GlobaLeaks/issues/857)
+* [Issue J: Attacker May Be Able To Extract Secrets Through Side-Channel Attacks](https://github.com/globaleaks/GlobaLeaks/issues/857)
 * [Issue K: Secrets Generated with Non-CSPRNG](https://github.com/globaleaks/GlobaLeaks/issues/831)
 
 ### Open issues
