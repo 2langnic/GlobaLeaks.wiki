@@ -14,8 +14,10 @@
   * [[Upgrade Guide]]
 * [Software Security](https://github.com/globaleaks/GlobaLeaks/wiki#software-security)
   * [Threat Model](https://docs.google.com/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub)
-  * [Application Security Design and Details](https://docs.google.com/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub)
+  * [Application Security Design](https://docs.google.com/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub)
   * [Operating System Security](https://github.com/globaleaks/GlobaLeaks/wiki/Operating-system-security)
+  * [Encryption](https://github.com/globaleaks/GlobaLeaks/wiki/Encryption)
+  * [Penetration Tests](https://github.com/globaleaks/GlobaLeaks/wiki/Penetration-Tests)
 
 * [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-software-development)
   * [GLBackend](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-glbackend)
