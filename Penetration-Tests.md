@@ -11,7 +11,7 @@ Below the detailed reports of penetration tests we've received along with the tr
 | 2013 Q1   | GlobaLeaks | [iSecPartners](https://www.isecpartners.com) | Architecture Audit | [[iSecPartners-Report]] | 
 | 2013 Q2  | GlobaLeaks | [Cure53](https://cure53.de/) | Web Security Audit | [[Cure53-Report]] | 
 | 2013 Q4  | Tor2web | [VeraCode](https://www.veracode.com/) | Overall Audit | [[VeraCode-Report]] |
-| 2014 Q1  | GlobaLeaks | [LeastAuthority](https://leastauthority.com/) | Source Code Audit | 
+| 2014 Q1  | GlobaLeaks | [LeastAuthority](https://leastauthority.com/) | Source Code Audit | [[LeastAuthority-Report]]
 
 
 If you want to carry on or sponsor an Independent Security Audit please email us to projects at logioshermes . org 
