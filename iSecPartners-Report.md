@@ -15,4 +15,9 @@ Those two documents represent the foundation of the GlobaLeaks Security Architec
 The audit report is not publicly available due to non disclosure agreement constraint by iSecPartners.
 To overcome this issue, the GlobaLeaks Team is available for a private review of the report over video conference.
 
+### Open Issue
+
+We still have one open issue from the penetration test that will need some new feature (Email Digest) to be implemented in order to fix it properly:
+* [Prevent timing correlation attack on notification, by adding a random delay](https://github.com/globaleaks/GlobaLeaks/issues/264)
+
 The GlobaLeaks team would like to thank iSecPartners for the audit and Open Technology Fund for sponsoring this audit.
