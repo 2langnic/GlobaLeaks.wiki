@@ -32,7 +32,7 @@ If you encounter installation issue and you are not able to successfully access 
 - Be sure to follow strictly the [[Installation Guide]] for installation
 - Be sure to match the [[Technical Requirements]] for the hardware and operating system version
 
-If those procedure didn't worked, write us or come on irc.oftc.net #globaleaks looking around for help.
+If those procedure didn't worked, write us to support@logioshermes.org or come on irc.oftc.net #globaleaks looking around for help.
 
 ## Log files 
 
