@@ -1,4 +1,5 @@
-GlobaLeaks has received an architectural audit during the very early stage of the development of GlobaLeaks 2 conducted by [iSecPartners](https://isecpartners.com/). The audit has been done in Q1 2013 and was sponsored by the [Open Technology Fund (RFA)](https://www.opentechfund.org/). 
+GlobaLeaks has received an architectural audit during the very early stage of the development of GlobaLeaks 2 conducted by [iSecPartners](https://isecpartners.com/). 
+The audit has been done in Q1 2013 and was sponsored by the [Open Technology Fund (RFA)](https://www.opentechfund.org/). 
 
 The Penetration Test focused on two main pillars:
 * Review of the Technical Architecture
@@ -10,5 +11,8 @@ Those Security Audit yielded to a strong improvement of the following specificat
 * [Application Security Design and Details](https://docs.google.com/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub) 
 
 Those two documents represent the foundation of the GlobaLeaks Security Architecture.
+
+The audit report is not publicly available due to non disclosure agreement constraint by iSecPartners.
+To overcome this issue, the GlobaLeaks Team is available for a private review of the report over video conference.
 
 The GlobaLeaks team would like to thank iSecPartners for the audit and Open Technology Fund for sponsoring this audit.
