@@ -8,7 +8,7 @@ In the following we list all issues with their status and reference to GitHub co
 
 ### Fixed issues
 
-* GL 01-001 Receiver Login allows password - less authentication ( Critical )
+* [GL 01-001 Receiver Login allows password - less authentication ( Critical )](https://github.com/globaleaks/GLBackend/commit/82661ef8ebc132a960a59a8f7fe10dae8f10a4c2)
 * [GL 01-002 XSS via sniffing and JSON injection in authentication page ( Medium )](https://github.com/globaleaks/GlobaLeaks/issues/312)
 * [GL 01-003 Unsafe File - Downloads in Receiver - Area causing Local XSS ( Medium )](https://github.com/globaleaks/GlobaLeaks/issues/313)
 * [GL 01-004 Possible information leakage through Browser / Proxy Cache ( Medium )](https://github.com/globaleaks/GlobaLeaks/issues/314)
