@@ -6,8 +6,8 @@ We additionally invite independent security researchers to apply to our [Bug Hun
 
 Below the detailed reports of penetration tests we've received along with the transparent feedback and fixing we've followed:
 
-| Date | Software | Auditor | Focus of Pentest | Report |
-| ------------- | ----------- |
+| Date | Software | Auditor | Focus of Penetration Test | Report |
+| ------------- | ----------- | X | X | X |
 | Help      | Display the help window.| X | X | X|
 | Close     | Closes a window     | X | X | X|
 
