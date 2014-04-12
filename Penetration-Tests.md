@@ -6,10 +6,15 @@ We additionally invite independent security researchers to apply to our [Bug Hun
 
 Below the detailed reports of penetration tests we've received along with the transparent feedback and fixing we've followed:
 
-| Date | Software | Auditor | Focus of Penetration Test | Report |
-| ------------- | ----------- | X | X | X |
-| Help      | Display the help window.| X | X | X|
-| Close     | Closes a window     | X | X | X|
+| Name | Description          |
+| ------------- | ----------- |
+| Help      | Display the help window.|
+| Close     | Closes a window     |
+
+| Date | Software | Auditor | Goal | Report |
+| ------------- | ----------- | ----------- | ----------- | ----------- |
+| Help      | Display the help window. | X | X | X |
+| Close     | Closes a window     | X | X | X |
 
           <li><a href="https://www.isecpartners.com" target="_blank">iSec Partners</a></li>
           <li><a href="https://cure53.de/" target="_blank">Cure53</a></li>
