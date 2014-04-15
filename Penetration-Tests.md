@@ -14,4 +14,4 @@ Below the detailed reports of penetration tests we've received along with the tr
 | 2014 Q1  | GlobaLeaks | [LeastAuthority](https://leastauthority.com/) | Source Code Audit | [[LeastAuthority-Report]]
 
 
-If you want to carry on or sponsor an Independent Security Audit please email us to projects at logioshermes . org 
+If you want to carry on or sponsor an Independent Security Audit please email us to projects at logioshermes.org 
