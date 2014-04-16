@@ -24,6 +24,14 @@ The following is the comprehensive list of closed tickets:
 * https://github.com/globaleaks/GlobaLeaks/issues/823
 * https://github.com/globaleaks/GlobaLeaks/issues/829
 * https://github.com/globaleaks/GlobaLeaks/issues/824
+* https://github.com/globaleaks/GlobaLeaks/issues/808
+* https://github.com/globaleaks/GlobaLeaks/issues/810
+* https://github.com/globaleaks/GlobaLeaks/issues/809
+* https://github.com/globaleaks/GlobaLeaks/issues/604
+* https://github.com/globaleaks/GlobaLeaks/issues/839
+* https://github.com/globaleaks/GlobaLeaks/issues/846
+* https://github.com/globaleaks/GlobaLeaks/issues/836
+* https://github.com/globaleaks/GlobaLeaks/issues/823
 
 Software additions:
   implemented a JSON API for [ahmia.fi](https://ahmia.fi/search)
