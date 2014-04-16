@@ -1,4 +1,28 @@
 ## TO-BE 2.60 (April 17, 2014)
+* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/781
+* implemented ahmia.fi JSON API 
+  https://github.com/globaleaks/GLBackend/commit/79bb5671f3418ef8c8745bee22617bbfc244b377
+* https://github.com/globaleaks/GlobaLeaks/issues/808
+* https://github.com/globaleaks/GlobaLeaks/issues/571
+* https://github.com/globaleaks/GlobaLeaks/issues/604
+* https://github.com/globaleaks/GlobaLeaks/issues/788
+* https://github.com/globaleaks/GlobaLeaks/issues/814
+* https://github.com/globaleaks/GlobaLeaks/issues/808
+* https://github.com/globaleaks/GlobaLeaks/issues/815
+* https://github.com/globaleaks/GlobaLeaks/issues/818
+* https://github.com/globaleaks/GlobaLeaks/issues/819
+* https://github.com/globaleaks/GlobaLeaks/issues/817
+* https://github.com/globaleaks/GlobaLeaks/issues/839
+* https://github.com/globaleaks/GlobaLeaks/issues/822
+* https://github.com/globaleaks/GlobaLeaks/issues/847
+* https://github.com/globaleaks/GlobaLeaks/issues/850
+* https://github.com/globaleaks/GlobaLeaks/issues/853
+* https://github.com/globaleaks/GlobaLeaks/issues/602
+* https://github.com/globaleaks/GlobaLeaks/issues/828
+* https://github.com/globaleaks/GlobaLeaks/issues/832
+* https://github.com/globaleaks/GlobaLeaks/issues/823
+* https://github.com/globaleaks/GlobaLeaks/issues/829
+* https://github.com/globaleaks/GlobaLeaks/issues/824
 
 ## 2.52 (January 24, 2014)
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/395
