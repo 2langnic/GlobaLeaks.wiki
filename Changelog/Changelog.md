@@ -1,6 +1,8 @@
 ## TO-BE 2.60 (April 17, 2014)
-* addressed issue https://github.com/globaleaks/GlobaLeaks/issues/781
-* implemented ahmia.fi JSON API 
+
+This release solve the issues spotted by [LeastAuthority](https://leastauthority.com/) code audit: https://github.com/globaleaks/GlobaLeaks/wiki/LeastAuthority-Report
+
+The following is the comprehensive list of ticket closed:
   https://github.com/globaleaks/GLBackend/commit/79bb5671f3418ef8c8745bee22617bbfc244b377
 * https://github.com/globaleaks/GlobaLeaks/issues/808
 * https://github.com/globaleaks/GlobaLeaks/issues/571
