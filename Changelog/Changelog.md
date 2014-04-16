@@ -8,18 +8,19 @@ Software additions:
 * implemented a simplified first-setup wizard
 
 The following is the comprehensive list of closed tickets:
+* https://github.com/globaleaks/GlobaLeaks/issues/793
 * https://github.com/globaleaks/GlobaLeaks/issues/808
 * https://github.com/globaleaks/GlobaLeaks/issues/571
 * https://github.com/globaleaks/GlobaLeaks/issues/604
 * https://github.com/globaleaks/GlobaLeaks/issues/788
+* https://github.com/globaleaks/GlobaLeaks/issues/781
 * https://github.com/globaleaks/GlobaLeaks/issues/814
-* https://github.com/globaleaks/GlobaLeaks/issues/808
 * https://github.com/globaleaks/GlobaLeaks/issues/815
 * https://github.com/globaleaks/GlobaLeaks/issues/818
 * https://github.com/globaleaks/GlobaLeaks/issues/819
 * https://github.com/globaleaks/GlobaLeaks/issues/817
-* https://github.com/globaleaks/GlobaLeaks/issues/839
 * https://github.com/globaleaks/GlobaLeaks/issues/822
+* https://github.com/globaleaks/GlobaLeaks/issues/842
 * https://github.com/globaleaks/GlobaLeaks/issues/847
 * https://github.com/globaleaks/GlobaLeaks/issues/850
 * https://github.com/globaleaks/GlobaLeaks/issues/853
@@ -29,11 +30,11 @@ The following is the comprehensive list of closed tickets:
 * https://github.com/globaleaks/GlobaLeaks/issues/823
 * https://github.com/globaleaks/GlobaLeaks/issues/829
 * https://github.com/globaleaks/GlobaLeaks/issues/824
-* https://github.com/globaleaks/GlobaLeaks/issues/808
 * https://github.com/globaleaks/GlobaLeaks/issues/810
 * https://github.com/globaleaks/GlobaLeaks/issues/809
 * https://github.com/globaleaks/GlobaLeaks/issues/604
 * https://github.com/globaleaks/GlobaLeaks/issues/839
+* https://github.com/globaleaks/GlobaLeaks/issues/845
 * https://github.com/globaleaks/GlobaLeaks/issues/846
 * https://github.com/globaleaks/GlobaLeaks/issues/836
 * https://github.com/globaleaks/GlobaLeaks/issues/823
