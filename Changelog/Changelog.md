@@ -2,8 +2,7 @@
 
 This release solve the issues spotted by [LeastAuthority](https://leastauthority.com/) code audit: https://github.com/globaleaks/GlobaLeaks/wiki/LeastAuthority-Report
 
-The following is the comprehensive list of ticket closed:
-  https://github.com/globaleaks/GLBackend/commit/79bb5671f3418ef8c8745bee22617bbfc244b377
+The following is the comprehensive list of closed tickets:
 * https://github.com/globaleaks/GlobaLeaks/issues/808
 * https://github.com/globaleaks/GlobaLeaks/issues/571
 * https://github.com/globaleaks/GlobaLeaks/issues/604
@@ -25,6 +24,10 @@ The following is the comprehensive list of ticket closed:
 * https://github.com/globaleaks/GlobaLeaks/issues/823
 * https://github.com/globaleaks/GlobaLeaks/issues/829
 * https://github.com/globaleaks/GlobaLeaks/issues/824
+
+Software additions:
+  implemented a JSON API for [ahmia.fi](https://ahmia.fi/search)
+  https://github.com/globaleaks/GLBackend/commit/79bb5671f3418ef8c8745bee22617bbfc244b377
 
 ## 2.52 (January 24, 2014)
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/395
