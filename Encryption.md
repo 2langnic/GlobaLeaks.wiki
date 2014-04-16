@@ -10,7 +10,7 @@ The files are encrypted individually, only with each single Receiver PGP key, in
 
 ##### Configurable File Encryption Policy
 GlobaLeaks provide a file encryption policy that, by default, does not allow a whistleblower to apply for a submission to a Receiver that doesn't have properly configured it's own PGP public key.
-However it's possible to disable such strict policy by disabling in the advanced settings "Never Store Unencrypted Files", but in that case all the users (whistleblower, admin, receivers) will be notified of this condition.
+However it's possible to disable such strict policy with advanced settings "**Enable insecure configuration without PGP encryption**.", but in that case all the users (whistleblower, admin, receivers) will be notified of this condition.
 
 ##### AES File Encryption
 Files being uploaded are encrypted with a temporary, symmetric AES-key in order to avoid writing any kind of unencrypted file's data chunk to disk. The encryption is done in "streaming" by using AES 128bit in CTR mode.
