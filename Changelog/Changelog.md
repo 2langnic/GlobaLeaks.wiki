@@ -38,6 +38,7 @@ The following is the comprehensive list of closed tickets:
 * https://github.com/globaleaks/GlobaLeaks/issues/836
 * https://github.com/globaleaks/GlobaLeaks/issues/823
 * https://github.com/globaleaks/GlobaLeaks/issues/164
+* https://github.com/globaleaks/GlobaLeaks/issues/815
 
 ## 2.52 (January 24, 2014)
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/395
