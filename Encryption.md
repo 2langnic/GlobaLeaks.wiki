@@ -43,6 +43,10 @@ We plan to further improve the use of data encryption in globaleaks during our f
 ##### Client Side OpenPGP.js Encryption
 We want to integrated support for PGP encryption directly into the Browser as a way to further improve the security but especially to reduce the complexity of use of PGP. We plan to use [OpenPGP.js](http://openpgpjs.org) and that's going to be a major implementation.
 
+##### Remove GnuPG in place of pure python OpenPGP stack
+We want to switch to a pure python implementation of OpenPGP (server-side) in order to reduce the dependencies and to further improve the security of our apparmor sandbox .
+We are discussing to use [OpenPGP-Python](https://github.com/globaleaks/GlobaLeaks/issues/860) ported on Cryptography in place of Python-GnuPG.
+
 ##### Disk Encryption
 We want to integrate Linux's [LuKS disk encryption](https://github.com/globaleaks/GlobaLeaks/issues/159
 ) in order to have protection of all the data in /var/globaleaks/ .
