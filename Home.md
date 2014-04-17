@@ -44,6 +44,7 @@ Listed in the following are the documents relevant to the GlobaLeaks security an
 * [Operating System Security](https://github.com/globaleaks/GlobaLeaks/wiki/Operating-system-security) features that are applied by GlobaLeaks
 * [Encryption](https://github.com/globaleaks/GlobaLeaks/wiki/Encryption) features to protect data in GlobaLeaks
 * [Penetration Tests](https://github.com/globaleaks/GlobaLeaks/wiki/Penetration-Tests) and Security Audits that has been done on GlobaLeaks
+* [Security Awareness](https://github.com/globaleaks/GlobaLeaks/wiki/Security-Awareness) and privacy warning advice that GlobaLeaks provide on the user interface
 
 ## Software Development
 GlobaLeaks development is split into two repositories: [GLBackend](https://github.com/globaleaks/GLBackend.git) and [GLClient](https://github.com/globaleaks/GLClient.git).
