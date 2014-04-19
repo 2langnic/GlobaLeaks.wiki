@@ -6,6 +6,7 @@ Software additions:
 * implemented a JSON API for [ahmia.fi](https://ahmia.fi/search)
   https://github.com/globaleaks/GLBackend/commit/79bb5671f3418ef8c8745bee22617bbfc244b377
 * implemented a simplified first-setup wizard
+* added translations: English (United States), Croatian (Croatia), Slovak, Norwegian Bokmål (Norway), Portuguese (Portugal), Swedish
 
 The following is the comprehensive list of closed tickets:
 * https://github.com/globaleaks/GlobaLeaks/issues/793
