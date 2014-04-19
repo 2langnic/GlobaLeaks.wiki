@@ -98,32 +98,22 @@ The following is the comprehensive list of closed tickets:
 * implemented UI to view/delete custom uploaded files.
 * added authentication over file download and collection download
 
-## 2.28.3
+## 2.28
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/698
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/696
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/697
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/695
-
-## 2.27.25
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/690
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/603
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/497
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/568
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/576
-
-## 2.27.20
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/629
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/630
-
-## 2.27.15
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/656
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/658
-
-## 2.27.14
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/560
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/338
-
-## 2.27.13
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/620
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/576
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/629
@@ -133,35 +123,21 @@ The following is the comprehensive list of closed tickets:
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/547
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/647
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/648
-
-## 2.27.12
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/630
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/629
-
-## 2.27.11
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/635
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/625
-
-## 2.27.4
 * added new translations (Serbian, Serbian@latin, German)
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/631
-
-## 2.27.3
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/597
-
-## 2.27.2
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/612
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/596
-
-## 2.27.1
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/566
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/611
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/613
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/617
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/614
 * added Czech translation
-
-## 2.27
 * addressed issue https://github.com/globaleaks/GlobaLeaks/issues/598
 * Add some code useful for debugging memory leaks and such https://github.com/globaleaks/GLBackend/commit/31d846fef388b14463dd30ba1ccf4e7f7c695901
 
