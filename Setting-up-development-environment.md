@@ -56,7 +56,6 @@ Set up a virtualenv called _glenv_ and install GLBackend's dependencies with the
     virtualenv -p python2.7 glenv
     source glenv/bin/activate
     pip install -r GLBackend/requirements.txt
-    export PYTHONPATH=`pwd`
 
 ### Starting GlobaLeaks on Development Environment
 
