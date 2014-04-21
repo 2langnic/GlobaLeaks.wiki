@@ -82,10 +82,10 @@ The debian repository is then signed using the method described in the [securing
 The PGP key being used is the following:
 
 ```
-pub   4096R/24045008 2013-04-16 [expires: 2014-04-16]
+pub   4096R/24045008 2013-04-16 [expires: 2016-04-07]
       Key fingerprint = B353 922A E445 7748 559E  7778 32E6 7926 2404 5008
 uid                  GlobaLeaks software signing key <info@globaleaks.org>
-sub   4096R/9D111F84 2013-04-16 [expires: 2014-04-16]
+sub   4096R/9D111F84 2013-04-16 [expires: 2016-04-07]
 ```
 
 ### Python Dependency Downloading
