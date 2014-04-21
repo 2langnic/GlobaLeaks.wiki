@@ -25,10 +25,10 @@ If you need to install it anyway and you know what you are doing:
 ## Server Sizing
 
 GlobaLeaks does need to have a dedicated server to properly and securely run with enough resources.
-Depending on the [[Architecture]] you may need one or two server to be allocated to GlobaLeaks.
-The two server architecture require that you use different datacenters for the two hosting.
+Depending on the [[Architecture]] you may need one or two servers to be allocated to GlobaLeaks.
+The two-server architecture requires that you use different datacenters for the two hostings.
 
-As minimum confiration requirements we suggest:
+As minimum configuration requirements we suggest:
 - CPU: Dual core 2.0ghz 
 - RAM: 4GB
 - HD : 40GB
