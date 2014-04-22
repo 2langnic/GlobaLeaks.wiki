@@ -1,4 +1,5 @@
 In order to upgrade GlobaLeaks the following commands should in general work:
+
     apt-get update && apt-get install globaleaks
 
 Upgrading version before 2.60 will need the following commds to be executed:    
