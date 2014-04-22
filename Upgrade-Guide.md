@@ -1,8 +1,8 @@
-In order to upgrade GlobaLeaks the following commands should in general work:
+In order to upgrade GlobaLeaks the following commands should (in general) work:
 
     apt-get update && apt-get install globaleaks
 
-Upgrading version before 2.60 will need the following commds to be executed:    
+Upgrading versions before 2.60 will need the following commads to be executed:    
 
     gpg --refresh-keys --keyserver pgp.mit.edu
     gpg --export --armor 24045008 | apt-key add -
