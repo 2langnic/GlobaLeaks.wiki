@@ -64,7 +64,7 @@ You may **commit and tag GLClient** with:
     
     git commit -a -m "commit before new tag message"
     git push origin
-    git tag -s v0.1 -m 'globaleaks version 0.1'
+    git tag -s v0.1 -m 'globaleaks version 0.1' -u
     git push origin --tags
 
 And on the build machine rebuild it with:
@@ -106,7 +106,7 @@ To complete you may **commit and tag GLBackend** with:
 
     git commit -a -m "commit before new tag message"
     git push origin
-    git tag -s v0.1 -m 'globaleaks version 0.1'
+    git tag -s v0.1 -m 'globaleaks version 0.1' -u
     git push origin --tags
 
 ## Step by Step GlobaLeaks Release Packaging
