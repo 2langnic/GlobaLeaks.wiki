@@ -41,7 +41,7 @@ We currently use the following encryption libraries for various means:
 We plan to further improve the use of data encryption in globaleaks during our future developments that are reported below.
 
 ##### Client Side OpenPGP.js Encryption
-We want to integrated support for PGP encryption directly into the Browser as a way to further improve the security but especially to reduce the complexity of use of PGP. We plan to use [OpenPGP.js](http://openpgpjs.org) and that's going to be a major implementation.
+We want to integrated support for PGP encryption directly into the Browser as a way to further improve the security but especially to reduce the complexity of use of PGP. We plan to use [OpenPGP.js](http://openpgpjs.org) and that's going to be a major implementation. Here the [Draft Security Model](https://docs.google.com/a/apps.globaleaks.org/document/d/1L8yVgarISeIxIvsFgoT3cF1MYzhEa6YyZzOAsAvR-yY/edit#heading=h.45ldo2cp1o25) for the client-side encryption, to be done in a multi-step, configurable security model.
 
 ##### Remove GnuPG in place of pure python OpenPGP stack
 We want to switch to a pure python implementation of OpenPGP (server-side) in order to reduce the dependencies and to further improve the security of our apparmor sandbox .
@@ -52,7 +52,7 @@ We want to integrate Linux's [LuKS disk encryption](https://github.com/globaleak
 ) in order to have protection of all the data in /var/globaleaks/ .
 
 ##### Entropy Improvements
-We want to [improve the entropy](https://github.com/globaleaks/GlobaLeaks/issues/720) by using Havege Algorithm 
+We want to [improve the entropy](https://github.com/globaleaks/GlobaLeaks/issues/720) by using Havege Algorithm
 
 ##### Swap Encryption
 We want to [Encrypt the Swap](https://github.com/globaleaks/GlobaLeaks/issues/843) automatically in order to further reduce possible attacks caused by memory pressure
