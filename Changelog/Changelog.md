@@ -1,4 +1,4 @@
-## TO-BE 2.60 (April XX, 2014)
+## 2.60 (April 22, 2014)
 
 This release solve thes issues spotted by [LeastAuthority](https://leastauthority.com/) code audit: https://github.com/globaleaks/GlobaLeaks/wiki/LeastAuthority-Report
 
