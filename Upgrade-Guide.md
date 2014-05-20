@@ -9,7 +9,7 @@ When an upgrade of the pip python dependency is needed, globaleaks will tell you
 
 Upgrading versions before 2.60 will need the following commads to be executed:    
 
-    gpg --refresh-keys --keyserver pgp.mit.edu
+    gpg --refresh-keys
     gpg --export --armor 24045008 | apt-key add -
     apt-get update && apt-get install globaleaks
     rm -rf /tmp/pip-build-root/
