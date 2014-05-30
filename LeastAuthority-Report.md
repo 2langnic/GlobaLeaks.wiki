@@ -1,7 +1,7 @@
 GlobaLeaks has received a first source code audit conducted by [LeastAuthority](https://leastauthority.com/). The audit has been done in Q1 2014 and was sponsored by the [Open Technology Fund (RFA)](https://www.opentechfund.org/). 
 The penetration test yielded an overall of 11 issues along with several additional design and implementation suggestions.
 
-The complete report is available at: [TODO](TODO)
+The complete report is available at: [LeastAuthority-GlobaLeaks-Pentest-Report.pdf](https://drive.google.com/file/d/0B6tQ4kKC2rLzWU93ck5WTUFDSmc/edit?usp=sharing)
 
 All of the security issues identified has been properly fixed, discussing with LeastAuthority the approach being used to solve the problems.
 
