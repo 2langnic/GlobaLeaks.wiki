@@ -13,7 +13,7 @@ GlobaLeaks is an Open Source software released under Free [Affero GPL License](h
 
 GlobaLeaks makes use of a plethora of selected Open Source Software. For the list of software used in GlobaLeaks refer to [[Open Source Software]].
 
-If you need help write us to support@logioshermes.org or come on irc.oftc.net #globaleaks
+If you need help write send your inquiry to the GlobaLeaks Mailing List [globaleaks-talk@lists.globaleaks.org](http://lists.globaleaks.org/listinfo/globaleaks-talk), chat on irc.oftc.net #globaleaks or [Contact Us Directly](http://logioshermes.org/home/about-mission/) if you want to talk privately.
 
 # GlobaLeaks Documentation
 The following sections represent GlobaLeaks documentation:
