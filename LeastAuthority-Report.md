@@ -3,6 +3,8 @@ The penetration test yielded an overall of 11 issues along with several addition
 
 The complete report is available at: [LeastAuthority-GlobaLeaks-Pentest-Report.pdf](https://drive.google.com/file/d/0B6tQ4kKC2rLzWU93ck5WTUFDSmc/edit?usp=sharing)
 
+A Blog Post about it is available on [Least Authority Website](https://leastauthority.com/blog/least_authority_performs_security_audit_for_globaleaks.html) .
+
 All of the security issues identified has been properly fixed, discussing with LeastAuthority the approach being used to solve the problems.
 
 In the following we list all issues with their status and reference to GitHub commits if available.
