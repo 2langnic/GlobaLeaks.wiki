@@ -26,7 +26,7 @@ If you are running Ubuntu 12.04 the install procedure is very simple. You will j
 ```
 # Run the GlobaLeaks Ubuntu 12.04 install script
 apt-get install curl
-curl https://raw.github.com/globaleaks/GlobaLeaks/master/scripts/install-ubuntu-12_04.sh > install-ubuntu-12_04.sh
+curl https://raw.githubusercontent.com/globaleaks/GlobaLeaks/master/scripts/install-ubuntu-12_04.sh
 chmod +x install-ubuntu-12_04.sh
 ./install-ubuntu-12_04.sh
 ```
