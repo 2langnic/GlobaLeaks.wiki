@@ -4,22 +4,7 @@ Before starting installing be sure to have read and satisfied the [[Technical Re
 
 If you are installing on a Virtual Server, please read [OpenVZ Special Requirement](https://github.com/globaleaks/GlobaLeaks/wiki/Technical-requirements#openvz-special-requirements-nat)
 
-### STEP 1 - Install Tor
-You must install Tor to properly expose GlobaLeaks as a Tor Hidden Service (HS)
-
-To install it read the procedure for [Tor Debian](https://www.torproject.org/docs/debian) installation howto or shortly (replacing DISTRIBUTION with your Debian distribution):
-```
-apt-get update
-apt-get install python-software-properties
-add-apt-repository 'deb http://deb.torproject.org/torproject.org precise main'
-gpg --keyserver x-hkp://pool.sks-keyservers.net --recv-keys 0x886DDD89
-gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | apt-key add -
-apt-get update
-apt-get install tor tor-geoipdb curl
-update-rc.d tor defaults # Set tor to automatically start on-boot
-```
-
-### STEP 2 - Install GlobaLeaks
+### STEP 1 - Install GlobaLeaks
 Now you are going to install globaleaks, all of the operations must be run as root.
 
 If you are running Ubuntu 12.04 the install procedure is very simple. You will just have to run a script that will securely upgrade your version of pip (to 1.3) and install the required python dependencies via pip.
@@ -32,7 +17,7 @@ chmod +x install-ubuntu-12_04.sh
 ```
 Now GlobaLeaks is installed and all it's own data (db, files, logs) are written in **/var/globaleaks** directory.
 
-### STEP 3 - Configure Tor
+### STEP 2 - Configure Tor
 You must configure Tor to make GlobaLeaks working properly
 
 Add configuration to support our Network Sandboxing configuration:
@@ -49,7 +34,7 @@ This step will enable Tor listening on:
 * **9040/tcp** for TransPort (where iptables's driven network sandbox will redirect all possible connection leaks of globaleaks)
 * **5353/udp** for DNS query (where iptables's driven network sandbox will redirect all dns query of globaleaks)
  
-### STEP 4 - Create Your Hidden Service
+### STEP 3 - Create Your Hidden Service
 
 To configure Tor HS you must:
 * Add to /etc/tor/torrc two additional configuration line 
@@ -82,7 +67,7 @@ This URL will let your globaleaks to became immediately accessible from Tor and 
 
     Example: http://2rwejhgkn3c2z56g.tor2web.org (or your own or .tor2web.fi or .tor2web.blutmagie.de)
 
-### STEP 5 - Start GlobaLeaks
+### STEP 4 - Start GlobaLeaks
 Now start GlobaLeaks and check in the output that the application is starting properly.
 ```
 /etc/init.d/globaleaks start
@@ -92,12 +77,5 @@ Please note that starting up globaleaks, will enforce with iptables:
 * **network sandboxing** for user "globaleaks (all process's connections established by software running as user "globaleaks" are forced to go trough Tor)
 * **firewall rules** for listening port of globaleaks 8082/tcp
 
-### STEP 6 - Configure GlobaLeaks
+### STEP 5 - Configure GlobaLeaks
 Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
-
-### STEP 7 - Setup GlobaLeaks to run automatically
-When all the previous steps are fine and you are confident with the configuration, GlobaLeaks can be configured to start automatically on boot
-
-```
-update-rc.d globaleaks defaults # Set globaleaks to automatically start on-boot
-```
