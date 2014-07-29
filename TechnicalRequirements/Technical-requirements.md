@@ -3,11 +3,13 @@ Below are the technical requirements to be satisfied by a GlobaLeaks installatio
 You should carefully satisfy each of them, as described in following sections
 
 ## Operating System
-While GlobaLeaks is designed to run over multiple operating systems, we officially support now a specific version of Linux:
+While GlobaLeaks is designed to run over multiple operating systems, we officially support now a specific versions of Linux:
 * [Ubuntu 12.04 LTS](http://releases.ubuntu.com/precise/)
-In the near future, we hope to be able to support other linux flavours.
+* [Ubuntu 14.04 LTS](http://releases.ubuntu.com/trusty/)
 
-You are advised to use one of these Linux distributions in order to achive better compatibility and reliability purposes.
+In the near future, we hope to be able to support other linux flavors.
+
+You are advised to use one of these Linux distributions in order to achieve better compatibility and reliability purposes.
 
 If for whatever reason you would like to experiment GlobaLeaks on another Linux distribution, be advised that you need at least Python 2.7 and AppArmor support, so you may encounter packaging-related issue.
 
