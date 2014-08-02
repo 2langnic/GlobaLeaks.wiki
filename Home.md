@@ -24,7 +24,7 @@ The following sections represent GlobaLeaks documentation:
 * [Setup Guide](https://github.com/globaleaks/GlobaLeaks/wiki#setup_guide) section provides setup guidelines
 * [Software Security](https://github.com/globaleaks/GlobaLeaks/wiki#software-security) section provides description of Globaleaks security features
 * [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#software-development) section documents Globaleaks Software development
-* [Our Infrastructure](https://github.com/globaleaks/GlobaLeaks/wiki#our-infrastructure) section describes our own development architecture
+* [Infrastructure](https://github.com/globaleaks/GlobaLeaks/wiki#infrastructure) section describes our own development architecture
 
 ## Setup Guide
 The following documents are the technical and operational corpus for setting up a GlobaLeaks based Whistleblowing Site by someone with basic Linux knowledge:
@@ -84,7 +84,7 @@ GlobaLeaks codebase is keept continously under Unit Testing thanks to the [Travi
 ### Release Procedure 
  * [[Release Procedure]] on how to prepare and release a GlobaLeaks version.
 
-## Our Infrastructure
+## Infrastructure
 
 In GlobaLeaks we make use of a set of Cloud Services and of an own Linux Server to manage various stuff related to the project.
 
