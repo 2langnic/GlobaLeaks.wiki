@@ -18,5 +18,5 @@ Upgrading versions before 2.60 will need the following commads to be executed:
 
 To safely backup a GlobaLeaks installation, being able to restore it after upgrade if something went wrong,  before upgrading type the following commands:
 
-    tar zcvf /tmp/globaleaks-data-backup-pre-upgrade.tar.gz /var/globaleaks/ /etc/default/globaleaks
-    tar zcvf /tmp/globaleaks-package-backup-pre-upgrade.tar.gz /var/cache/apt/archives/globaleaks*   
+    tar zcvfp /tmp/globaleaks-data-backup-pre-upgrade.tar.gz /var/globaleaks/ /etc/default/globaleaks
+    tar zcvfp /tmp/globaleaks-package-backup-pre-upgrade.tar.gz /var/cache/apt/archives/globaleaks*   
