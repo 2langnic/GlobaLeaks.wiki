@@ -15,6 +15,8 @@ GlobaLeaks makes use of a plethora of selected Open Source Software. For the lis
 
 If you need help write send your inquiry to the GlobaLeaks Mailing List [globaleaks-talk@lists.globaleaks.org](http://lists.globaleaks.org/listinfo/globaleaks-talk), chat on irc.oftc.net #globaleaks or [Contact Us Directly](http://logioshermes.org/home/about-mission/) if you want to talk privately.
 
+For Bitcoin donation send you BTC to 1D1pTHEjRiGg1UEZxZRj46yMjapxhc6PZp .
+
 # GlobaLeaks Documentation
 The following sections represent GlobaLeaks documentation:
 
