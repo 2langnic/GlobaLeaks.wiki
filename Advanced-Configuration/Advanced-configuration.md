@@ -206,6 +206,8 @@ Below all the Command Line Options to start GlobaLeaks
 | --ram-disk | None | Optionally specify a path used by GnuGP operations
 
 ## GlobaLeaks widget
+On various circumstances it would be necessary to open globaleaks from an existing website and on such situations it would be interesting to exploit iframe capabilities in order to prevent user access to be logged into browsers history. To this aim the following widget has been designed.
+The idea at the base is really simple; to make use of it you need to embed a simple javascript on your page and then include (and style as you prefer) a link that when clicked will run GlobaLeaks inside an iframed page.
 
 The code snippet to deploy is:
 ```
