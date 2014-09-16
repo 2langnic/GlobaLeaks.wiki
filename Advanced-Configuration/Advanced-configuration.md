@@ -2,6 +2,7 @@ This section show how advanced users could tweak advanced globaleaks settings by
 * [Init Script Settings](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#init-script-settings)
 * [Command Line Arguments](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#command-line-arguments)
 * [GlobaLeaks Widget](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#globaleaks-widget)
+* [Cover Traffic Widget](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#globaleaks-widget)
 
 ## Init Script Settings
 ### Data Settings
@@ -204,6 +205,28 @@ Below all the Command Line Options to start GlobaLeaks
 | --kill | if not specified sends 0 signal | Kill running globaleaks |
 | --ram-disk | None | Optionally specify a path used by GnuGP operations
 
+## GlobaLeaks widget
+
+The code snippet to deploy is:
+```
+<script type="text/javascript">
+function globaleaks(url) {
+    document.body.style.height = "97%";
+    document.body.style.width = "97%";
+    document.body.style.margin = "0 auto";
+    document.body.style.border = "0";
+    document.body.innerHTML='' +
+        '<iframe src="' + url + '" height="100%" width="100%" frameBorder="0">' +
+        '    Your browser does not support inline frames.' +
+        '</iframe>';
+}
+</script>
+
+Then from the existing initiative site you would be able to include a link like the following:
+```
+<a href="javascript:globaleaks('https://www.globaleaks.org')">Blow the Whistle!</a>
+```
+
 ## Cover traffic widget
 
 It is possible to generate cover traffic to your GlobaLeaks node by embedding a widget on various websites.
@@ -215,6 +238,3 @@ The code snippet to deploy it is:
 ```
 <iframe src="https://myleaksite.tor2web.org/antanistaticmap/decoy.html"></iframe>
 ```
-
-## GlobaLeaks Widget
-aaa
