@@ -9,3 +9,7 @@
  * [Command Line Arguments](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#command-line-arguments)
     * [Options](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#options)
     * [Default Settings](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#default-settings)
+
+* [GlobaLeaks Widget](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#globaleaks-widget)
+
+* [Cover Traffic Widget](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#globaleaks-widget)
