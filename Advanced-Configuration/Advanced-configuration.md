@@ -213,12 +213,12 @@ The code snippet to deploy is:
 ```
 <script type="text/javascript">
 function globaleaks(url) {
-    document.body.style.height = "97%";
-    document.body.style.width = "97%";
-    document.body.style.margin = "0 auto";
-    document.body.style.border = "0";
+    document.body.style.margin = "0";
+    document.body.style.padding = "0";
+    document.body.style.height = "100%";
+    document.body.style.border =  "none";
     document.body.innerHTML='' +
-        '<iframe src="' + url + '" height="100%" width="100%" frameBorder="0">' +
+        '<iframe src="' + url + '" height="100%" width="100%" frameBorder="0" style="overflow-y: auto; overflow-x: hidden;">' +
         '    Your browser does not support inline frames.' +
         '</iframe>';
 }
