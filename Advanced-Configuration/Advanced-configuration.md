@@ -1,6 +1,7 @@
 This section show how advanced users could tweak advanced globaleaks settings by explaining:
 * [Init Script Settings](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#init-script-settings)
 * [Command Line Arguments](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#command-line-arguments)
+* [GlobaLeaks Widget](https://github.com/globaleaks/GlobaLeaks/wiki/Advanced-configuration#globaleaks-widget)
 
 ## Init Script Settings
 ### Data Settings
@@ -214,3 +215,5 @@ The code snippet to deploy it is:
 ```
 <iframe src="https://myleaksite.tor2web.org/antanistaticmap/decoy.html"></iframe>
 ```
+
+## GlobaLeaks Widget
