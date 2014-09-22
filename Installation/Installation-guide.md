@@ -10,9 +10,9 @@ Now you are going to install globaleaks, all of the operations must be run as ro
 If you are running Ubuntu 12.04 or 14.04 the install procedure is very simple. You will just have to run a script that will securely upgrade your version of pip (to 1.3) and install the required python dependencies via pip.
 ```
 # Run the GlobaLeaks Ubuntu 12.04/14.04 install script
-wget https://raw.githubusercontent.com/globaleaks/GlobaLeaks/master/scripts/install-ubuntu.sh >> install-ubuntu.sh
-chmod +x install-ubuntu.sh
-./install-ubuntu.sh
+wget https://raw.githubusercontent.com/globaleaks/GlobaLeaks/master/scripts/install.sh
+chmod +x install.sh
+./install.sh
 ```
 Now GlobaLeaks is installed and all it's own data (db, files, logs) are written in **/var/globaleaks** directory.
 
