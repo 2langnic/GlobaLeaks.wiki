@@ -1,3 +1,34 @@
+## 2.60.16 (September 25, 2014)
+
+This release includes the following new translations:
+Chinese, Greek, Latvian, Polish, Thai, Turkish
+
+The following is the comprehensive list of closed tickets:
+https://github.com/globaleaks/GlobaLeaks/issues/829
+https://github.com/globaleaks/GlobaLeaks/issues/761
+https://github.com/globaleaks/GlobaLeaks/issues/778
+https://github.com/globaleaks/GlobaLeaks/issues/868
+https://github.com/globaleaks/GlobaLeaks/issues/871
+https://github.com/globaleaks/GlobaLeaks/issues/873
+https://github.com/globaleaks/GlobaLeaks/issues/878
+https://github.com/globaleaks/GlobaLeaks/issues/879
+https://github.com/globaleaks/GlobaLeaks/issues/881
+https://github.com/globaleaks/GlobaLeaks/issues/882
+https://github.com/globaleaks/GlobaLeaks/issues/885
+https://github.com/globaleaks/GlobaLeaks/issues/887
+https://github.com/globaleaks/GlobaLeaks/issues/890
+https://github.com/globaleaks/GlobaLeaks/issues/893
+https://github.com/globaleaks/GlobaLeaks/issues/926
+https://github.com/globaleaks/GlobaLeaks/issues/933
+https://github.com/globaleaks/GlobaLeaks/issues/936
+https://github.com/globaleaks/GlobaLeaks/issues/943
+https://github.com/globaleaks/GlobaLeaks/issues/949
+https://github.com/globaleaks/GlobaLeaks/issues/950
+https://github.com/globaleaks/GlobaLeaks/issues/951
+https://github.com/globaleaks/GlobaLeaks/issues/953
+https://github.com/globaleaks/GlobaLeaks/issues/959
+https://github.com/globaleaks/GlobaLeaks/issues/960
+
 ## 2.60 (April 22, 2014)
 
 This release solve thes issues spotted by [LeastAuthority](https://leastauthority.com/) code audit: https://github.com/globaleaks/GlobaLeaks/wiki/LeastAuthority-Report
