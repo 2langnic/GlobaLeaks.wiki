@@ -4,7 +4,6 @@ This release includes the following new translations:
 Chinese, Greek, Latvian, Polish, Thai, Turkish
 
 The following is the comprehensive list of closed tickets:
-https://github.com/globaleaks/GlobaLeaks/issues/829
 https://github.com/globaleaks/GlobaLeaks/issues/761
 https://github.com/globaleaks/GlobaLeaks/issues/778
 https://github.com/globaleaks/GlobaLeaks/issues/868
