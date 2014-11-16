@@ -54,7 +54,7 @@ This email account needs to be available and the respective SMTP server must sup
 
 ## Logo Image
 You should have someone capable with design and communication to design a logo for your node.
-The log should 140x140 pixel in PNG format.
+The logo should 140x140 pixel in PNG format.
 
 ## Linux Skills
 To setup and maintain GlobaLeaks you should have some basic Linux skills with practice in installing packages, upgrading it, running web servers, basic debugging and email log analysis.
