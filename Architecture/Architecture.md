@@ -1,5 +1,3 @@
-Last update: 19/Jan/2014
-
 # Glossary
 
 The following text contains terms also described in [GlobaLeaks Glossary] (https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
@@ -12,16 +10,9 @@ The main characteristics GL is based on are: flexibility, security and privacy.
 
 GL is enough flexible to fit most use cases having different security requirements, and is extendable and easily upgraded by pluggable additions, called Plugins.
 
-GlobaLeaks is made up of two main software components:
-* GLBackend: server side
-* GLClient: client interface
-
-The following depicts GL's architecture and communication flow:
-![Architecture image](https://globaleaks.org/Architecture.png)
-
 Users who submit materials are the Whistleblowers, and users receiving the submitted materials are the Receivers.
 A submission is composed by Fields and Files.
-When a submission enter the software, GLBackend instantiates one Tip for each Receiver; it also generate an additional private Tip for the Whistleblower.
+When a submission enter the software, the backend instantiates one Tip for each Receiver; it also generate an additional private Tip for the Whistleblower.
 Tips have a limited lifetime, during which, the Node stores the submitted Files.
 
 ## Workflow
@@ -31,28 +22,28 @@ The completed Submission is then transformed in a Tip.
 The software crafts a Receipt which is served to the the Whistleblower, in order to him being able to follow up his Submission. In fact, the Receipt works like a password, allowing the Whistleblower to access the Tip, to upload new Files related to it, to write and read Comments.
 All the Receivers configured for the specific Context receive a Notificaton about the new Tip, and they can download the Files associated to the it. Receivers can also write comments in the Tip, that will be visibile to all the elements accessing to the same Tip.
 
-## GLBackend
+## backend/
 
 This component exposes an HTTP API interface that enables communication between Wistleblowers and Receivers.
 
 Here reside the logic for handling new submissions from Whistleblowers, the notification of such submission to the Receivers and the interaction between Receivers and Whistleblowers.
 Such HTTP API give access Node Administrators to the configuration of the GL node.
 
-GLBackend will make available such server as a Tor Hidden Service and will communicate only through Tor, guaranteeing location anonymity of the exposed service.
+The backend will make available such server as a Tor Hidden Service and will communicate only through Tor, guaranteeing location anonymity of the exposed service.
 
-GLBackend is the server side software of GL. It exposes a REST interface that allows applications to interact with it.
+The backend exposes a REST interface that allows applications to interact with it.
 The functionality of Submission, Tip page, Administrative services, overview services, Notification settings.
-GLBackend should be flexible enough to properly run also if some components are removed (e.g., if a Notification or Delivery component is disabled).
+The backend should be flexible enough to properly run also if some components are removed (e.g., if a Notification or Delivery component is disabled).
 
-## GLClient
+## client/
 
-This is the client interface to GlobaLeaks. It is a client side web application that talks to GLBackend via HTTP requests. This is the user interface available for Whistleblowers, Receivers and Node Administrators interacting with GlobaLeaks.
+This is the client interface to GlobaLeaks. It is a client side web application that talks to the backend via HTTP requests. This is the user interface available for Whistleblowers, Receivers and Node Administrators interacting with GlobaLeaks.
 
 # GlobaLeaks Elements
 
 ## Node
 
-An instance of the GLBackend is called Node.  
+A Node is the instance.  
 Three different user roles exist in a Node: the WhistleBlowers, Receivers and NodeAdmin.
 
 Node duties are the following:
@@ -68,10 +59,10 @@ A Node can serve one or more Contexts. A Context represents the logical descript
 
 ### Whistleblower
 
-Also known as **source**, is the person running a GLClient and having some data to submit in an appropriate Context. A Whistleblower performs a Submission by compiling a Form including all the required data and eventually
+Also known as **source**, is the person running a globaleaks client and having some data to submit in an appropriate Context. A Whistleblower performs a Submission by compiling a Form including all the required data and eventually
 attaching some evidence files. Once the Submission is completed, the Whistleblower receives a
 Receipt that he could use to access the Submission to further modify and update it. The
-interface provided by the GLBackend to the Whistleblower to update and modify the submission
+interface provided by the backend to the Whistleblower to update and modify the submission
 is called Tip, and it enables the Whistleblower to interact (anonymously) with its Receivers
 by permitting communication by means of Submission's Comments.
 
@@ -85,10 +76,10 @@ It manage the service in the Linux system where it run, and manage the applicati
 
 Receiver is the final recipient of the submission process. He would be either someone competent and skilled about whistleblowing or just an interested person in the context; it depends on the respective initiative working model.
 
-A Receiver receives a communication about the presence of a new Tip available on the Node and ready to be consulted. This communication is called Notification, and if the Tip is locally delivered, the Receiver using GLClient can read the Tip.
+A Receiver receives a communication about the presence of a new Tip available on the Node and ready to be consulted. This communication is called Notification, and if the Tip is locally delivered, the Receiver using a globaleaks client can read the Tip.
 Through his personal Tip, a Receiver is enabled to comment submitted material. The Comments are available in the Tip, for the whistleblower and for the Receivers related to the tip, this action may helps collaborative review and feedback exchange about the submitted infos. 
 
-A Receiver uses GLClient to access the Node and their Preferences page. 
+A Receiver uses the client to access the Node and their Preferences page. 
 
 We believe it is important to choose Receiver recognized for their knowledge in the Context.
 
@@ -114,7 +105,7 @@ regular expression*.
 ## Fields
 
 This is the contextual data associated with a submission.
-Fields are provided through an API that enables GLClients to render them with a name and a
+Fields are provided through an API that enables the client to render them with a name and a
 description. Clients can optionally provide an additional Field with a submission identifier
 client-side generated during the Files upload phase.
 
@@ -141,7 +132,7 @@ The text configurable by the Admin interface are:
   * Node Name (used in the notification template, and in every page)
   * Node Description (used in the starting page)
 
-Other texts represented in the UI are writted in the HTML pages of the webapp, therefore, need to update the client code to customize them (refer to [Customize GLClient](https://github.com/globaleaks/GlobaLeaks/wiki/Customization-guide#customize-glclient)) 
+Other texts represented in the UI are writted in the HTML pages of the webapp, therefore, need to update the client code to customize them. 
 
 ## Capabilities
 
@@ -166,7 +157,7 @@ context,receive notification, and login in to the Node in order to check their a
 Notification is the procedure of notifying a Receiver that a new Tip is available.
 The update of the Tip status may also be notified (new comment, new folder, tip soon to expire,
 etc).
-Notification by default is an email sent by GLBackend, so to support this, the node administrator need to configure a SMTP server with a username and password in the notification module.
+Notification by default is an email, so to support this, the node administrator need to configure a SMTP server with a username and password in the notification module.
 Every notification module may support different communication systems.
 
 Node Administrator can configure the mail templates, using appropriate keyword.
@@ -180,7 +171,7 @@ The keyword available are described in the [Customization Guide(https://github.c
 
 ## GlobaLeaks Node
 
-This is the machine that is running GLBackend software. Such machine will be exposed to the internet as a Tor Hidden Service and all outgoing connections will be proxyed over Tor. This means that this server will have location anonymity.
+This is the machine that is running the globaleaks backend software. Such machine will be exposed to the internet as a Tor Hidden Service and all outgoing connections will be proxyed over Tor. This means that this server will have location anonymity.
 
 It will be the responsibility of such machine to process the incoming submissions from whistleblowers and notify the receivers of said submissions.
 
@@ -196,4 +187,4 @@ The user of GlobaLeaks that accesses it through a tor2web node will not be anony
 
 ## Public Website
 
-This is the public website of the initiative. It will be through such website that the Whistleblower will discover of the initiative, get directions on how to stay safe and get delivered a copy of GLClient software.
+This is the public website of the initiative. It will be through such website that the Whistleblower will discover of the initiative, get directions on how to stay safe and get delivered a copy of the globaleaks client software.
