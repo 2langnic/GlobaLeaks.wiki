@@ -4,6 +4,7 @@ You should carefully satisfy each of them, as described in following sections
 
 ## Operating System
 While GlobaLeaks is designed to run over multiple operating systems, we officially support now a specific versions of Linux:
+* [Debian 7 Wheezy](https://www.debian.org/releases/stable/)
 * [Ubuntu 12.04 LTS](http://releases.ubuntu.com/precise/)
 * [Ubuntu 14.04 LTS](http://releases.ubuntu.com/trusty/)
 
