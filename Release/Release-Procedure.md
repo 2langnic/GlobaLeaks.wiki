@@ -80,7 +80,7 @@ Than you have to commit, tag and rebuild it.
 
 ##### STEP 1.2 - Update the backend
 
-First edit the version described in [globaleaks/__init__.py](https://github.com/globaleaks/GlobaLeaks/blob/master/backend/globaleaks/__init__.py) changing the release tag version:
+First edit the version described in [globaleaks/\_\_init\_\_.py](https://github.com/globaleaks/GlobaLeaks/blob/master/backend/globaleaks/__init__.py) changing the release tag version:
 
 ```bash
     emacs backend/globaleaks/__init__.py
