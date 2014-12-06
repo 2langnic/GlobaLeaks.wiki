@@ -4,9 +4,6 @@ This is the procedure to release a GlobaLeaks software version.
 
 Reference Ticket: https://github.com/globaleaks/GlobaLeaks/issues/95
 
-## Security considerations
-Opsec is important. Consider it when doing a GlobaLeaks release.
-
 ## Step by Step GLClient/GLBackend Release Tagging
 
 ### STEP 0 - Update Translation
