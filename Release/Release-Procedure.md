@@ -4,6 +4,42 @@ This is the procedure to release a GlobaLeaks software version.
 
 Reference Ticket: https://github.com/globaleaks/GlobaLeaks/issues/95
 
+
+### REQUIREMENTS - Setup Release Packaging Environment
+
+On the remote pc you need to:
+
+    git clone https://github.com/globaleaks/GlobaLeaks.git
+    apt-get install mini-dinstall dput
+
+Configure dput
+
+    cat ~/.dput.cf
+
+    [local]
+    method = local
+    incoming = /data/deb/mini-dinstall/incoming
+
+Configure mini-dinstall
+
+    cat ~/.mini-dinstall.conf
+
+    [DEFAULT]
+    architectures = all, i386
+    archivedir = /data/deb/
+    archive_style = flat
+    poll_time = 10
+    extra_keyrings = .gnupg/pubring.gpg
+    verify_sigs = 0
+    mail_to = info@globaleaks.org
+    generate_release = 1
+    release_origin = Hermes
+    release_codename = unstable
+    release_label = GlobaLeaks Debian Repository
+
+    [unstable]
+    release_suite = main
+
 ## Step by Step GLClient/GLBackend Release Tagging
 
 ### STEP 0 - Update Translation
@@ -55,7 +91,7 @@ First edit in GLBackend the version described in [globaleaks/__init__.py](https:
 ```
     __version__ = '0.1'
 
-### STEP 1.3 - Update debian/changelog
+#### STEP 1.3 - Update debian/changelog
 
 Then you will need to update also debian's [[Changelog]] file:
 ```bash 
@@ -63,7 +99,7 @@ Then you will need to update also debian's [[Changelog]] file:
 ```
 
 
-### STEP 1.4 - Add a git tag
+### STEP 2 - Add a git tag
 
 To complete you may **commit and tag GlobaLeaks** with:
 
@@ -72,44 +108,7 @@ To complete you may **commit and tag GlobaLeaks** with:
     git tag -s v0.1 -m 'globaleaks version 0.1' $signing_user
     git push origin --tags
 
-## Step by Step GlobaLeaks Release Packaging
-
-### REQUIREMENTS - Setup Release Packaging Environment
-
-On the remote pc you need to:
-
-    git clone https://github.com/globaleaks/GlobaLeaks.git
-    apt-get install mini-dinstall dput
-
-Configure dput
-
-    cat ~/.dput.cf
-
-    [local]
-    method = local
-    incoming = /data/deb/mini-dinstall/incoming
-
-Configure mini-dinstall
-
-    cat ~/.mini-dinstall.conf
-
-    [DEFAULT]
-    architectures = all, i386
-    archivedir = /data/deb/
-    archive_style = flat
-    poll_time = 10
-    extra_keyrings = .gnupg/pubring.gpg
-    verify_sigs = 0
-    mail_to = info@globaleaks.org
-    generate_release = 1
-    release_origin = Hermes
-    release_codename = unstable
-    release_label = GlobaLeaks Debian Repository
-
-    [unstable]
-    release_suite = main
-
-### STEP 1 - Build GlobaLeaks
+### STEP 3 - Build GlobaLeaks
 
 GlobaLeaks can be built just like any other debian package. Refer to Debian's [New Maintainer Guide](https://www.debian.org/doc/manuals/maint-guide/) for any trouble. 
 
@@ -118,7 +117,7 @@ sudo mk-build-deps -i  # to install build dependencies
 debuild  -us -uc   # to build the debian package (without signature)
 ```
 
-### STEP 2 - Generate a GlobaLeaks image
+### STEP 4 - Generate GlobaLeaks images
 
 This step assumes you have packer installed and available on your `$PATH`. 
 ```bash
