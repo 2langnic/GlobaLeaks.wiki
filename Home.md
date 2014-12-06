@@ -55,10 +55,6 @@ For a general understanding of the project at large, you can read the [GlobaLeak
 
 To setup the build environment you need follow the [Setting Up GlobaLeaks Software Development](https://github.com/globaleaks/GlobaLeaks/wiki/Setting-up-development-environment)
 
-You can subscribe to the following mailing lists to stay in touch:
- * [GlobaLeaks Development](http://lists.globaleaks.org/info/dev) for development
- * [GlobaLeaks Commits](http://lists.globaleaks.org/listinfo/globaleaks-commits) to receive notification of all code commits across all repositories
-
 ### Release Procedure 
  * [[Release Procedure]] on how to prepare and release a GlobaLeaks version.
 
