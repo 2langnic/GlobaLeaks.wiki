@@ -2,9 +2,6 @@
 
 This is the procedure to release a GlobaLeaks software version.
 
-Reference Ticket: https://github.com/globaleaks/GlobaLeaks/issues/95
-
-
 ### REQUIREMENTS - Setup Release Packaging Environment
 
 On the remote pc you need to:
