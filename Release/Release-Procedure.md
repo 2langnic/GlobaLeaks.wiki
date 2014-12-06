@@ -59,8 +59,7 @@ You must first create new tags in the GlobaLeaks tree. Every time either one of 
 
 First edit in GLClient version described in package.json and in bower.json changing the release version:
 
-    cd client
-    emacs package.json
+    emacs client/package.json
 
     {
       ...
@@ -86,7 +85,6 @@ On your local computer you will need to sign the tag of GLBackend too and commit
 First edit in GLBackend the version described in [globaleaks/__init__.py](https://github.com/globaleaks/GLBackend/blob/master/globaleaks/__init__.py) changing the release tag version:
 
 ```bash
-    cd backend
     emacs backend/globaleaks/__init__.py
 ```
     __version__ = '0.1'
