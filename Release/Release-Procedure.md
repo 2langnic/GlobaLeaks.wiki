@@ -40,7 +40,7 @@ Configure mini-dinstall
     [unstable]
     release_suite = main
 
-## Step by Step GLClient/GLBackend Release Tagging
+## Step by Step Release Tagging
 
 ### STEP 0 - Update Translation
 
