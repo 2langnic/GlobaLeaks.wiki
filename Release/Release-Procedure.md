@@ -87,7 +87,7 @@ First edit in GLBackend the version described in [globaleaks/__init__.py](https:
 
 ```bash
     cd backend
-    emacs globaleaks/__init__.py
+    emacs backend/globaleaks/__init__.py
 ```
     __version__ = '0.1'
 
