@@ -36,14 +36,14 @@ You will then by able to preview your template by running GLBackend with:
 
 And then connecting to `127.0.0.1:8082`.
 
-# Build GLClient
+# Build the client
 
     glclient-build -b /path/to/custom_glclient [ -v tag ]
 
-# Deploy GLClient
+# Deploy the client
 
     glclient-build -d /path/to/custom_glclient_build
 
-# Restore GLClient
+# Restore the client
 
     glclient-build -r
