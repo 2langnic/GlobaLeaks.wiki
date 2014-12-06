@@ -20,8 +20,6 @@
   * [Penetration Tests](https://github.com/globaleaks/GlobaLeaks/wiki/Penetration-Tests)
 
 * [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-software-development)
-  * [GLBackend](https://github.com/globaleaks/GLBackend/wiki)
-  * [GLClient](https://github.com/globaleaks/GLClient/wiki)
   * [Unit-Testing](https://github.com/globaleaks/GlobaLeaks/wiki#wiki-unit-testing)
   * [[Release Procedure]]
 
