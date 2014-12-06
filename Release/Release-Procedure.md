@@ -7,21 +7,7 @@ Reference Ticket: https://github.com/globaleaks/GlobaLeaks/issues/95
 ## Security considerations
 Opsec is important. Consider it when doing a GlobaLeaks release.
 
-## Package Testing
-Before releasing an official package is suggested to test the package using the [Packaging and Testing Guide](https://github.com/globaleaks/GLBackend/wiki/Packaging-and-testing-guide)
-
 ## Step by Step GLClient/GLBackend Release Tagging
-
-### REQUIREMENTS - Setup Release Tagging Environment
-
-On the local pc you need to:
-
-    mkdir -p /data/globaleaks
-    cd /data/globaleaks
-
-Install GlobaLeaks Client development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment) .
-
-Install GlobaLeaks Backend development environment following the procedure at [Setting up development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
 
 ### STEP 0 - Update Translation
 
@@ -32,16 +18,16 @@ You must first update the translation strings from transifex and commit them by 
      git commit -a
      git push
 
-### STEP 1 - Tag and Sign a GLClient/GLBackend Github release
+### STEP 1 - Tag and Sign the Release
 
-You must first create new tags for GLClient and GLBackend. Every time either one of these is updated a new incremental tag version must be created. In this example we will use "0.1".
+You must first create new tags in the GlobaLeaks tree. Every time either one of these is updated a new incremental tag version must be created. In this example we will use "0.1".
 
-##### STEP 1.1 - Update GLClient
+##### STEP 1.1 - Update the client
 
 First edit in GLClient version described in package.json and in bower.json changing the release version:
 
-    cd /data/globaleaks/GLClient
-    vi package.json
+    cd client
+    emacs package.json
 
     {
       ...
@@ -50,7 +36,7 @@ First edit in GLClient version described in package.json and in bower.json chang
     }
 
 
-    vi bower.json
+    emacs bower.json
 
     {
       ...
@@ -60,49 +46,29 @@ First edit in GLClient version described in package.json and in bower.json chang
 
 Than you have to commit, tag and rebuild it.
 
-You may **commit and tag GLClient** with:
-    
-    git commit -a -m "commit before new tag message"
-    git push origin
-    git tag -s v0.1 -m 'globaleaks version 0.1' -u $signing_user
-    git push origin --tags
-
-And on the build machine rebuild it with:
-
-    cd /data/globaleaks
-    ./GlobaLeaks/scripts/build-glclient.sh -v "v0.1"
-
-The hash of the new GLClient build will be shown in the output of the command as well as the new .zip filename as follow:
-
-```
-GLClient build is now present in /home/buildbot/GLClient_tmp/glclient_build
-GLClient hash:
-3e76cb71247fe3b26fb19f9201e0dc2b0f700c30430bfa7cd84cc815  /home/buildbot/GLClient_tmp/glclient_build/glclient-v2.23.1.zip
-```
-
 ##### STEP 1.2 - Update GLBackend
 
 On your local computer you will need to sign the tag of GLBackend too and commit it.
 
 First edit in GLBackend the version described in [globaleaks/__init__.py](https://github.com/globaleaks/GLBackend/blob/master/globaleaks/__init__.py) changing the release tag version:
 
-    cd /data/globaleaks/GLBackend
-    vi globaleaks/__init__.py
-
+```bash
+    cd backend
+    emacs globaleaks/__init__.py
+```
     __version__ = '0.1'
 
-Then you will need to update the [[Changelog]] file and the GLBackend version [GLBackend/debian/changelog](https://github.com/globaleaks/GLBackend/blob/master/debian/changelog) with a description of all the changes of the software. Be sure to keep both files aligned. The changelog should be structured as following:
+### STEP 1.3 - Update debian/changelog
 
-    globaleaks ($VERSION_NUMBER) unstable; urgency=low
+Then you will need to update also debian's [[Changelog]] file:
+```bash 
+ $ dch -i 
+```
 
-      * First alpha release of globaleaks
 
-     -- GlobaLeaks software signing key <info@globaleaks.org>  Tue, 16 Apr 2013 12:06:08 +0000
+### STEP 1.4 - Add a git tag
 
-
-It is important that the $VERSION_NUMBER is always different and that the  "GlobaLeaks software signing key <info@globaleaks.org>" is used in the bottom line.
-
-To complete you may **commit and tag GLBackend** with:
+To complete you may **commit and tag GlobaLeaks** with:
 
     git commit -a -m "commit before new tag message"
     git push origin
@@ -115,8 +81,6 @@ To complete you may **commit and tag GLBackend** with:
 
 On the remote pc you need to:
 
-    mkdir -p /data/globaleaks
-    cd /data/globaleaks
     git clone https://github.com/globaleaks/GlobaLeaks.git
     apt-get install mini-dinstall dput
 
@@ -148,27 +112,22 @@ Configure mini-dinstall
     [unstable]
     release_suite = main
 
-### STEP 1 - Build GlobaLeaks Package
+### STEP 1 - Build GlobaLeaks
 
-Now login to your shiny build machine and run the script inside of the GlobaLeaks repository.
+GlobaLeaks can be built just like any other debian package. Refer to Debian's [New Maintainer Guide](https://www.debian.org/doc/manuals/maint-guide/) for any trouble. 
 
-Now run the build script:
+```bash
+sudo mk-build-deps -i  # to install build dependencies
+debuild  -us -uc   # to build the debian package (without signature)
+```
 
-    cd /data/globaleaks/
-    ./GlobaLeaks/scripts/build-glbackend.sh -v "v0.1"
+### STEP 2 - Generate a GlobaLeaks image
 
-This will create the build for the tag v0.1.
-
-### STEP 2 - Test GlobaLeaks Package
-
-Actually no test has been defined
-
-### STEP 3 - Add GlobaLeaks Package to repository and sign it
-
-    cd /data/globaleaks/
-    ./GlobaLeaks/scripts/sign-release.sh
-
-
+This step assumes you have packer installed and available on your `$PATH`. 
+```bash
+$ cd appliance/platform-version/
+$ /path/to/packer build -var deb=/path/to/globaleaks_*.deb template.json
+```
 
 ### GlobaLeaks Release Announcment Procedure
 * Prepare email message for announcement
