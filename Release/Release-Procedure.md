@@ -44,9 +44,9 @@ Configure mini-dinstall
 
 ### STEP 0 - Update Translation
 
-You must first update the translation strings from transifex and commit them by running the following commands over the GLClient source code directory:
+You must first update the translation strings from transifex and commit them by running the following commands over the client source code directory:
 
-     cd GLClient
+     cd client
      grunt updateTranslations
      git commit -a
      git push
@@ -78,11 +78,9 @@ First edit in GLClient version described in package.json and in bower.json chang
 
 Than you have to commit, tag and rebuild it.
 
-##### STEP 1.2 - Update GLBackend
+##### STEP 1.2 - Update the backend
 
-On your local computer you will need to sign the tag of GLBackend too and commit it.
-
-First edit in GLBackend the version described in [globaleaks/__init__.py](https://github.com/globaleaks/GLBackend/blob/master/globaleaks/__init__.py) changing the release tag version:
+First edit the version described in [globaleaks/__init__.py](https://github.com/globaleaks/GlobaLeaks/blob/master/backend/globaleaks/__init__.py) changing the release tag version:
 
 ```bash
     emacs backend/globaleaks/__init__.py
