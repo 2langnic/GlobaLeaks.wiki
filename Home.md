@@ -20,7 +20,6 @@ The following sections represent GlobaLeaks documentation:
 
 * [Glossary](https://docs.google.com/a/evilaliv3.org/document/d/1niYFyEar1FUmStC03OidYAIfVJf18ErUFwSWCmWBhcA/pub) section describes GlobaLeaks jargon
 * [Architecture](https://docs.google.com/a/evilaliv3.org/document/d/1SMSiAry7x5XY9nY8GAejJD75NWg7bp7M1PwXSiwy62U/pub) section defines GlobaLeaks security architecture
-* [API](http://docs.globaleaks.apiary.io/) section defines the API shared between GLBackend and GLClient
 * [Setup Guide](https://github.com/globaleaks/GlobaLeaks/wiki#setup_guide) section provides setup guidelines
 * [Software Security](https://github.com/globaleaks/GlobaLeaks/wiki#software-security) section provides description of Globaleaks security features
 * [Software Development](https://github.com/globaleaks/GlobaLeaks/wiki#software-development) section documents Globaleaks Software development
@@ -47,7 +46,6 @@ Listed in the following are the documents relevant to the GlobaLeaks security an
 * [Security Awareness](https://github.com/globaleaks/GlobaLeaks/wiki/Security-Awareness) and privacy warning on the user interface
 
 ## Software Development
-GlobaLeaks development is split into two repositories: [GLBackend](https://github.com/globaleaks/GLBackend.git) and [GLClient](https://github.com/globaleaks/GLClient.git).
 
 The first thing to look at, in order to understand the jargon used across the
 project, is the [Glossary](https://github.com/globaleaks/GlobaLeaks/wiki/Glossary).
@@ -60,26 +58,6 @@ To setup the build environment you need follow the [Setting Up GlobaLeaks Softwa
 You can subscribe to the following mailing lists to stay in touch:
  * [GlobaLeaks Development](http://lists.globaleaks.org/info/dev) for development
  * [GlobaLeaks Commits](http://lists.globaleaks.org/listinfo/globaleaks-commits) to receive notification of all code commits across all repositories
-
-### GLBackend
- * [GLBackend documentation wiki](https://github.com/globaleaks/GLBackend/wiki)
-   * [Setting up a development environment](https://github.com/globaleaks/GLBackend/wiki/Setting-up-development-environment)
-   * [Code structure](https://github.com/globaleaks/GLBackend/wiki/Code-structure)
-   * [Code styling guidelines](https://github.com/globaleaks/GLBackend/wiki/Code-styling-guidelines)
-
-### GLClient
- * [GLClient documentation wiki](https://github.com/globaleaks/GLClient/wiki)
-   * [Setting up a development environment](https://github.com/globaleaks/GLClient/wiki/Setting-up-development-environment)
-   * [Code structure](https://github.com/globaleaks/GLClient/wiki/Code-structure)
-   * [Code styling guidelines](https://github.com/globaleaks/GLClient/wiki/Code-styling-guidelines)
-
-### Unit-Testing
-GlobaLeaks codebase is keept continously under Unit Testing thanks to the [Travis CI](https://travis-ci.org/) and [Coveralls](https://coveralls.io/) cloud services.
-
-| Repository | Master Branch | Devel Branch
-| ------------- |:-------------:|:-------------:|
-| [GLBackend](https://github.com/globaleaks/GLBackend) | [![Build Status](https://travis-ci.org/globaleaks/GLBackend.png?branch=master)](http://travis-ci.org/globaleaks/GLBackend) [![Coverage Status](https://coveralls.io/repos/globaleaks/GLBackend/badge.png?branch=master)](https://coveralls.io/r/globaleaks/GLBackend?branch=master) | [![Build Status](https://travis-ci.org/globaleaks/GLBackend.png?branch=devel)](http://travis-ci.org/globaleaks/GLBackend) [![Coverage Status](https://coveralls.io/repos/globaleaks/GLBackend/badge.png?branch=devel)](https://coveralls.io/r/globaleaks/GLBackend?branch=devel) |
-| [GLClient](https://github.com/globaleaks/GLClient) | [![Build Status](https://travis-ci.org/globaleaks/GLClient.png?branch=master)](http://travis-ci.org/globaleaks/GLClient) [![Coverage Status](https://coveralls.io/repos/globaleaks/GLClient/badge.png?branch=master)](https://coveralls.io/r/globaleaks/GLClient?branch=master) | [![Build Status](https://travis-ci.org/globaleaks/GLClient.png?branch=devel)](http://travis-ci.org/globaleaks/GLClient) [![Coverage Status](https://coveralls.io/repos/globaleaks/GLClient/badge.png?branch=devel)](https://coveralls.io/r/globaleaks/GLClient?branch=devel)|
 
 ### Release Procedure 
  * [[Release Procedure]] on how to prepare and release a GlobaLeaks version.
