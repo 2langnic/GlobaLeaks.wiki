@@ -57,7 +57,7 @@ Check that everything is ok running the unit tests:
   python setup.py test
 ```
 
-In case of error, please consider solving it and then reporting to https://github.com/globaleaks/globaleaks /issues
+In case of error, please consider solving it and then reporting to https://github.com/globaleaks/globaleaks/issues
 
 ### Code
 Congratulations! You are now ready to contribute to the Globaleaks project or to customize your own Globaleaks Client installation.
