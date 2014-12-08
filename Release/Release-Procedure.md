@@ -115,7 +115,7 @@ At this point, you are ready to build the package:
 
 ```bash
 $ sudo mk-build-deps -i  # to install build dependencies
-$ debuild  -us -uc   # to build the debian package (without signature)
+$ debuild  # to build the debian package
 ```
 
 Note that `dpkg` is supposed to run also the unittests via `python setup.py test`.
