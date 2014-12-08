@@ -127,7 +127,8 @@ in your `debian/rules` file.
 
 ### Generate GlobaLeaks images
 
-This step assumes you have packer installed and available on your `$PATH`. 
+After generating a `GlobaLeaks` package, don't forget to give it a try on its respective platform!
+ 
 ```bash
 $ cd appliance/platform-version/
 $ /path/to/packer build -var deb=/path/to/globaleaks_*.deb template.json
