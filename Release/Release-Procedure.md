@@ -127,7 +127,8 @@ in your `debian/rules` file.
 
 ### Generate GlobaLeaks images
 
-After generating a `GlobaLeaks` package, don't forget to give it a try on its respective platform!
+After generating a `GlobaLeaks` package, you can build the new images. 
+Don't forget to test it manually too! 
  
 ```bash
 $ cd appliance/platform-version/
