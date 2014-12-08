@@ -5,13 +5,13 @@ This is the procedure to release a GlobaLeaks software version.
 ### REQUIREMENTS - Setup Release Packaging Environment
 
 On the remote pc you need to:
-
-    git clone https://github.com/globaleaks/GlobaLeaks.git
-    apt-get install mini-dinstall dput
-
+```bash
+$ git clone https://github.com/globaleaks/GlobaLeaks.git
+$ apt-get install mini-dinstall dput
+```
 Configure dput
 
-    cat ~/.dput.cf
+    $ cat ~/.dput.cf
 
     [local]
     method = local
@@ -19,7 +19,7 @@ Configure dput
 
 Configure mini-dinstall
 
-    cat ~/.mini-dinstall.conf
+    $ cat ~/.mini-dinstall.conf
 
     [DEFAULT]
     architectures = all, i386
@@ -43,10 +43,10 @@ Configure mini-dinstall
 
 You must first update the translation strings from transifex and commit them by running the following commands over the client source code directory:
 
-     cd client
-     grunt updateTranslations
-     git commit -a
-     git push
+     $ cd client
+     $ grunt updateTranslations
+     $ git commit -a
+     $ git push
 
 ### Tag and Sign the Release
 
@@ -56,7 +56,7 @@ You must first create new tags in the GlobaLeaks tree. Every time either one of 
 
 First edit in GLClient version described in package.json and in bower.json changing the release version:
 
-    emacs client/package.json
+    $ emacs client/package.json
 
     {
       ...
@@ -65,7 +65,7 @@ First edit in GLClient version described in package.json and in bower.json chang
     }
 
 
-    emacs bower.json
+    $ emacs bower.json
 
     {
       ...
@@ -80,15 +80,15 @@ Than you have to commit, tag and rebuild it.
 First edit the version described in [globaleaks/\_\_init\_\_.py](https://github.com/globaleaks/GlobaLeaks/blob/master/backend/globaleaks/__init__.py) changing the release tag version:
 
 ```bash
-    emacs backend/globaleaks/__init__.py
+    $ emacs backend/globaleaks/__init__.py
 ```
     __version__ = '0.1'
 
-##### STEP 1.3 - Update debian/changelog
+##### Update debian/changelog
 
 Then you will need to update also `debian/changelog`:
 ```bash 
-dch -i 
+$ dch -i 
 ```
 
 
@@ -96,10 +96,10 @@ dch -i
 
 To complete you may **commit and tag GlobaLeaks** with:
 
-    git commit -a -m "commit before new tag message"
-    git push origin
-    git tag -s v0.1 -m 'globaleaks version 0.1' $signing_user
-    git push origin --tags
+    $ git commit -a -m "commit before new tag message"
+    $ git push origin
+    $ git tag -s v0.1 -m 'globaleaks version 0.1' $signing_user
+    $ git push origin --tags
 
 ### Build GlobaLeaks for each supported platform
 
@@ -114,8 +114,8 @@ to fetch all new code changes, and in particular the tagged commit containing ve
 At this point, you are ready to build the package: 
 
 ```bash
-sudo mk-build-deps -i  # to install build dependencies
-debuild  -us -uc   # to build the debian package (without signature)
+$ sudo mk-build-deps -i  # to install build dependencies
+$ debuild  -us -uc   # to build the debian package (without signature)
 ```
 
 Note that `dpkg` is supposed to run also the unittests via `python setup.py test`.
