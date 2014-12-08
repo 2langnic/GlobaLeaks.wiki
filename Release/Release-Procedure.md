@@ -39,7 +39,7 @@ Configure mini-dinstall
 
 ## Step by Step Release Tagging
 
-### STEP 0 - Update Translation
+### Update Translation
 
 You must first update the translation strings from transifex and commit them by running the following commands over the client source code directory:
 
@@ -48,11 +48,11 @@ You must first update the translation strings from transifex and commit them by 
      git commit -a
      git push
 
-### STEP 1 - Tag and Sign the Release
+### Tag and Sign the Release
 
 You must first create new tags in the GlobaLeaks tree. Every time either one of these is updated a new incremental tag version must be created. In this example we will use "0.1".
 
-##### STEP 1.1 - Update the client
+##### Update the client
 
 First edit in GLClient version described in package.json and in bower.json changing the release version:
 
@@ -75,7 +75,7 @@ First edit in GLClient version described in package.json and in bower.json chang
 
 Than you have to commit, tag and rebuild it.
 
-##### STEP 1.2 - Update the backend
+##### Update the backend
 
 First edit the version described in [globaleaks/\_\_init\_\_.py](https://github.com/globaleaks/GlobaLeaks/blob/master/backend/globaleaks/__init__.py) changing the release tag version:
 
@@ -84,15 +84,15 @@ First edit the version described in [globaleaks/\_\_init\_\_.py](https://github.
 ```
     __version__ = '0.1'
 
-#### STEP 1.3 - Update debian/changelog
+##### STEP 1.3 - Update debian/changelog
 
-Then you will need to update also debian's [[Changelog]] file:
+Then you will need to update also `debian/changelog`:
 ```bash 
  $ dch -i 
 ```
 
 
-### STEP 2 - Add a git tag
+### Add a git tag
 
 To complete you may **commit and tag GlobaLeaks** with:
 
@@ -101,16 +101,31 @@ To complete you may **commit and tag GlobaLeaks** with:
     git tag -s v0.1 -m 'globaleaks version 0.1' $signing_user
     git push origin --tags
 
-### STEP 3 - Build GlobaLeaks
+### Build GlobaLeaks for each supported platform
 
 GlobaLeaks can be built just like any other debian package. Refer to Debian's [New Maintainer Guide](https://www.debian.org/doc/manuals/maint-guide/) for any trouble. 
+
+For each packaging development branch (as of now, `debian` for Debian Jessie, and `debian-pip` for Debian 7, Ubuntu 12.04 and Ubuntu 14.04), run
+```bash 
+$ git checkout my_branch
+$ git merge master
+```
+to fetch all new code changes, and in particular the tagged commit containing version changes.
+At this point, you are ready to build the package: 
 
 ```bash
 sudo mk-build-deps -i  # to install build dependencies
 debuild  -us -uc   # to build the debian package (without signature)
 ```
 
-### STEP 4 - Generate GlobaLeaks images
+Note that `dpkg` is supposed to run also the unittests via `python setup.py test`.
+At any moment, you can exclude (or include, resp.) this by uncommenting (or commenting) the line 
+```bash
+export PYBUILD_DISABLE=test
+```
+in your `debian/rules` file.
+
+### Generate GlobaLeaks images
 
 This step assumes you have packer installed and available on your `$PATH`. 
 ```bash
