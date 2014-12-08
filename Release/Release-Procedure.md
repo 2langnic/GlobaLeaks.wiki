@@ -88,7 +88,7 @@ First edit the version described in [globaleaks/\_\_init\_\_.py](https://github.
 
 Then you will need to update also `debian/changelog`:
 ```bash 
- $ dch -i 
+dch -i 
 ```
 
 
