@@ -92,7 +92,7 @@ $ dch -i
 ```
 
 
-### Add a git tag
+#### Add a git tag
 
 To complete you may **commit and tag GlobaLeaks** with:
 
