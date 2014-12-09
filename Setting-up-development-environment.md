@@ -5,7 +5,7 @@ information to get engaged in the development of GlobaLeaks.
 
 ### Requirements
 
-We assume istalled on your system:
+We assume installed on your system:
 * [Python](http://python.org/download/) version 2.7 already available on your system;
 * [Grunt](http://gruntjs.com/) as a Javascript Dependency Manager installed
 * [NodeJS](http://nodejs.org/) for Javascript Build
