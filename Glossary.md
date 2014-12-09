@@ -7,17 +7,11 @@ This is a list of jargon that is used inside of the GlobaLeaks software. Here we
 ### GlobaLeaks
 Our project, a FLOSS, security focused and flexible whistleblowing platform.
 
-### GLBackend
-The server-side component of GlobaLeaks.
-
-### GLClient
-The client-side component of GlobaLeaks.
-
 ### GLAPI
-REST interface defined for communication between GLBackend and GLClient.
+REST interface defined for the communication with a GlobaLeaks Node.
 
 ### Node (or GlobaLeaks Node)
-A system running GLBackend software
+A system running the backend software
 
 ### NodeAdmin
 The user that has setup and is maintaining the GlobaLeaks Node.

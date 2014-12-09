@@ -11,7 +11,9 @@ The steps needed to accomplish the Advanced Customization Guide are the followin
 
 # Development Environment
 
-[Development environment](https://github.com/globaleaks/GlobaLeaks/wiki/Setting-up-development-environment) should be installed on a different serve and it's needed mostly to develop the template because it run GLBackend with GLClient running from sources.
+We a [Development environment](https://github.com/globaleaks/GlobaLeaks/wiki/Setting-up-development-environment)
+should be installed on a different server and it's needed mostly to develop the
+template because it runs immediately from sources.
 That way you can iteractively modify it and hit Refresh on the browser, without having to go through the client build process.
 Then, when you are satisfied with your custom template developed, you can move to your production server and follow the "automatic build procedure" just to build it.
 
@@ -20,30 +22,10 @@ Then, when you are satisfied with your custom template developed, you can move t
 With this you will be able to preview in real time your template (without having to build it) on your local system. The Sysadmin can provide to the Web Designer access to the template file via FTP/SFTP to facilitate customization workflow.
 
 First you need to [Setup the GlobaLeaks Development Environment](https://github.com/globaleaks/GlobaLeaks/wiki/Setting-up-development-environment) with GlobaLeaks Client running from source code.
-
-The client build process allows you to override any setting and style; to override a client file you simply need to:
-
-1) create a directory for your customization (e.g., custom_glclient)
-2) recreate the client directory tree down to the file you want to override (e.g., custom_glclient/dir/dir/file_to_customize
-3) rebuild the glclient by executing: 'glclient-build -b /path/to/custom_glclient'
-4) the glclient will be now available in client/build directory
-
-You will then by able to preview your template by running GLBackend with:
+Then, you will then by able to preview your template by running:
 
 ```
-./bin/globaleaks -z -k9 -d -t -n -l DEBUG -C /path/to/GLClient/build
+./backend/bin/globaleaks -z -k9 -d -t -n -l DEBUG
 ```
 
 And then connecting to `127.0.0.1:8082`.
-
-# Build the client
-
-    glclient-build -b /path/to/custom_glclient [ -v tag ]
-
-# Deploy the client
-
-    glclient-build -d /path/to/custom_glclient_build
-
-# Restore the client
-
-    glclient-build -r

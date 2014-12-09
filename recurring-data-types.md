@@ -1,4 +1,5 @@
-The following document details the recurring data format, exchanged between GLClient and GLBackend.
+The following document details the recurring data format used when communicating
+with a GlobaLeaks node.
 
 # Goal
 
@@ -6,9 +7,9 @@ using this object as base for the client-server communication, would be much mor
 
   * Maintain and operate in the communication (client-server, server-client) in a more structured way.
      * external software developer has to develop client handling a limited set of data, recurring in the entire REST specification
-     * patches and update would be applied in a single piece of code, avoiding dependencies from the software complexities 
+     * patches and update would be applied in a single piece of code, avoiding dependencies from the software complexities
      * Provide a version tracked communication system. Along with the objects, also the version of the specific is tracked, therefore newer software may detect and fallback on the old specified formats.
-  * Use a validation model based on the data format, so in whatsoever input GLBackend may receive, would be able to perform security checks before accept that input, independently from the media
+  * Use a validation model based on the data format, so in whatsoever input the backend  may receive, would be able to perform security checks before accept that input, independently from the media
   * Make no mistake in assigning values to the objects (every elements has a type defined, and is regular expression checked when a new assignment is performed)
 
 ## simple data elements
@@ -17,7 +18,7 @@ using this object as base for the client-server communication, would be much mor
   * contextID: 'c_[a-zA-Z]{20,20}$'
   * tipID: 't_[a-zA-Z]{50,50}$'
   * moduleID: 'm_\d{10,10}$'
-  * submissionID: 's_[a-zA-Z]{50,50}$' 
+  * submissionID: 's_[a-zA-Z]{50,50}$'
   * folderID: 'f_[a-zA-Z]{20,20}$'
   * receiptID: '\d{10,10}$'
   * string: '\w'
@@ -31,7 +32,7 @@ using this object as base for the client-server communication, would be much mor
 
 Those elements has a shared prefix **-Dict**.
 
-  * fileDict: used to describe every file in GLB, completed and partial
+  * fileDict: used to describe every file, completed and partial
 
         "filename": "string"
         "file_description": "string"
@@ -56,13 +57,13 @@ Those elements has a shared prefix **-Dict**.
         "CanPostponeExpiration": "bool"
         "CanConfigureNotification": "bool"
         "CanConfigureDelivery": "bool"
-        "CanTriggerEscalation": "bool" 
-        "ReceiverLevel": "int" 
+        "CanTriggerEscalation": "bool"
+        "ReceiverLevel": "int"
         "receiver_name": "string"
         "receiver_description": "string"
         "receiver_tags": "string"
         "creation_date": "time"
-        "last_update_date": "time" 
+        "last_update_date": "time"
         "LanguageSupported": [ "string" ]
 
   * nodePropertiesDict
@@ -110,8 +111,8 @@ Those elements has a shared prefix **-Dict**.
         "context_description": "string"
         "creation_date": "time"
         "update_date": "time"
-        "fields": [ formFieldsDict ] 
-        "SelectableReceiver": "bool" 
+        "fields": [ formFieldsDict ]
+        "SelectableReceiver": "bool"
         "receivers": [ receiverDescriptionDict ]
         "EscalationTreshold": "int"
         "LanguageSupported": [ "string" ]
@@ -162,5 +163,4 @@ Those elements has a shared prefix **-Dict**.
       * detect with structure you need to modify
       * goes in recurringtypes and put the "define" properly. If is not part of a recurringtypes, but is part of answers.py or requests.py, change them.
       * goes in the appropriate dummy file, and update with spurious data
-      * test them using [curteg client](https://github.com/globaleaks/GLBackend/issues/23)
       * update this file, with a little of description of the field usage (what's are the information source, if not explicit, and if need to be managed in some special way)

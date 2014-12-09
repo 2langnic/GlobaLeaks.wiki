@@ -2,10 +2,10 @@
 
   * [Installation issue](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide#installation-issue)
 
-**GlobaLeaks service (GLBackend)**
+**GlobaLeaks service**
 
   * [Log files](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide#log-files)
-    * [GLBackend log](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide#globaleaks-log)
+    * [Backend log](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide#globaleaks-log)
     * [Twisted log](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide#twisted-log)
     * [Json I/O Log](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide#json-io-log)
   * [Fault reports via mail](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide#error-reporting-via-email)
@@ -13,5 +13,4 @@
 
 **GlobaLeaks client**
 
-  * [GLClient troubleshooting](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide#user-interface-troubleshooting-glclient)
-
+  * [User Interface Troubleshooting](https://github.com/globaleaks/GlobaLeaks/wiki/Troubleshooting-guide#user-interface-troubleshooting)

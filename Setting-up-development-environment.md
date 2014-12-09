@@ -1,28 +1,46 @@
 This guide will help you to set up the environment for developing on globaleaks.
 
-In this guide (evolving during the development) you will find updated information to get engaged in the development of GLBackend and GLClient.
+In this guide (evolving during the development) you will find updated
+information to get engaged in the development of GlobaLeaks.
 
 ### Requirements
 
 We assume istalled on your system:
 * [Python](http://python.org/download/) version 2.7 already available on your system;
-* [Grunt](http://gruntjs.com/) as a Javascript Dependency Manager installed 
+* [Grunt](http://gruntjs.com/) as a Javascript Dependency Manager installed
 * [NodeJS](http://nodejs.org/) for Javascript Build
 
-### 
-````
+###
+````bash
  git clone https://github.com/globaleaks/GlobaLeaks.git
+```
+
+Set up the client:
+
+```bash
+ cd GlobaLeaks/client
  npm install
  bower update -f
- pip install -r GLBackend/requirements.txt
 ```
+
+Set up the backend (maybe from your virtualenv):
+
+```bash
+ cd GlobaLeaks/backend
+ pip install -r /requirements.txt
+ python setup.py develop
+```
+
 ### Starting GlobaLeaks on Development Environment
 
-Usually the init script provided by the [GlobaLeaks package](https://github.com/globaleaks/GlobaLeaks) works in system path like /var/globaleaks to store instance files, and /usr/share/globaleaks to store static file like the javascript+html client served by the GLBackend service.
+Usually the init script provided by the [GlobaLeaks
+package](https://github.com/globaleaks/GlobaLeaks) works in system path like
+/var/globaleaks to store instance files, and /usr/share/globaleaks to store
+static file like the javascript+html client served by the backend service.
 
 In this environment, you can't rely on these path, therefore you need to specify that the path are changed. This can be done with the options "-z" (development mode):
 
-    ./bin/globaleaks -z -d -n
+    ./backend/bin/globaleaks -z -d -n
 
 If you want to run globaleaks over the server ethernet IP address, useful if you are running it into a VM and would like to access it, you need to add the "-a" and "-i" options as follow (assuming the IP of the VM running globaleaks is 172.16.225.238):
 
@@ -42,18 +60,18 @@ When is stated, you will see the URL exposed by the service:
 
 Read well the available options with
 
-    bin/globaleaks -h 
+    bin/globaleaks -h
 
 and eventually modify the settings.py file, to hack on static variable.
 
-    emacs globaleaks/settings.py 
+    emacs globaleaks/settings.py
 
-### Unit testing 
+### Unit testing
 Globaleaks, following twisted's unit-testing workflow, uses [trial](http://twistedmatrix.com/documents/current/core/howto/trial.html), which should be already present on your environment after installing twisted.
 
 Check that everything is ok running the unit tests:
 ```
-  cd backend/ 
+  cd backend/
   python setup.py test
 ```
 

@@ -1,8 +1,8 @@
 **Architecture**
 * [GlobaLeaks Software](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#globaleaks-software)
     * [GlobaLeaks Workflow](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#workflow)
-    * [GlobaLeaks GLBackend](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#glbackend)
-    * [GlobaLeaks GLClient](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#glclient)
+    * [GlobaLeaks Backend](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#backend/)
+    * [GlobaLeaks Client](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#client/)
 * [GlobaLeaks Elements](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#globaleaks-elements)
     * [Node](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#node)
     * [Contexts](https://github.com/globaleaks/GlobaLeaks/wiki/Architecture#contexts)

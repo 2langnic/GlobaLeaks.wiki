@@ -34,7 +34,7 @@ If you encounter installation issue and you are not able to successfully access 
 
 If those procedure didn't worked, write us to support@logioshermes.org or come on irc.oftc.net #globaleaks looking around for help.
 
-## Log files 
+## Log files
 
 GlobaLeaks does have different kind of log files and logging priority to facilitate the debugging at various level.
 
@@ -56,7 +56,7 @@ the command line option --working-dir, and you can enhance the log verbosity usi
 This will increase the amount of the event reported.
 
 **Privacy Note**: some log entry of DEBUG and ERROR level, may contain information about the users
-and about the file. This option is likely better if used only while troubleshooting and not 
+and about the file. This option is likely better if used only while troubleshooting and not
 in a stable production.
 
 ### Twisted Log
@@ -65,7 +65,7 @@ maybe enabled the twisted logging, using via command line the option:
 
     --twistd_log (or -t)
 
-twistd.log contain the HTTP requests, with HTTP code and time of service. 
+twistd.log contain the HTTP requests, with HTTP code and time of service.
 Some error information are presented also in twistd.log
 
 This log is stored in **/var/globaleaks/log/** (or in the specified *workingdir*/log)
@@ -74,7 +74,7 @@ This log is stored in **/var/globaleaks/log/** (or in the specified *workingdir*
 
 Using the option:
 
-    --jsondump=$NUMBER_MAJOR_or_EQUAL_THAN_ZERO 
+    --jsondump=$NUMBER_MAJOR_or_EQUAL_THAN_ZERO
 
 Or:
 
@@ -92,7 +92,7 @@ The logs are stored in **/var/globaleaks/log/jsondump/** (or in the specified
 
 ## Error Reporting (via Email)
 
-GlobaLeaks does support a method to catch all Python/Twisted language exception that represent 
+GlobaLeaks does support a method to catch all Python/Twisted language exception that represent
 software bugs, sending that via email as a way to preemptive detect issues.
 
 By default this is enabled on globaleaks 0.2 and send application errors to the GlobaLeaks Project.
@@ -111,12 +111,12 @@ password server able do send SMTP mails.
     self.error_reporting_server = a.smtp.server.address.tld
     self.error_reporting_port = 12345
 
-## General overview 
+## General overview
 
 From the Administrator panel there are three *overview* option, they permit a general overview
 of the database content and node usage. some anomalies may be spotted from this point of
 view. The three view are: Tip usage (frequency of access, time to live, etc), Files reference
-on the DB and eventually inconsistency with files stored but not recorded on the DB (nothing 
+on the DB and eventually inconsistency with files stored but not recorded on the DB (nothing
 that can happen normally, but if the db is removed from a running node, the files related
 would remain stored).
 
@@ -128,7 +128,7 @@ would remain stored).
     when whistleblower has accessed to the submission interface.
   * wb_last_access: its a relative date showing if the wb has come back with the receipt
   * internalfiles: size, filename and content-type to the submitted files.
-  * receivertips: the status of the users tips, **notified** mean that they have already 
+  * receivertips: the status of the users tips, **notified** mean that they have already
     received an email with the new Tip notification.
   * expiration_date: the absolute time of when the tip, related files and comment, would
     be deleted by the system (check customization guide to change it, search for "timetolive")
@@ -137,7 +137,7 @@ would remain stored).
 
 ### User overview
 
-  * User: name and link to the Receiver 
+  * User: name and link to the Receiver
   * failed login: number of failed login since the last successful access.
   * Receiver Tips: a list containing the status of the available receivertip (notified,
     commonly), and the notification date, if available.
@@ -150,7 +150,7 @@ would remain stored).
   * Size: in byte.
   * References: number of ReceiverTips associated to that file.
 
-## User Interface troubleshooting (GLClient)
+## User Interface troubleshooting
 
 When reporting an issue with the User Interface be sure to provide the following elements:
 
@@ -164,7 +164,7 @@ When reporting an issue with the User Interface be sure to provide the following
 
 You should include the output (if any) of the developer console when the bug occurs. Be sure to open the developer console and then reproduce the bug.
 
-In Chrome this can be done with: 
+In Chrome this can be done with:
 Windows: CTRL-SHIFT-J
 Mac OS X: ALT-⌘-J
 

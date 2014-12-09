@@ -16,10 +16,6 @@ We keep out setup and development documentation on Wiki of Github at [https://gi
 
 We keep out continuous integration using [Travis-CI](http://travis-ci.org).
 
-At every Git push everything is re-build and tested:
-* GLBackend: https://travis-ci.org/globaleaks/GLBackend/
-* GLClient: https://travis-ci.org/globaleaks/GLClient/
-
 ### Social Media
 
 We have a twitter account https://twitter.com/globaleaks
