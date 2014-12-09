@@ -4,7 +4,7 @@
 __to be expanded __
 4. What happen during the first start (database upgrade)
 _to be expanded _
-5. How to rebuild the GLClient if the template design is customized.
+5. How to rebuild the client if the template design is customized.
 _to be expanded _
 6. How to rollback if something went wrong
 _to be expanded _

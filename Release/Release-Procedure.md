@@ -54,7 +54,7 @@ You must first create new tags in the GlobaLeaks tree. Every time either one of 
 
 ##### Update the client
 
-First edit in GLClient version described in package.json and in bower.json changing the release version:
+First edit the client version described in package.json and in bower.json changing the release version:
 
     $ emacs client/package.json
 
@@ -87,8 +87,8 @@ First edit the version described in [globaleaks/\_\_init\_\_.py](https://github.
 ##### Update debian/changelog
 
 Then you will need to update also `debian/changelog`:
-```bash 
-$ dch -i 
+```bash
+$ dch -i
 ```
 
 
@@ -103,15 +103,15 @@ To complete you may **commit and tag GlobaLeaks** with:
 
 ### Build GlobaLeaks for each supported platform
 
-GlobaLeaks can be built just like any other debian package. Refer to Debian's [New Maintainer Guide](https://www.debian.org/doc/manuals/maint-guide/) for any trouble. 
+GlobaLeaks can be built just like any other debian package. Refer to Debian's [New Maintainer Guide](https://www.debian.org/doc/manuals/maint-guide/) for any trouble.
 
 For each packaging development branch (as of now, `debian` for Debian Jessie, and `debian-pip` for Debian 7, Ubuntu 12.04 and Ubuntu 14.04), run
-```bash 
+```bash
 $ git checkout my_branch
 $ git merge master
 ```
 to fetch all new code changes, and in particular the tagged commit containing version changes.
-At this point, you are ready to build the package: 
+At this point, you are ready to build the package:
 
 ```bash
 $ sudo mk-build-deps -i  # to install build dependencies
@@ -119,7 +119,7 @@ $ debuild  # to build the debian package
 ```
 
 Note that `dpkg` is supposed to run also the unittests via `python setup.py test`.
-At any moment, you can exclude (or include, resp.) this by uncommenting (or commenting) the line 
+At any moment, you can exclude (or include, resp.) this by uncommenting (or commenting) the line
 ```bash
 export PYBUILD_DISABLE=test
 ```
@@ -127,9 +127,9 @@ in your `debian/rules` file.
 
 ### Generate GlobaLeaks images
 
-After generating a `GlobaLeaks` package, you can build the new images. 
-Don't forget to test it manually too! 
- 
+After generating a `GlobaLeaks` package, you can build the new images.
+Don't forget to test it manually too!
+
 ```bash
 $ cd appliance/platform-version/
 $ /path/to/packer build -var deb=/path/to/globaleaks_*.deb template.json
