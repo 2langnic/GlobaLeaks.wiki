@@ -67,5 +67,12 @@ This section describe our own infrastructure. Please note that we do not accept 
  * [[Cloud Services]] that keep running GlobaLeaks stuff
  * [[Dedicated Servers]] that keep running GlobaLeaks stuff
 
-## Radio Free Asia Freedom 2 Connect Grant
-At the [following page](https://github.com/globaleaks/GlobaLeaks/wiki/Radio-Free-Asia-Freedom-2-Connect-Grant-Reporting) are collected the monthly reports of the state of advancement during the period financed by the Freedom 2 Connect Grant
+## Grant Reporting
+
+### Radio Free Asia Freedom 2 Connect Grant
+
+At the [following page](https://github.com/globaleaks/GlobaLeaks/wiki/Radio-Free-Asia-Freedom-2-Connect-Grant-Reporting) are collected the monthly reports of the state of advancement during the period financed by the Freedom 2 Connect Grant (June 2012 to April 2013)
+
+### Open Tech Fund Grant
+
+At the [following page](https://github.com/globaleaks/GlobaLeaks/wiki/OTF-Reporting) are collected the monthly reports of the state of advancement during the period financed by the OTF Grant (July 2014 to January 2016)
