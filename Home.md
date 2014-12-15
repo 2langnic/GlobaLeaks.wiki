@@ -66,3 +66,6 @@ This section describe our own infrastructure. Please note that we do not accept 
 
  * [[Cloud Services]] that keep running GlobaLeaks stuff
  * [[Dedicated Servers]] that keep running GlobaLeaks stuff
+
+## Radio Free Asia Freedom 2 Connect Grant
+At the [following page](https://github.com/globaleaks/GlobaLeaks/wiki/Radio-Free-Asia-Freedom-2-Connect-Grant-Reporting) are collected the monthly reports of the state of advancement during the period financed by the Freedom 2 Connect Grant
