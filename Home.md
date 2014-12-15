@@ -75,4 +75,4 @@ At the [following page](https://github.com/globaleaks/GlobaLeaks/wiki/Radio-Free
 
 ### Open Tech Fund Grant
 
-At the [following page](https://github.com/globaleaks/GlobaLeaks/wiki/OTF-Reporting) are collected the monthly reports of the state of advancement during the period financed by the OTF Grant (July 2014 to January 2016)
+At the [following page](https://github.com/globaleaks/GlobaLeaks/wiki/OTF-Reporting) are collected the monthly reports of the state of advancement during the period financed by the OTF Grant (July 2014 to January 2016; actually ongoing)
