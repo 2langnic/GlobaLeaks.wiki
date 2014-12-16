@@ -8,53 +8,98 @@ Open Technology Fund is supporting development of GlobaLeaks under a contract sp
 * [OTF D1.2 Support VMWare VirtualBox] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.2:%20Support%20VMWare%20/%20VirtualBox)
 
 * [OTF D1.3 Support Software upgrade via web admin] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.3:%20Support%20software%20upgrade%20via%20web%20admin)
-[OTF D1.4 Support backup and restore via web admin] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.4:%20Support%20backup%20and%20restore%20via%20web%20admin)
-[OTF D1.5 Support installation with debian package only] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.5:%20Support%20installation%20with%20debian%20package%20only)
-[OTF D1.6 Online documentation (step by step)] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.6:%20Online%20documentation%20(step-by-step))
-[OTF D1.7 Online Videos] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.7:%20Online%20Videos)
-[OTF D2 Easier encryption] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2:%20Easier%20PGP%20encryption)
-[OTF D2.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2.1:%20OpenPGP.js%20encrypted%20files%20for%20Whistleblower)
-[OTF D2.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2.2:%20Full%20(files+submissions)%20OpenPGP.js%20encryption%20for%20whistleblower/receiver%20(Hushmail-like))
-[OTF D2.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2.3:%20Browser%20Plugin%20(Mailvelope)%20integration%20for%20Receiver)
-[OTF D3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3:%20Easier%20Customization)
-[OTF D3.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3.1%20GlobaLeaks'%20interface%20basic%20customization%20by%20a%20paypal-like%20approach)
-[OTF D3.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3.2:%20GlobaLeaks'%20interface%20advanced%20customization%20(drag-n-drop%20and%20WYSIWYG))
-[OTF D4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4:%20Easier%20Configuration)
-[OTF D4.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.1:%20Introduce%20Configuration%20Wizard)
-[OTF D4.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.2:%20Introduce%20configuration%20profiles%20(ready-made%20submission%20fields))
-[OTF D4.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.3:%20Reworked%20Configuration%20Manual)
-[OTF D4.4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.4:%20Online%20Videos%20on%20how%20to%20configure%20GlobaLeaks)
-[OTF D5] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5:%20Usability%20Improvement)
-[OTF D5.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5.1:%20Re-organize%20GlobaLeaks%20client%20software%20internal%20design%20and%20UI%20elements%20documents)
-[OTF D5.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5.2:%20Make%20a%20major%20re-work%20on%20UX-design%20following%20a%20UX-consultancy%20and%20UX-usability%20improvement)
-[OTF D5.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5.3:%20Fine%20tune%20optimize%20and%20review%20the%20UX%20design%20with%20all%20of%20the%20UX%20features)
-[OTF D6] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6:%20Messaging%20Improvement)
-[OTF D6.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6.1:%20Extend%20messaging%20with%20one-to-one%20support)
-[OTF D6.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6.2:%20Integrate%20CryptoCat%20chat%20with%20booking%20for%20online%20chat%20meeting)
-[OTF D7] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7:%20Federation%20of%20Nodes)
-[OTF D7.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.1:%20Invite%20another%20person%20to%20work%20on%20a%20specific%20Tip)
-[OTF D7.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.2:%20Invite%20another%20person%20to%20become%20a%20receiver%20of%20that%20specific%20node)
-[OTF D7.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.3:%20GlobaLeaks%E2%80%99s%20Sites%20Directory%20(LeakDirectory))
-[OTF D7.4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.4:%20GLobaLeak%E2%80%99s%20Receivers%20Directory)
-[OTF D8] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8:%20Flood%20Resiliency)
-[OTF D8.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.1:%20Graphical%20Captcha)
-[OTF D8.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.2:%20Human%20Captcha)
-[OTF D8.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.3:%20Delay%20over%20New%20Submission)
-[OTF D8.4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.4:%20Rate%20limit%20on%20Tip%20operations)
-[OTF D8.5] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.5:%20Per%20recipient%20notification%20limits)
-[OTF D8.6] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.6:%20Make%20it%20easier%20to%20delete%20multiple%20Tips)
-[OTF D8.7] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.7:%20Proof%20of%20Work%20Antispam%20with%20HashCash)
-[OTF D8.8] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.8:%20Flood%20detection%20by%20measurement%20of%20delay%20between%20first%20access%20and%20submission)
-[OTF D8.9] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.9:%20Caching%20of%20Public%20API)
-[OTF D8.10] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.10:%20Auditing%20and%20alerting%20of%20Flood)
-[OTF D9] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9:%20Various%20Security%20Improvements)
-[OTF D9.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.1:%20Admin%20user%20management%20improvement)
-[OTF D9.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.2:%20Database%20Encryption)
-[OTF D9.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.3:%20Swap%20Encryption)
-[OTF D9.4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.4:%20Improve%20Cryptographic%20entropy)
-[OTF D9.5] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.5:%20Implement%20an%20activity%20log%20based%20on%20user%20actions)
-[OTF D9.6] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.6:%20Integrate%20tracking%20of%20security%20vulnerabilities%20of%20GlobaLeaks%20dependencies)
 
+* [OTF D1.4 Support backup and restore via web admin] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.4:%20Support%20backup%20and%20restore%20via%20web%20admin)
+
+* [OTF D1.5 Support installation with debian package only] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.5:%20Support%20installation%20with%20debian%20package%20only)
+
+* [OTF D1.6 Online documentation (step by step)] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.6:%20Online%20documentation%20(step-by-step))
+
+* [OTF D1.7 Online Videos] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.7:%20Online%20Videos)
+
+* [OTF D2 Easier encryption] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2:%20Easier%20PGP%20encryption)
+
+* [OTF D2.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2.1:%20OpenPGP.js%20encrypted%20files%20for%20Whistleblower)
+
+* [OTF D2.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2.2:%20Full%20(files+submissions)%20OpenPGP.js%20encryption%20for%20whistleblower/receiver%20(Hushmail-like))
+
+* [OTF D2.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2.3:%20Browser%20Plugin%20(Mailvelope)%20integration%20for%20Receiver)
+
+* [OTF D3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3:%20Easier%20Customization)
+
+* [OTF D3.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3.1%20GlobaLeaks'%20interface%20basic%20customization%20by%20a%20paypal-like%20approach)
+
+* [OTF D3.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3.2:%20GlobaLeaks'%20interface%20advanced%20customization%20(drag-n-drop%20and%20WYSIWYG))
+
+* [OTF D4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4:%20Easier%20Configuration)
+
+* [OTF D4.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.1:%20Introduce%20Configuration%20Wizard)
+
+* [OTF D4.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.2:%20Introduce%20configuration%20profiles%20(ready-made%20submission%20fields))
+
+* [OTF D4.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.3:%20Reworked%20Configuration%20Manual)
+
+* [OTF D4.4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.4:%20Online%20Videos%20on%20how%20to%20configure%20GlobaLeaks)
+
+* [OTF D5] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5:%20Usability%20Improvement)
+
+* [OTF D5.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5.1:%20Re-organize%20GlobaLeaks%20client%20software%20internal%20design%20and%20UI%20elements%20documents)
+
+* [OTF D5.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5.2:%20Make%20a%20major%20re-work%20on%20UX-design%20following%20a%20UX-consultancy%20and%20UX-usability%20improvement)
+
+* [OTF D5.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5.3:%20Fine%20tune%20optimize%20and%20review%20the%20UX%20design%20with%20all%20of%20the%20UX%20features)
+
+* [OTF D6] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6:%20Messaging%20Improvement)
+
+* [OTF D6.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6.1:%20Extend%20messaging%20with%20one-to-one%20support)
+
+* [OTF D6.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6.2:%20Integrate%20CryptoCat%20chat%20with%20booking%20for%20online%20chat%20meeting)
+
+* [OTF D7] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7:%20Federation%20of%20Nodes)
+
+* [OTF D7.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.1:%20Invite%20another%20person%20to%20work%20on%20a%20specific%20Tip)
+
+* [OTF D7.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.2:%20Invite%20another%20person%20to%20become%20a%20receiver%20of%20that%20specific%20node)
+
+* [OTF D7.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.3:%20GlobaLeaks%E2%80%99s%20Sites%20Directory%20(LeakDirectory))
+
+* [OTF D7.4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.4:%20GLobaLeak%E2%80%99s%20Receivers%20Directory)
+
+* [OTF D8] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8:%20Flood%20Resiliency)
+
+* [OTF D8.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.1:%20Graphical%20Captcha)
+
+* [OTF D8.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.2:%20Human%20Captcha)
+
+* [OTF D8.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.3:%20Delay%20over%20New%20Submission)
+
+* [OTF D8.4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.4:%20Rate%20limit%20on%20Tip%20operations)
+
+* [OTF D8.5] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.5:%20Per%20recipient%20notification%20limits)
+
+* [OTF D8.6] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.6:%20Make%20it%20easier%20to%20delete%20multiple%20Tips)
+
+* [OTF D8.7] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.7:%20Proof%20of%20Work%20Antispam%20with%20HashCash)
+
+* [OTF D8.8] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.8:%20Flood%20detection%20by%20measurement%20of%20delay%20between%20first%20access%20and%20submission)
+
+* [OTF D8.9] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.9:%20Caching%20of%20Public%20API)
+
+* [OTF D8.10] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.10:%20Auditing%20and%20alerting%20of%20Flood)
+
+* [OTF D9] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9:%20Various%20Security%20Improvements)
+
+* [OTF D9.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.1:%20Admin%20user%20management%20improvement)
+
+* [OTF D9.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.2:%20Database%20Encryption)
+
+* [OTF D9.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.3:%20Swap%20Encryption)
+
+* [OTF D9.4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.4:%20Improve%20Cryptographic%20entropy)
+
+* [OTF D9.5] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.5:%20Implement%20an%20activity%20log%20based%20on%20user%20actions)
+
+* [OTF D9.6] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.6:%20Integrate%20tracking%20of%20security%20vulnerabilities%20of%20GlobaLeaks%20dependencies)
 
 
 ### Reporting
