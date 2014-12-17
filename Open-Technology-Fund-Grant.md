@@ -77,29 +77,29 @@ Open Technology Fund is supporting development of GlobaLeaks under a contract sp
 
 * [OTF D8.5 Per recipient notification limits] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.5:%20Per%20recipient%20notification%20limits)
 
-* [OTF D8.6 Make it easier to delete multiple Tips] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.6:%20Make%20it%20easier%20to%20delete%20multiple%20Tips)
+* [OTF D8.6 Simplify multiple tips deletion] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.6:%20Make%20it%20easier%20to%20delete%20multiple%20Tips)
 
-* [OTF D8.7] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.7:%20Proof%20of%20Work%20Antispam%20with%20HashCash)
+* [OTF D8.7 Proof of Work Antispam with HashCash] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.7:%20Proof%20of%20Work%20Antispam%20with%20HashCash)
 
-* [OTF D8.8] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.8:%20Flood%20detection%20by%20measurement%20of%20delay%20between%20first%20access%20and%20submission)
+* [OTF D8.8 Flood detection by measurement of delay between first access and submission] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.8:%20Flood%20detection%20by%20measurement%20of%20delay%20between%20first%20access%20and%20submission)
 
-* [OTF D8.9] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.9:%20Caching%20of%20Public%20API)
+* [OTF D8.9 Caching of Public API] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.9:%20Caching%20of%20Public%20API)
 
-* [OTF D8.10] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.10:%20Auditing%20and%20alerting%20of%20Flood)
+* [OTF D8.10 Auditing and alerting of Flood] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.10:%20Auditing%20and%20alerting%20of%20Flood)
 
-* [OTF D9] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9:%20Various%20Security%20Improvements)
+* [OTF D9 Various Security Improvements] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9:%20Various%20Security%20Improvements)
 
-* [OTF D9.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.1:%20Admin%20user%20management%20improvement)
+* [OTF D9.1 Admin user management improvement] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.1:%20Admin%20user%20management%20improvement)
 
-* [OTF D9.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.2:%20Database%20Encryption)
+* [OTF D9.2 Database Encryption] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.2:%20Database%20Encryption)
 
-* [OTF D9.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.3:%20Swap%20Encryption)
+* [OTF D9.3 Swap Encryption] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.3:%20Swap%20Encryption)
 
-* [OTF D9.4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.4:%20Improve%20Cryptographic%20entropy)
+* [OTF D9.4 Improve Cryptographic entropy] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.4:%20Improve%20Cryptographic%20entropy)
 
-* [OTF D9.5] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.5:%20Implement%20an%20activity%20log%20based%20on%20user%20actions)
+* [OTF D9.5 Implement an user actions based activity log] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.5:%20Implement%20an%20activity%20log%20based%20on%20user%20actions)
 
-* [OTF D9.6] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.6:%20Integrate%20tracking%20of%20security%20vulnerabilities%20of%20GlobaLeaks%20dependencies)
+* [OTF D9.6 Integrate tracking of security vulnerabilities of GlobaLeaks dependencies] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.6:%20Integrate%20tracking%20of%20security%20vulnerabilities%20of%20GlobaLeaks%20dependencies)
 
 
 ### Reporting
