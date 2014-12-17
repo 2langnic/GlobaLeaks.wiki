@@ -55,29 +55,29 @@ Open Technology Fund is supporting development of GlobaLeaks under a contract sp
 
 * [OTF D6.2 Integrate CryptoCat chat with booking for online chat meeting] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6.2:%20Integrate%20CryptoCat%20chat%20with%20booking%20for%20online%20chat%20meeting)
 
-* [OTF D7] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7:%20Federation%20of%20Nodes)
+* [OTF D7 Federation of Nodes] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7:%20Federation%20of%20Nodes)
 
-* [OTF D7.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.1:%20Invite%20another%20person%20to%20work%20on%20a%20specific%20Tip)
+* [OTF D7.1 Invite another person to work on a specific Tip] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.1:%20Invite%20another%20person%20to%20work%20on%20a%20specific%20Tip)
 
-* [OTF D7.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.2:%20Invite%20another%20person%20to%20become%20a%20receiver%20of%20that%20specific%20node)
+* [OTF D7.2 Invite another person to become a receiver of that specific node] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.2:%20Invite%20another%20person%20to%20become%20a%20receiver%20of%20that%20specific%20node)
 
-* [OTF D7.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.3:%20GlobaLeaks%E2%80%99s%20Sites%20Directory%20(LeakDirectory))
+* [OTF D7.3 GlobaLeaks Sites Directory(LeakDirectory)] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.3:%20GlobaLeaks%E2%80%99s%20Sites%20Directory%20(LeakDirectory))
 
-* [OTF D7.4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.4:%20GLobaLeak%E2%80%99s%20Receivers%20Directory)
+* [OTF D7.4 GLobaLeaks Receivers Directory] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.4:%20GLobaLeak%E2%80%99s%20Receivers%20Directory)
 
-* [OTF D8] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8:%20Flood%20Resiliency)
+* [OTF D8 Flood Resiliency] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8:%20Flood%20Resiliency)
 
-* [OTF D8.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.1:%20Graphical%20Captcha)
+* [OTF D8.1 Graphical Captcha] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.1:%20Graphical%20Captcha)
 
-* [OTF D8.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.2:%20Human%20Captcha)
+* [OTF D8.2 Human Captcha] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.2:%20Human%20Captcha)
 
-* [OTF D8.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.3:%20Delay%20over%20New%20Submission)
+* [OTF D8.3 Delay over New Submission] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.3:%20Delay%20over%20New%20Submission)
 
-* [OTF D8.4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.4:%20Rate%20limit%20on%20Tip%20operations)
+* [OTF D8.4 Rate limit on Tip operations] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.4:%20Rate%20limit%20on%20Tip%20operations)
 
-* [OTF D8.5] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.5:%20Per%20recipient%20notification%20limits)
+* [OTF D8.5 Per recipient notification limits] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.5:%20Per%20recipient%20notification%20limits)
 
-* [OTF D8.6] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.6:%20Make%20it%20easier%20to%20delete%20multiple%20Tips)
+* [OTF D8.6 Make it easier to delete multiple Tips] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.6:%20Make%20it%20easier%20to%20delete%20multiple%20Tips)
 
 * [OTF D8.7] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.7:%20Proof%20of%20Work%20Antispam%20with%20HashCash)
 
