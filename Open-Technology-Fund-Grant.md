@@ -19,41 +19,41 @@ Open Technology Fund is supporting development of GlobaLeaks under a contract sp
 
 * [OTF D2 Easier encryption] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2:%20Easier%20PGP%20encryption)
 
-* [OTF D2.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2.1:%20OpenPGP.js%20encrypted%20files%20for%20Whistleblower)
+* [OTF D2.1 OpenPGP.js encrypted files for Whistleblower] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2.1:%20OpenPGP.js%20encrypted%20files%20for%20Whistleblower)
 
-* [OTF D2.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2.2:%20Full%20(files+submissions)%20OpenPGP.js%20encryption%20for%20whistleblower/receiver%20(Hushmail-like))
+* [OTF D2.2 Full (files+submissions) OpenPGP.js encryption for whistleblower/receiver (Hushmail-like)] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2.2:%20Full%20(files+submissions)%20OpenPGP.js%20encryption%20for%20whistleblower/receiver%20(Hushmail-like))
 
-* [OTF D2.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2.3:%20Browser%20Plugin%20(Mailvelope)%20integration%20for%20Receiver)
+* [OTF D2.3 Browser Plugin (Mailvelope) integration for Receiver] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2.3:%20Browser%20Plugin%20(Mailvelope)%20integration%20for%20Receiver)
 
-* [OTF D3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3:%20Easier%20Customization)
+* [OTF D3 Easier Customization] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3:%20Easier%20Customization)
 
-* [OTF D3.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3.1%20GlobaLeaks'%20interface%20basic%20customization%20by%20a%20paypal-like%20approach)
+* [OTF D3.1 GlobaLeaks' interface basic customization by a paypal-like approach] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3.1%20GlobaLeaks'%20interface%20basic%20customization%20by%20a%20paypal-like%20approach)
 
-* [OTF D3.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3.2:%20GlobaLeaks'%20interface%20advanced%20customization%20(drag-n-drop%20and%20WYSIWYG))
+* [OTF D3.2 GlobaLeaks' interface advanced customization (drag-n-drop and WYSIWYG)] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3.2:%20GlobaLeaks'%20interface%20advanced%20customization%20(drag-n-drop%20and%20WYSIWYG))
 
-* [OTF D4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4:%20Easier%20Configuration)
+* [OTF D4 Easier Configuration] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4:%20Easier%20Configuration)
 
-* [OTF D4.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.1:%20Introduce%20Configuration%20Wizard)
+* [OTF D4.1 Introduce Configuration Wizard] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.1:%20Introduce%20Configuration%20Wizard)
 
-* [OTF D4.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.2:%20Introduce%20configuration%20profiles%20(ready-made%20submission%20fields))
+* [OTF D4.2 Introduce configuration profiles (ready-made submission fields)] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.2:%20Introduce%20configuration%20profiles%20(ready-made%20submission%20fields))
 
-* [OTF D4.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.3:%20Reworked%20Configuration%20Manual)
+* [OTF D4.3 Reworked Configuration Manual] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.3:%20Reworked%20Configuration%20Manual)
 
-* [OTF D4.4] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.4:%20Online%20Videos%20on%20how%20to%20configure%20GlobaLeaks)
+* [OTF D4.4 Online Videos on how to configure GlobaLeaks] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.4:%20Online%20Videos%20on%20how%20to%20configure%20GlobaLeaks)
 
-* [OTF D5] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5:%20Usability%20Improvement)
+* [OTF D5 Usability Improvement] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5:%20Usability%20Improvement)
 
-* [OTF D5.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5.1:%20Re-organize%20GlobaLeaks%20client%20software%20internal%20design%20and%20UI%20elements%20documents)
+* [OTF D5.1 Re-organize GlobaLeaks client software internal design and UI elements documents] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5.1:%20Re-organize%20GlobaLeaks%20client%20software%20internal%20design%20and%20UI%20elements%20documents)
 
-* [OTF D5.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5.2:%20Make%20a%20major%20re-work%20on%20UX-design%20following%20a%20UX-consultancy%20and%20UX-usability%20improvement)
+* [OTF D5.2 Make a major re-work on UX-design following a UX-consultancy and UX-usability improvement] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5.2:%20Make%20a%20major%20re-work%20on%20UX-design%20following%20a%20UX-consultancy%20and%20UX-usability%20improvement)
 
-* [OTF D5.3] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5.3:%20Fine%20tune%20optimize%20and%20review%20the%20UX%20design%20with%20all%20of%20the%20UX%20features)
+* [OTF D5.3 Fine tune optimize and review the UX design with all of the UX features] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5.3:%20Fine%20tune%20optimize%20and%20review%20the%20UX%20design%20with%20all%20of%20the%20UX%20features)
 
-* [OTF D6] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6:%20Messaging%20Improvement)
+* [OTF D6 Messaging Improvement] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6:%20Messaging%20Improvement)
 
-* [OTF D6.1] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6.1:%20Extend%20messaging%20with%20one-to-one%20support)
+* [OTF D6.1 Extend messaging with one-to-one support] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6.1:%20Extend%20messaging%20with%20one-to-one%20support)
 
-* [OTF D6.2] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6.2:%20Integrate%20CryptoCat%20chat%20with%20booking%20for%20online%20chat%20meeting)
+* [OTF D6.2 Integrate CryptoCat chat with booking for online chat meeting] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6.2:%20Integrate%20CryptoCat%20chat%20with%20booking%20for%20online%20chat%20meeting)
 
 * [OTF D7] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7:%20Federation%20of%20Nodes)
 
