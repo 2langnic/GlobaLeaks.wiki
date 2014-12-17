@@ -1,7 +1,7 @@
 Open Technology Fund is supporting development of GlobaLeaks under a contract spanning 18 months, starting July 2014.
 
 ### Github related labels
-* [OTF D1 Easier Installation] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1:%20Easier%20Installation)
+* [OTF D1 Enable the use of virtual appliances inside the and outside the Cloud with well done step-by-step documentation & video] (https://docs.google.com/document/d/1KfPnUA9DEEjadqPERSbPgJ4f2bwVfuznsfGojNc2xOk/pub)
 
     * [OTF D1.1 Support Amazon] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.1:%20Support%20Amazon%20EC2)
 
@@ -17,7 +17,7 @@ Open Technology Fund is supporting development of GlobaLeaks under a contract sp
 
    * [OTF D1.7 Online Videos] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.7:%20Online%20Videos)
 
-* [OTF D2 Easier encryption] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2:%20Easier%20PGP%20encryption)
+* [OTF D2 Integrate PGP encryption/decryption into the Browser without having to deal with new software] (https://docs.google.com/document/d/1pDe_s7875KJPg3IVYpWoxnyAP8GqOnWn-3OuaEjulvo/pub)
 
    * [OTF D2.1 OpenPGP.js encrypted files for Whistleblower] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2.1:%20OpenPGP.js%20encrypted%20files%20for%20Whistleblower)
 
@@ -25,13 +25,13 @@ Open Technology Fund is supporting development of GlobaLeaks under a contract sp
 
    * [OTF D2.3 Browser Plugin (Mailvelope) integration for Receiver] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D2.3:%20Browser%20Plugin%20(Mailvelope)%20integration%20for%20Receiver)
 
-* [OTF D3 Easier Customization] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3:%20Easier%20Customization)
+* [OTF D3 Enable full customization of GlobaLeaks interface, colours and images from web administration with no CSS skills] (https://docs.google.com/document/d/1zRV8Ht_5UF8vpxLklyT1uxsTvsVfiUAyS46Q8wAlkTc/pub)
 
    * [OTF D3.1 GlobaLeaks' interface basic customization by a paypal-like approach] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3.1%20GlobaLeaks'%20interface%20basic%20customization%20by%20a%20paypal-like%20approach)
 
    * [OTF D3.2 GlobaLeaks' interface advanced customization (drag-n-drop and WYSIWYG)] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D3.2:%20GlobaLeaks'%20interface%20advanced%20customization%20(drag-n-drop%20and%20WYSIWYG))
 
-* [OTF D4 Easier Configuration] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4:%20Easier%20Configuration)
+* [OTF D4 A Configuration Wizard will guide the adopter through the configuration process and ready-made multilanguage configuration profiles.] (https://docs.google.com/document/d/1LbFff6dAJKjnNo3zGnWq5itP9DdPNhebspa8ElvF5kM/pub)
 
    * [OTF D4.1 Introduce Configuration Wizard] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.1:%20Introduce%20Configuration%20Wizard)
 
@@ -41,7 +41,7 @@ Open Technology Fund is supporting development of GlobaLeaks under a contract sp
 
    * [OTF D4.4 Online Videos on how to configure GlobaLeaks] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D4.4:%20Online%20Videos%20on%20how%20to%20configure%20GlobaLeaks)
 
-* [OTF D5 Usability Improvement] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5:%20Usability%20Improvement)
+* [OTF D5 Usability Improvement] (https://docs.google.com/document/d/1wegNiuhC42_QHlxuJq_lkJpFV2G_OiJotUR2tbrCGag/pub)
 
    * [OTF D5.1 Re-organize GlobaLeaks client software internal design and UI elements documents] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5.1:%20Re-organize%20GlobaLeaks%20client%20software%20internal%20design%20and%20UI%20elements%20documents)
 
@@ -49,13 +49,13 @@ Open Technology Fund is supporting development of GlobaLeaks under a contract sp
 
    * [OTF D5.3 Fine tune optimize and review the UX design with all of the UX features] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D5.3:%20Fine%20tune%20optimize%20and%20review%20the%20UX%20design%20with%20all%20of%20the%20UX%20features)
 
-* [OTF D6 Messaging Improvement] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6:%20Messaging%20Improvement)
+* [OTF D6 Messaging Improvement] (https://docs.google.com/document/d/1DQHAbbp1y8symvlMZzB3dpkBs7r0gpYxtXEyjFZCJhA/pub)
 
    * [OTF D6.1 Extend messaging with one-to-one support] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6.1:%20Extend%20messaging%20with%20one-to-one%20support)
 
    * [OTF D6.2 Integrate CryptoCat chat with booking for online chat meeting] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D6.2:%20Integrate%20CryptoCat%20chat%20with%20booking%20for%20online%20chat%20meeting)
 
-* [OTF D7 Federation of Nodes] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7:%20Federation%20of%20Nodes)
+* [OTF D7 Federation of Nodes] (https://docs.google.com/document/d/1eCDxHfNrxe5Wwvy9Le-qd6_WLEThrWqANfPhzhAy-dM/pub)
 
    * [OTF D7.1 Invite another person to work on a specific Tip] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.1:%20Invite%20another%20person%20to%20work%20on%20a%20specific%20Tip)
 
@@ -65,7 +65,7 @@ Open Technology Fund is supporting development of GlobaLeaks under a contract sp
 
    * [OTF D7.4 GLobaLeaks Receivers Directory] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D7.4:%20GLobaLeak%E2%80%99s%20Receivers%20Directory)
 
-* [OTF D8 Flood Resiliency] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8:%20Flood%20Resiliency)
+* [OTF D8 Flood Resiliency] (https://docs.google.com/document/d/1z7VO2Lx5eym8xzlEJAHpSlr4u2ebtE9je9ATvIUPsF0/pub)
 
    * [OTF D8.1 Graphical Captcha] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.1:%20Graphical%20Captcha)
 
@@ -87,7 +87,7 @@ Open Technology Fund is supporting development of GlobaLeaks under a contract sp
 
    * [OTF D8.10 Auditing and alerting of Flood] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D8.10:%20Auditing%20and%20alerting%20of%20Flood)
 
-* [OTF D9 Various Security Improvements] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9:%20Various%20Security%20Improvements)
+* [OTF D9 Various Security Improvements] (https://docs.google.com/document/d/1StRScAFrEXfUG0xSNZzdnEfVv-PaNSnliymr6aUkMsU/pub)
 
    * [OTF D9.1 Admin user management improvement] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D9.1:%20Admin%20user%20management%20improvement)
 
@@ -103,3 +103,4 @@ Open Technology Fund is supporting development of GlobaLeaks under a contract sp
 
 
 ### Reporting
+The [following page](https://github.com/globaleaks/GlobaLeaks/wiki/OTF-Reporting) collects the monthly periodic reports describing the state of advancement of the project
