@@ -3,13 +3,13 @@ Open Technology Fund is supporting development of GlobaLeaks under a contract sp
 ### Github related labels
 * [OTF D1 Easier Installation] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1:%20Easier%20Installation)
 
-* [OTF D1.1 Support Amazon] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.1:%20Support%20Amazon%20EC2)
+    * [OTF D1.1 Support Amazon] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.1:%20Support%20Amazon%20EC2)
 
-* [OTF D1.2 Support VMWare VirtualBox] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.2:%20Support%20VMWare%20/%20VirtualBox)
+    * [OTF D1.2 Support VMWare VirtualBox] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.2:%20Support%20VMWare%20/%20VirtualBox)
 
-* [OTF D1.3 Support Software upgrade via web admin] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.3:%20Support%20software%20upgrade%20via%20web%20admin)
+    * [OTF D1.3 Support Software upgrade via web admin] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.3:%20Support%20software%20upgrade%20via%20web%20admin)
 
-* [OTF D1.4 Support backup and restore via web admin] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.4:%20Support%20backup%20and%20restore%20via%20web%20admin)
+    * [OTF D1.4 Support backup and restore via web admin] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.4:%20Support%20backup%20and%20restore%20via%20web%20admin)
 
 * [OTF D1.5 Support installation with debian package only] (https://github.com/globaleaks/GlobaLeaks/labels/OTF-D1.5:%20Support%20installation%20with%20debian%20package%20only)
 
