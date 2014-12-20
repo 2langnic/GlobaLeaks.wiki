@@ -55,6 +55,14 @@ For a general understanding of the project at large, you can read the [GlobaLeak
 
 To setup the build environment you need follow the [Setting Up GlobaLeaks Software Development](https://github.com/globaleaks/GlobaLeaks/wiki/Setting-up-development-environment)
 
+### Unit-Testing
+GlobaLeaks codebase is keept continously under Unit Testing thanks to the [Travis CI](https://travis-ci.org/) and [Coveralls](https://coveralls.io/) cloud services.
+
+| Branch | Build Status | Code Coverage  
+| ------------- |:-------------:|:-------------:|
+| [GlobaLeaks](https://github.com/globaleaks/GlobaLeaks) | [![Build Status](https://travis-ci.org/globaleaks/GlobaLeaks.png?branch=master)](http://travis-ci.org/globaleaks/GlobaLeaks) | [![Coverage Status](https://coveralls.io/repos/globaleaks/GlobaLeaks/badge.png?branch=master)](https://coveralls.io/r/globaleaks/GLBackend?branch=master)
+| [GlobaLeaks](https://github.com/globaleaks/GlobaLeaks) | [![Build Status](https://travis-ci.org/globaleaks/GlobaLeaks.png?branch=devel)](http://travis-ci.org/globaleaks/GlobaLeaks) | [![Coverage Status](https://coveralls.io/repos/globaleaks/GlobaLeaks/badge.png?branch=devel)](https://coveralls.io/r/globaleaks/GLBackend?branch=devel)
+
 ### Release Procedure 
  * [[Release Procedure]] on how to prepare and release a GlobaLeaks version.
 
