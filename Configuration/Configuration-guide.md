@@ -2,8 +2,6 @@ The following guide let you configure a GlobaLeaks node by following the procedu
 
 At the end of the procedure you will have a working globaleaks installation, capable of receiving submission anonymous that get dispatched to configured receivers.
 
-This version of GlobaLeaks (0.2) is currently released as **alpha quality** software, therefore your feedback and suggestion is extremely important.
-
 ### STEP 1 - Access Authentication interface
 You should access to the authentication interface to be able to login.
 From this interface both admin and receivers users can authenticate with username and password.
