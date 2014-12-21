@@ -94,7 +94,7 @@ $ dch -i
 
 ##### Add a git tag
 
-To complete you may **commit and tag GlobaLeaks** with:
+To complete you must **commit and tag GlobaLeaks** with:
 
     $ git commit -a -m "commit before new tag message"
     $ git push origin
