@@ -1,3 +1,62 @@
+## 2.60.42 (December 22, 2014)
+Added Context Steps configuration
+Added Field Templates configuration
+Implementd caching for API
+Added Support for Stats Tracking and Visualization
+Properly packaged as debian package
+Removed Pickles in favour of JSON data structures
+Implemented basic scripts for ready-to-use globaleaks vagrant machines
+Added support of Debian Jessie and Debian 7
+Added translation for: Japanese, Ukrainian
+
+The following is the comprehensive list of closed tickets:
+https://github.com/globaleaks/GlobaLeaks/issues/958
+https://github.com/globaleaks/GlobaLeaks/issues/998
+https://github.com/globaleaks/GlobaLeaks/issues/1008
+https://github.com/globaleaks/GlobaLeaks/issues/1004
+https://github.com/globaleaks/GlobaLeaks/issues/1007
+https://github.com/globaleaks/GlobaLeaks/issues/1011
+https://github.com/globaleaks/GlobaLeaks/issues/991
+https://github.com/globaleaks/GlobaLeaks/issues/144
+https://github.com/globaleaks/GlobaLeaks/issues/1023
+https://github.com/globaleaks/GlobaLeaks/issues/1046
+https://github.com/globaleaks/GlobaLeaks/issues/980
+https://github.com/globaleaks/GlobaLeaks/issues/1052
+https://github.com/globaleaks/GlobaLeaks/issues/586
+https://github.com/globaleaks/GlobaLeaks/issues/1015
+https://github.com/globaleaks/GlobaLeaks/issues/837
+https://github.com/globaleaks/GlobaLeaks/issues/1028
+https://github.com/globaleaks/GlobaLeaks/issues/1059
+https://github.com/globaleaks/GlobaLeaks/issues/295
+https://github.com/globaleaks/GlobaLeaks/issues/966
+https://github.com/globaleaks/GlobaLeaks/issues/801
+https://github.com/globaleaks/GlobaLeaks/issues/996
+https://github.com/globaleaks/GlobaLeaks/issues/965
+https://github.com/globaleaks/GlobaLeaks/issues/958
+https://github.com/globaleaks/GlobaLeaks/issues/917
+https://github.com/globaleaks/GlobaLeaks/issues/941
+https://github.com/globaleaks/GlobaLeaks/issues/916
+https://github.com/globaleaks/GlobaLeaks/issues/911
+https://github.com/globaleaks/GlobaLeaks/issues/907
+https://github.com/globaleaks/GlobaLeaks/issues/1031
+https://github.com/globaleaks/GlobaLeaks/issues/1002
+https://github.com/globaleaks/GlobaLeaks/issues/1001
+https://github.com/globaleaks/GlobaLeaks/issues/987
+https://github.com/globaleaks/GlobaLeaks/issues/918
+https://github.com/globaleaks/GlobaLeaks/issues/912
+https://github.com/globaleaks/GlobaLeaks/issues/496
+https://github.com/globaleaks/GlobaLeaks/issues/1054
+https://github.com/globaleaks/GlobaLeaks/issues/1030
+https://github.com/globaleaks/GlobaLeaks/issues/1029
+https://github.com/globaleaks/GlobaLeaks/issues/1027
+https://github.com/globaleaks/GlobaLeaks/issues/1025
+https://github.com/globaleaks/GlobaLeaks/issues/1013
+https://github.com/globaleaks/GlobaLeaks/issues/1013
+https://github.com/globaleaks/GlobaLeaks/issues/859
+https://github.com/globaleaks/GlobaLeaks/issues/573
+https://github.com/globaleaks/GlobaLeaks/issues/70
+https://github.com/globaleaks/GlobaLeaks/issues/1003
+
 ## 2.60.22 (October 22, 2014)
 
 The following is the comprehensive list of closed tickets:
