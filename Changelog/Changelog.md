@@ -1,5 +1,13 @@
 ## 2.60.22 (October 22, 2014)
 
+The following is the comprehensive list of closed tickets:
+https://github.com/globaleaks/GlobaLeaks/issues/926
+https://github.com/globaleaks/GlobaLeaks/issues/943
+https://github.com/globaleaks/GlobaLeaks/issues/978
+https://github.com/globaleaks/GlobaLeaks/issues/988
+https://github.com/globaleaks/GlobaLeaks/issues/989
+https://github.com/globaleaks/GlobaLeaks/issues/992
+https://github.com/globaleaks/GlobaLeaks/issues/990
 
 ## 2.60.16 (September 25, 2014)
 
