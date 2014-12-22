@@ -13,7 +13,7 @@ Configure dput
 
     $ cat ~/.dput.cf
 
-    [local]
+    [globaleaks]
     method = local
     incoming = /data/deb/mini-dinstall/incoming
 
