@@ -11,7 +11,7 @@ echo 'deb http://deb.globaleaks.org $distro_codename/" > /etc/apt/sources.list
 apt-get update
 apt-get install globaleaks
 ```
-available distro_codenames are: precise,trusty,wheezy,jessie
+available distro_codenames are: precise, trusty, wheezy, jessie
 
 ### Configure GlobaLeaks
 Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
