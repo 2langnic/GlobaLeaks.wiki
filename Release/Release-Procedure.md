@@ -18,7 +18,7 @@ Configure dput
     fqdn = deb.globaleaks.org
     login = fuffa
     incoming = /data/deb/mini-dinstall/incoming
-    allowed_distributions = jessie,wheezy,trusty,precise
+    allowed_distributions = (jessie|wheezy|trusty|precise)
 
 Configure mini-dinstall
 
@@ -91,7 +91,9 @@ First edit the version described in [globaleaks/\_\_init\_\_.py](https://github.
 
 Then you will need to update also `debian/changelog`:
 ```bash
-$ dch -i
+$ export DEBFULLNAME="GlobaLeaks software signing key"
+$ export DEBEMAIL="info@globaleaks.org"
+$ dch-i
 ```
 
 
