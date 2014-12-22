@@ -1,3 +1,6 @@
+## 2.60.22 (October 22, 2014)
+
+
 ## 2.60.16 (September 25, 2014)
 
 This release includes the following new translations:
