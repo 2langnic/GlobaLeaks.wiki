@@ -1,6 +1,8 @@
 ## 2.60.42 (December 22, 2014)
 Added Context Steps configuration
+
 Added Field Templates configuration
+
 Implementd caching for API
 Added Support for Stats Tracking and Visualization
 Properly packaged as debian package
