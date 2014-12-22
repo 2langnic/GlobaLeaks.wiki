@@ -6,12 +6,12 @@ If you are installing on a Virtual Server, please read [OpenVZ Special Requireme
 
 ### Install GlobaLeaks
 GlobaLeaks can be easily installed via its debian package on any of its supported platforms: 
-```bash
-echo 'deb http://deb.globaleaks.org $disto_codename/' > /etc/apt/sources.list
+```
+echo 'deb http://deb.globaleaks.org $distro_codename/" > /etc/apt/sources.list
 apt-get update
 apt-get install globaleaks
 ```
-available distro_codenames are precise,trusty,wheezy,jessie
+available distro_codenames are: precise,trusty,wheezy,jessie
 
 ### Configure GlobaLeaks
 Now you can start configuring your freshly installed GlobaLeaks node by reading our [[Configuration Guide]]
