@@ -14,9 +14,9 @@ Configure dput
     $ cat ~/.dput.cf
 
     [globaleaks]
-    method = fuffa
+    method = scp
     fqdn = deb.globaleaks.org
-    login = fuffa
+    login = your_username
     incoming = /data/deb/mini-dinstall/incoming
     allowed_distributions = (jessie|wheezy|trusty|precise)
 
@@ -129,6 +129,16 @@ At any moment, you can exclude (or include, resp.) this by uncommenting (or comm
 export PYBUILD_DISABLE=test
 ```
 in your `debian/rules` file.
+
+### Upload to deb.globaleaks.org
+
+Simply as
+
+```bash
+$ dput globaleaks ../globaleaks_$version_all.changes
+
+```
+
 
 ### Generate GlobaLeaks images
 
