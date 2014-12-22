@@ -135,7 +135,7 @@ in your `debian/rules` file.
 Simply as
 
 ```bash
-$ dput globaleaks ../globaleaks_$version_all.changes
+$ dput globaleaks ../globaleaks_${version}_all.changes
 
 ```
 
