@@ -14,8 +14,11 @@ Configure dput
     $ cat ~/.dput.cf
 
     [globaleaks]
-    method = local
+    method = scp
+    fqdn = deb.globaleaks.org
+    login = fuffa
     incoming = /data/deb/mini-dinstall/incoming
+    allowed_distributions = jessie,wheezy,trusty,precise
 
 Configure mini-dinstall
 
