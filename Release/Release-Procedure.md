@@ -18,7 +18,7 @@ Cofigure dput for the upload to `deb.globaleaks.org`:
     [globaleaks]
     method = scp
     fqdn = deb.globaleaks.org
-    incoming = /data/deb/mini-dinstall/incoming
+    incoming = /srv/packages/mini-dinstall/incoming
     allowed_distributions = (jessie|wheezy|trusty|precise)
 
 ## Step by Step Release Tagging
