@@ -9,14 +9,15 @@ On the remote pc you need to:
 $ git clone https://github.com/globaleaks/GlobaLeaks.git
 $ apt-get install mini-dinstall dput
 ```
-own GlobaLeaks' signing key (mail: `info@globaleaks.org`); cofigure dput for the upload to `deb.globaleaks.org`:
+Hopefully, you already have GlobaLeaks' signing key (mail: `info@globaleaks.org`), and an user at `deb.globaleaks.org`, that you configured in your `~/.ssh/config`. 
+
+Cofigure dput for the upload to `deb.globaleaks.org`:
 
     $ cat ~/.dput.cf
 
     [globaleaks]
     method = scp
     fqdn = deb.globaleaks.org
-    login = your_username
     incoming = /data/deb/mini-dinstall/incoming
     allowed_distributions = (jessie|wheezy|trusty|precise)
 
