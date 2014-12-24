@@ -104,7 +104,7 @@ export PYBUILD_DISABLE=test
 ```
 in your `debian/rules` file.
 
-##### Update debian/changelog
+#### Update debian/changelog
 
 Then you will need to update also `debian/changelog`:
 ```bash
