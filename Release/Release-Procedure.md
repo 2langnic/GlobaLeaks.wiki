@@ -4,7 +4,7 @@ This is the procedure to release a GlobaLeaks software version.
 
 ### REQUIREMENTS - Setup Release Packaging Environment
 
-On the remote pc you need to:
+On your local pc
 ```bash
 $ git clone https://github.com/globaleaks/GlobaLeaks.git
 $ apt-get install mini-dinstall dput
