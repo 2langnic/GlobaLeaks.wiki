@@ -4,9 +4,9 @@ This is the procedure to release a GlobaLeaks software version.
 
 ### REQUIREMENTS - Setup Release Packaging Environment
 
-On deb.globaleaks.org:
+On your local pc:
 ```bash
-$ apt-get install mini-dinstall dput
+$ apt-get install dput
 ```
 Hopefully, you already have GlobaLeaks' signing key (mail: `info@globaleaks.org`), and an user at `deb.globaleaks.org` in group `dput`. You are warmly suggested to configure ssh (i.e., your `.ssh/config`) to login with your assigned user, and with your associated identity file. 
 
