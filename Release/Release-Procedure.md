@@ -4,14 +4,13 @@ This is the procedure to release a GlobaLeaks software version.
 
 ### REQUIREMENTS - Setup Release Packaging Environment
 
-On your local pc
+On deb.globaleaks.org:
 ```bash
-$ git clone https://github.com/globaleaks/GlobaLeaks.git
 $ apt-get install mini-dinstall dput
 ```
 Hopefully, you already have GlobaLeaks' signing key (mail: `info@globaleaks.org`), and an user at `deb.globaleaks.org` in group `dput`. You are warmly suggested to configure ssh (i.e., your `.ssh/config`) to login with your assigned user, and with your associated identity file. 
 
-Cofigure dput for the upload to `deb.globaleaks.org`:
+Configure dput for the upload to `deb.globaleaks.org`:
 
     $ cat ~/.dput.cf
 
@@ -24,6 +23,10 @@ Cofigure dput for the upload to `deb.globaleaks.org`:
 ## Step by Step Release Tagging
 
 ### Update Translation
+On your local PC:
+```bash
+$ git clone https://github.com/globaleaks/GlobaLeaks.git
+```
 
 You must first update the translation strings from transifex and commit them by running the following commands over the client source code directory:
 
