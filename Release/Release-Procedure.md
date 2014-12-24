@@ -71,16 +71,6 @@ First edit the version described in [globaleaks/\_\_init\_\_.py](https://github.
 ```
     __version__ = '0.1'
 
-##### Update debian/changelog
-
-Then you will need to update also `debian/changelog`:
-```bash
-$ export DEBFULLNAME="GlobaLeaks software signing key"
-$ export DEBEMAIL="info@globaleaks.org"
-$ dch-i
-```
-
-
 ##### Add a git tag
 
 To complete you must **commit and tag GlobaLeaks** with:
@@ -113,6 +103,15 @@ At any moment, you can exclude (or include, resp.) this by uncommenting (or comm
 export PYBUILD_DISABLE=test
 ```
 in your `debian/rules` file.
+
+##### Update debian/changelog
+
+Then you will need to update also `debian/changelog`:
+```bash
+$ export DEBFULLNAME="GlobaLeaks software signing key"
+$ export DEBEMAIL="info@globaleaks.org"
+$ dch-i
+```
 
 ### Upload to deb.globaleaks.org
 
