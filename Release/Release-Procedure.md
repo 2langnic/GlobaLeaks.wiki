@@ -77,7 +77,7 @@ To complete you must **commit and tag GlobaLeaks** with:
 
     $ git commit -a -m "commit before new tag message"
     $ git push origin
-    $ git tag -s v0.1 -m 'GlobaLeaks version 0.1' $signing_user
+    $ git tag -s v0.1 -m 'GlobaLeaks version 0.1' -u $signing_user
     $ git push origin --tags
 
 ### Build GlobaLeaks for each supported platform
