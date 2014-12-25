@@ -84,12 +84,35 @@ To complete you must **commit and tag GlobaLeaks** with:
 
 GlobaLeaks can be built just like any other debian package. Refer to Debian's [New Maintainer Guide](https://www.debian.org/doc/manuals/maint-guide/) for any trouble.
 
-For each packaging development branch (as of now, `debian` for Debian Jessie, and `debian-pip` for Debian 7, Ubuntu 12.04 and Ubuntu 14.04), run
+For each distro/version you should checkout on the relevant branch and perform the following packaging steps.
 ```bash
-$ git checkout my_branch
+$ git checkout packaging_branch
 $ git merge master
 ```
 to fetch all new code changes, and in particular the tagged commit containing version changes.
+
+available branches are:
+* release/debian/jessie
+* release/debian/wheezy
+* release/ubuntu/precise
+* release/ubuntu/trusty
+
+#### Update debian/changelog
+
+Then you will need to update also `debian/changelog`:
+```bash
+$ export DEBFULLNAME="GlobaLeaks software signing key"
+$ export DEBEMAIL="info@globaleaks.org"
+$ dch-i
+```
+
+#### Commit the changelog
+
+To complete you must **commit** the changelog with:
+
+    $ git commit -a -m "Apply changelog for $disto_codename release $gl_version"
+    $ git push origin
+
 At this point, you are ready to build the package:
 
 ```bash
@@ -103,15 +126,6 @@ At any moment, you can exclude (or include, resp.) this by uncommenting (or comm
 export PYBUILD_DISABLE=test
 ```
 in your `debian/rules` file.
-
-#### Update debian/changelog
-
-Then you will need to update also `debian/changelog`:
-```bash
-$ export DEBFULLNAME="GlobaLeaks software signing key"
-$ export DEBEMAIL="info@globaleaks.org"
-$ dch-i
-```
 
 ### Upload to deb.globaleaks.org
 
