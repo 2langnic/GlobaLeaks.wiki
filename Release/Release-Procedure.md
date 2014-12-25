@@ -32,7 +32,7 @@ You must first update the translation strings from transifex and commit them by 
 
      $ cd client
      $ grunt updateTranslations
-     $ git commit -a
+     $ git commit -a -m "Update translatons"
      $ git push
 
 ### Tag and Sign the Release
@@ -133,7 +133,6 @@ Simply as
 
 ```bash
 $ dput globaleaks ../globaleaks_${version}_all.changes
-
 ```
 
 
