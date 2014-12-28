@@ -56,7 +56,7 @@ For a general understanding of the project at large, you can read the [GlobaLeak
 To setup the build environment you need follow the [Setting Up GlobaLeaks Software Development](https://github.com/globaleaks/GlobaLeaks/wiki/Setting-up-development-environment)
 
 ### Unit-Testing
-GlobaLeaks codebase is keept continously under Unit Testing thanks to the [Travis CI](https://travis-ci.org/) and [Coveralls](https://coveralls.io/) cloud services.
+GlobaLeaks codebase is keept continously under Unit Testing thanks to the [Travis CI](https://travis-ci.org/), [Coveralls](https://coveralls.io/) and [Landscape](https://landscape.io) cloud services.
 
 | Branch | Build Status | Code Coverage | Code Quality
 | ------------- |:-------------:|:-------------:|:-------------:|
