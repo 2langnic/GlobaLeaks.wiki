@@ -58,8 +58,8 @@ To setup the build environment you need follow the [Setting Up GlobaLeaks Softwa
 ### Unit-Testing
 GlobaLeaks codebase is keept continously under Unit Testing thanks to the [Travis CI](https://travis-ci.org/) and [Coveralls](https://coveralls.io/) cloud services.
 
-| Branch | Build Status | Code Coverage  
-| ------------- |:-------------:|:-------------:|
+| Branch | Build Status | Code Coverage | Code Quality
+| ------------- |:-------------:|:-------------:|:-------------:|
 | [master](https://github.com/globaleaks/GlobaLeaks/tree/master) | [![Build Status](https://travis-ci.org/globaleaks/GlobaLeaks.png?branch=master)](http://travis-ci.org/globaleaks/GlobaLeaks) | [![Coverage Status](https://coveralls.io/repos/globaleaks/GlobaLeaks/badge.png?branch=master)](https://coveralls.io/r/globaleaks/GLBackend?branch=master) | [![Code Health](https://landscape.io/github/globaleaks/GlobaLeaks/master/landscape.svg)](https://landscape.io/github/globaleaks/GlobaLeaks/master)
 | [devel](https://github.com/globaleaks/GlobaLeaks/tree/devel) | [![Build Status](https://travis-ci.org/globaleaks/GlobaLeaks.png?branch=devel)](http://travis-ci.org/globaleaks/GlobaLeaks) | [![Coverage Status](https://coveralls.io/repos/globaleaks/GlobaLeaks/badge.png?branch=devel)](https://coveralls.io/r/globaleaks/GLBackend?branch=devel) | [![Code Health](https://landscape.io/github/globaleaks/GlobaLeaks/devel/landscape.svg)](https://landscape.io/github/globaleaks/GlobaLeaks/devel)
 
