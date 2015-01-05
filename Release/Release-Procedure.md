@@ -103,7 +103,7 @@ Then you will need to update also `debian/changelog`:
 ```bash
 $ export DEBFULLNAME="GlobaLeaks software signing key"
 $ export DEBEMAIL="info@globaleaks.org"
-$ dch-i
+$ dch -i
 ```
 
 #### Commit the changelog
