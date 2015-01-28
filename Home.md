@@ -3,7 +3,7 @@ GlobaLeaks is a project aimed at creating a secure and anonymous Whistleblowing 
 
 You can read our [Guidelines for Whistleblowing Initiatives](https://docs.google.com/document/d/1Y5h_lSZq-MsefH1LkEjHN5uOfEccyyI4oJgd7tm2Iho/pub) for GlobaLeaks adopters as a non technical user to plan and organize your whistleblowing initiative.
 
-Here the you can access the [Changelog](https://github.com/globaleaks/GlobaLeaks/wiki/Changelog) detailing Feature improvements and bugfixes.
+Here the you can access the [Changelog](https://raw.githubusercontent.com/globaleaks/GlobaLeaks/master/CHANGELOG) detailing Feature improvements and bugfixes.
 
 We want to help organization willing to setup a Whistleblowing Initiative for good purposes, we do recommend to follow our [GlobaLeaks Fast Track Program](https://docs.google.com/document/d/1uUQXCpM-9Oc0o5ICD8jAEhSABa2tnx0XQNnmoU0E5mM/pub) to follow a workflow of work together to get your GlobaLeaks quickly up & running.
 
