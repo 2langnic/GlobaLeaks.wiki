@@ -58,7 +58,7 @@ To setup the build environment you need follow the [Setting Up GlobaLeaks Softwa
 ### Software Internationalization
 
 GlobaLeaks software is currently internationalized in [more than 20 languages](https://www.transifex.com/projects/p/globaleaks/).
-The work on internationalization is performed in collaboration with the [Localization Lab](http://www.localizationlab.org) and with help of the [Transifex](https://www.transifex.com/projects/p/globaleaks/) volunteer community.
+The work on internationalization is performed in collaboration with the [Localization Lab](http://www.localizationlab.org) and with help of the [Transifex](https://www.transifex.com/projects/p/globaleaks/) volunteers community.
 To read more on how translation is performed and you you could help on this side visit the [Localization Lab guidelines](http://www.localizationlab.org/translator-getting-started-guide).
 
 ### Unit-Testing
