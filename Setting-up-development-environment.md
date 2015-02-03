@@ -8,14 +8,6 @@ information to get engaged in the development of GlobaLeaks.
 We assume installed on your system:
 * [Python](http://python.org/download/) version 2.7 already available on your system;
 
-Install updated NodeJS:
-
-###
-````bash
-curl -sL https://deb.nodesource.com/setup | sudo bash -
-sudo apt-get install nodejs
-```
-
 Clone the repository:
 
 ###
@@ -23,6 +15,13 @@ Clone the repository:
  git clone https://github.com/globaleaks/GlobaLeaks.git
 ```
 
+Install updated NodeJS:
+
+###
+````bash
+curl -sL https://deb.nodesource.com/setup | sudo bash -
+sudo apt-get install nodejs
+```
 
 Set up the client:
 
