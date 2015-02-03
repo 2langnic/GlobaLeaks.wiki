@@ -15,7 +15,7 @@ Clone the repository:
  git clone https://github.com/globaleaks/GlobaLeaks.git
 ```
 
-Install updated NodeJS:
+Install updated NodeJS, Grunt and Bower
 
 ###
 ````bash
