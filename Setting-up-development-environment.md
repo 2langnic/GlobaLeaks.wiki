@@ -7,13 +7,22 @@ information to get engaged in the development of GlobaLeaks.
 
 We assume installed on your system:
 * [Python](http://python.org/download/) version 2.7 already available on your system;
-* [Grunt](http://gruntjs.com/) as a Javascript Dependency Manager installed
-* [NodeJS](http://nodejs.org/) for Javascript Build
+
+Clone the repository:
+
+###
+````bash
+curl -sL https://deb.nodesource.com/setup | sudo bash -
+sudo apt-get install nodejs
+```
+
+Install updated NodeJS:
 
 ###
 ````bash
  git clone https://github.com/globaleaks/GlobaLeaks.git
 ```
+
 
 Set up the client:
 
