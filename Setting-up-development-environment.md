@@ -20,14 +20,14 @@ Install updated NodeJS:
 ###
 ````bash
 curl -sL https://deb.nodesource.com/setup | sudo bash -
-sudo apt-get install nodejs
+sudo apt-get install nodejs build-essential
 ```
 
 Set up the client:
 
 ```bash
  cd GlobaLeaks/client
- npm install
+ npm install -d
  bower update -f
 ```
 
