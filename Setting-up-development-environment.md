@@ -21,7 +21,7 @@ Install updated Pip, NodeJS, Grunt and Bower
 ````bash
 curl -sL https://deb.nodesource.com/setup | sudo bash -
 sudo apt-get update
-sudo apt-get install build-essential nodejs python-pip
+sudo apt-get install build-essential nodejs python-pip libssl-dev libffi-dev
 sudo npm install -g grunt grunt-cli bower
 ```
 
@@ -33,11 +33,12 @@ Set up the client:
  bower update
 ```
 
-Set up the backend (maybe from your virtualenv):
+Set up the backend and it's dependencies
 
 ```bash
  cd GlobaLeaks/backend
- pip install -r requirements.txt
+ virtualenv -p python2.7 gleven
+ source glenv/bin/activate
  python setup.py develop
 ```
 
