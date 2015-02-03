@@ -28,8 +28,8 @@ Set up the client:
 
 ```bash
  cd GlobaLeaks/client
- npm install -d
- bower update -f
+ npm install
+ bower update
 ```
 
 Set up the backend (maybe from your virtualenv):
