@@ -21,6 +21,7 @@ Install updated NodeJS, Grunt and Bower
 ````bash
 curl -sL https://deb.nodesource.com/setup | sudo bash -
 sudo apt-get install nodejs build-essential
+sudo npm install -g grunt grunt-cli bower
 ```
 
 Set up the client:
