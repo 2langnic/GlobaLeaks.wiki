@@ -8,7 +8,7 @@ information to get engaged in the development of GlobaLeaks.
 We assume installed on your system:
 * [Python](http://python.org/download/) version 2.7 already available on your system;
 
-Clone the repository:
+Install updated NodeJS:
 
 ###
 ````bash
@@ -16,7 +16,7 @@ curl -sL https://deb.nodesource.com/setup | sudo bash -
 sudo apt-get install nodejs
 ```
 
-Install updated NodeJS:
+Clone the repository:
 
 ###
 ````bash
