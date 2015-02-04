@@ -39,7 +39,7 @@ Set up the backend and it's dependencies
  cd GlobaLeaks/backend
  virtualenv -p python2.7 gleven
  source glenv/bin/activate
- python setup.py develop
+ python setup.py develop --always-unzip
 ```
 
 ### Starting GlobaLeaks on Development Environment
