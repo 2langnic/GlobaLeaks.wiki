@@ -37,7 +37,7 @@ Set up the backend and it's dependencies
 
 ```bash
  cd GlobaLeaks/backend
- virtualenv -p python2.7 gleven
+ virtualenv -p python2.7 glenv
  source glenv/bin/activate
  python setup.py develop --always-unzip
 ```
