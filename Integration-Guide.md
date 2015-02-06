@@ -14,7 +14,7 @@ Loading GlobaLeaks URL (on a new page or iframe) directly on submission page wit
 
   ## pre-selected Receiver
 
-    You can pass parameters such as ?context=ContectGUID (ie: ?context=for english)
+    You can pass parameters such as ?receiver=ReceiverGUID (ie: ?receiver=) TODO
 
 If you need to set both the language and the you should make something like ?lang=en&context=
 
