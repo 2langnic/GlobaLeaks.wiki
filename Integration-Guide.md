@@ -2,7 +2,7 @@ It is possible to integrate GlobaLeaks within third party websites.
 
 There are several options to do it:
 
-# Loading GlobaLeaks URL (on a new page or iframe) directly on submission page with:
+Loading GlobaLeaks URL (on a new page or iframe) directly on submission page with:
 
   ## pre-selected language
 
