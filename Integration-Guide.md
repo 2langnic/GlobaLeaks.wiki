@@ -10,7 +10,9 @@ There are several options to do it:
 
   ** pre-selected context
 
-  ** pre-selected receiver
+    You can pass parameters such as ?context=ContectGUID (ie: ?context=for english)
+
+If you need to set both the language and the you should make something like ?lang=en&context=
 
 * Embedding GlobaLeaks as a Widget into an existing web page
 
