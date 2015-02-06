@@ -7,8 +7,9 @@ There are several options to do it:
 
     You can pass parameters such as ?lang=langcode (ie: ?lang=en for english)
 
-  - pre-selected context
-  - pre-selected receiver
+  ** pre-selected context
+
+  ** pre-selected receiver
 
 * Embedding GlobaLeaks as a Widget into an existing web page
 
