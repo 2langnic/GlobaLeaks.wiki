@@ -29,21 +29,21 @@ When a resource is being embedded there will be no automatic Tor redirection by 
 ## GlobaLeaks Parameters
 There are several parameters that the web developer can use to integrate GlobaLeaks and change it's behaviours:
 
-  ### pre-selected language
+### pre-selected language
 
     You can pre-select the language to be used with parameter such as ?lang=langcode (ie: ?lang=en for english)
 
-  ### pre-selected context
+### pre-selected context
 
     You can pre-select the Context to display into the embedded form with parameters such as ?context=ContectGUID (ie: ?context=06cb60d2-13a4-4aa3-926f-85b64f12239d)
     You can get the ContextUID in the Web Admin interface as UUID, under the Context editing section.
 
-  ### pre-selected Receiver
+### pre-selected Receiver
 
     You can make some receiver to be pre-selected on the submission interface by using parameters such as ?receiver=ReceiverGUID (ie: ?receiver=06cb60d2-13a4-4aa3-926f-85b64f12239d)
     You can read the ReceiverUID in the Web Admin interface as UUID, under the Receiver editing section.
 
-  ### Enable/Disable Context Selection
+### Enable/Disable Context Selection
 
     If you wish to avoid the context-select drop-down, displaying submission interface only on for a given context (ie: a given media or a given topic of a shared submission platform) you can use the parameter context_selectable=false .
 
