@@ -44,7 +44,7 @@ You can get the ContextUUID in the Web Admin interface as UUID, under the Contex
 
 ### Receivers Selection
 
-You can make some receiver to be pre-selected on the submission interface by using parameters such as **?receiver=[Receiver1UUID,Receiver2UUID]** (ie: ?receiver=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z])
+You can make some receiver to be pre-selected on the submission interface by using parameters such as **?receivers=[Receiver1UUID,Receiver2UUID]** (ie: ?receivers=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z])
 You can read the ReceiverUID in the Web Admin interface as UUID, under the Receiver editing section.
 
 ### Enable/Disabling Context Selection
@@ -53,7 +53,7 @@ If you wish to avoid the context-select drop-down, displaying submission interfa
 
 ### Example parameters
 You can concatenate multiple parameters like for example:
-https://PublicWebsite/leaks/#/embedded/submission?lang=en&context=06cb60d2-13a4-4aa3-926f-85b64f12239d&context_selectable=false&receiver=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z]
+https://PublicWebsite/leaks/#/embedded/submission?lang=en&context=06cb60d2-13a4-4aa3-926f-85b64f12239d&contexts_selectable=false&receivers=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z]
 
 
 ## Tor2web settings
@@ -61,12 +61,12 @@ https://PublicWebsite/leaks/#/embedded/submission?lang=en&context=06cb60d2-13a4-
 On the Tor2web settings those are the relevant stuff to make it working:
 ````
 # Enable loading of images from iframe (usually disable for public tor2web servers)
-blockhotlinking = False 
+**blockhotlinking = False**
 ````
 
 ````
 # Redirection will be managed only by GlobaLeaks in the GLClient, otherwise Mixed-Content error will happens
-disable_tor_redirection = True 
+**disable_tor_redirection = True**
 ````
 
 * Embedding GlobaLeaks as a Widget into an existing web page
