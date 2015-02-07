@@ -14,11 +14,14 @@ Source --HTTPS--> PublicWebsite --HTTPS--> Tor2web --Tor--> GlobaLeaks
 The Public Website shall be running Apache2 under HTTPS and must proxy to Tor2web following the guidelines described at https://github.com/globaleaks/GlobaLeaks/issues/1128 (that will be better refined/simplified after implemeting https://github.com/globaleaks/GlobaLeaks/issues/1130) .
 
 Integration can be done by using iframe like the following example where the reverse-proxy is on /leaks/ resource:
+**Submission**
 ````
-<iframe width="100%" height="100%" frameborder="0" src="https://PublicWebsite/leaks/#/embedded/submission?lang=en&context=06cb60d2-13a4-4aa3-926f-85b64f12239d&context_selectable=false"></iframe>
+<iframe width="100%" height="100%" frameborder="0" src="https://PublicWebsite/leaks/#/embedded/submission?lang=en">
+</iframe>
+````
 
-<br><hr><br>
-
+**Receipt**
+````
 <iframe width="100%" height="100%" frameborder="0" src="https://PublicWebsite/leaks/#/embedded/receipt?lang=en"></iframe>
 ````
 
