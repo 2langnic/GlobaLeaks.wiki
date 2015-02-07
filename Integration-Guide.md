@@ -14,6 +14,7 @@ Source --HTTPS--> PublicWebsite --HTTPS--> Tor2web --Tor--> GlobaLeaks
 The Public Website shall be running Apache2 under HTTPS and must proxy to Tor2web following the guidelines described at https://github.com/globaleaks/GlobaLeaks/issues/1128 (that will be better refined/simplified after implemeting https://github.com/globaleaks/GlobaLeaks/issues/1130) .
 
 Integration can be done by using iframe like the following example where the reverse-proxy is on /leaks/ resource:
+
 **Submission**
 ````
 <iframe width="100%" height="100%" frameborder="0" src="https://PublicWebsite/leaks/#/embedded/submission?lang=en">
@@ -38,12 +39,12 @@ There are several parameters that the web developer can use to integrate GlobaLe
 
 ### pre-selected context
 
-    You can pre-select the Context to display into the embedded form with parameters such as ?context=ContectGUID (ie: ?context=06cb60d2-13a4-4aa3-926f-85b64f12239d)
-    You can get the ContextUID in the Web Admin interface as UUID, under the Context editing section.
+    You can pre-select the Context to display into the embedded form with parameters such as ?context=ContectUUID (ie: ?context=06cb60d2-13a4-4aa3-926f-85b64f12239d)
+    You can get the ContextUUID in the Web Admin interface as UUID, under the Context editing section.
 
 ### pre-selected Receiver
 
-    You can make some receiver to be pre-selected on the submission interface by using parameters such as ?receiver=ReceiverGUID (ie: ?receiver=06cb60d2-13a4-4aa3-926f-85b64f12239d)
+    You can make some receiver to be pre-selected on the submission interface by using parameters such as ?receiver=[Receiver1UUID,Receiver2UUID] (ie: ?receiver=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z])
     You can read the ReceiverUID in the Web Admin interface as UUID, under the Receiver editing section.
 
 ### Enable/Disable Context Selection
@@ -51,11 +52,16 @@ There are several parameters that the web developer can use to integrate GlobaLe
     If you wish to avoid the context-select drop-down, displaying submission interface only on for a given context (ie: a given media or a given topic of a shared submission platform) you can use the parameter context_selectable=false .
 
 
+You can concatenate multiple parameters like for example:
+https://PublicWebsite/leaks/#/embedded/submission?lang=en&context=06cb60d2-13a4-4aa3-926f-85b64f12239d&context_selectable=false&receiver=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z]
+
+
 ## Tor2web settings
 
 On the Tor2web settings those are the relevant stuff to make it working:
+````
 blockhotlinking = False # Enable loading of images from iframe (usually disable for public tor2web servers)
 disable_tor_redirection = True # don't worry, it's managed by GlobaLeaks in the GLClient
-
+````
 
 * Embedding GlobaLeaks as a Widget into an existing web page
