@@ -3,8 +3,8 @@ It is possible to integrate GlobaLeaks within third party websites, hosting it c
 Distributed organizations can take advantage of such integration to facilitate/empower all of the network partners.
 
 GlobaLeaks does provide two "embeddable" interface that are:
-* Submission Interface (to make a new submission): /#/embedded/submission
-* Receipt page (to get back on an existing submission): /#/embedded/receipt
+* Submission Interface (to make a new submission): **/#/embedded/submission**
+* Receipt page (to get back on an existing submission): **/#/embedded/receipt**
 
 ## Integration architecture
 Those interface MUST be integrated over HTTPS into websites with architecture that works as follow:
@@ -35,21 +35,21 @@ There are several parameters that the web developer can use to integrate GlobaLe
 
 ### pre-selected language
 
-    You can pre-select the language to be used with parameter such as ?lang=langcode (ie: ?lang=en for english)
+You can pre-select the language to be used with parameter such as ?lang=langcode (ie: ?lang=en for english)
 
 ### pre-selected context
 
-    You can pre-select the Context to display into the embedded form with parameters such as ?context=ContectUUID (ie: ?context=06cb60d2-13a4-4aa3-926f-85b64f12239d)
-    You can get the ContextUUID in the Web Admin interface as UUID, under the Context editing section.
+You can pre-select the Context to display into the embedded form with parameters such as ?context=ContectUUID (ie: ?context=06cb60d2-13a4-4aa3-926f-85b64f12239d)
+You can get the ContextUUID in the Web Admin interface as UUID, under the Context editing section.
 
 ### pre-selected Receiver
 
-    You can make some receiver to be pre-selected on the submission interface by using parameters such as ?receiver=[Receiver1UUID,Receiver2UUID] (ie: ?receiver=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z])
-    You can read the ReceiverUID in the Web Admin interface as UUID, under the Receiver editing section.
+You can make some receiver to be pre-selected on the submission interface by using parameters such as ?receiver=[Receiver1UUID,Receiver2UUID] (ie: ?receiver=[06cb60d2-13a4-4aa3-926f-85b64f12239d,03cb60d2-13a4-43a3-926f-85b64f12232z])
+You can read the ReceiverUID in the Web Admin interface as UUID, under the Receiver editing section.
 
 ### Enable/Disable Context Selection
 
-    If you wish to avoid the context-select drop-down, displaying submission interface only on for a given context (ie: a given media or a given topic of a shared submission platform) you can use the parameter context_selectable=false .
+If you wish to avoid the context-select drop-down, displaying submission interface only on for a given context (ie: a given media or a given topic of a shared submission platform) you can use the parameter context_selectable=false .
 
 
 You can concatenate multiple parameters like for example:
