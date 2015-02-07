@@ -4,13 +4,12 @@ Distributed organizations can take advantage of such integration to facilitate/e
 
 GlobaLeaks does provide two "embeddable" interface that are:
 * Submission Interface (to make a new submission): /#/embedded/submission
-* Receipt page (to get back on an existing submission: /#/embedded/receipt
+* Receipt page (to get back on an existing submission): /#/embedded/receipt
 
+## Integration architecture
 Those interface MUST be integrated over HTTPS into websites with architecture that works as follow:
 
 Source --HTTPS--> PublicWebsite --HTTPS--> Tor2web --Tor--> GlobaLeaks 
-
-## Integration Example
 
 The Public Website shall be running Apache2 under HTTPS and must proxy to Tor2web following the guidelines described at https://github.com/globaleaks/GlobaLeaks/issues/1128 (that will be better refined/simplified after implemeting https://github.com/globaleaks/GlobaLeaks/issues/1130) .
 
@@ -23,7 +22,7 @@ Integration can be done by using iframe like the following example where the rev
 <iframe width="100%" height="100%" frameborder="0" src="https://PublicWebsite/leaks/#/embedded/receipt?lang=en"></iframe>
 ````
 
-The resources being integrated does not load neither the Header, neither the Footer of GlobaLeaks, giving to the web designer the full control over the integration.
+The embedded resources being integrated does not load neither the Header neither the Footer of GlobaLeaks, giving to the web designer the full control over the integration.
 
 When a resource is being embedded there will be no automatic Tor redirection by Tor2web.
 
