@@ -76,7 +76,7 @@ GlobaLeaks codebase is keept continously under Unit Testing thanks to the [Travi
  * [[Release Procedure]] on how to prepare and release a GlobaLeaks version.
 
 ### Release Archive
-GlobaLeaks releases are currently archived on our official deb repository: [deb.globaleaks.org](https://deb.globaleaks.org/)
+GlobaLeaks releases are archived on our official deb repository: [deb.globaleaks.org](https://deb.globaleaks.org/)
 
 ## Infrastructure
 
