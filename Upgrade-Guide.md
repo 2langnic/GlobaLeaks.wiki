@@ -22,5 +22,5 @@ if the answer is something like "AppArmor not available in kernel" or you alread
 
     vi /etc/default/globaleaks
 
-and give zero value to option APPARMOR_SANDBOXING=1
+and give zero value to option APPARMOR_SANDBOXING=1 .
 Then re-run the upgrade procedure.
