@@ -12,3 +12,13 @@ To safely backup a GlobaLeaks installation, being able to restore it after upgra
 
     tar zcvfp /tmp/globaleaks-data-backup-pre-upgrade.tar.gz /var/globaleaks/ /etc/default/globaleaks
     tar zcvfp /tmp/globaleaks-package-backup-pre-upgrade.tar.gz /var/cache/apt/archives/globaleaks*   
+
+If you are working with an hardware that do not use the GRUB bootloader, you should face a situation where the configuration of Globaleaks package fails in the postinstall script.
+
+You can verify that you are in this situation looking for AppArmor opinion on this; type 
+
+    aa-status
+if the answer is something like "AppArmor not available in kernel" or you already know not having GRUB installed, you must deactivate it changin an option in Globaleaks conf file
+
+    vi /etc/default/globaleaks
+    give zero value to APPARMOR_SANDBOXING=0
