@@ -18,7 +18,9 @@ If you are working with an hardware that do not use the GRUB bootloader, you sho
 You can verify that you are in this situation looking for AppArmor opinion on this; type 
 
     aa-status
-if the answer is something like "AppArmor not available in kernel" or you already know not having GRUB installed, you must deactivate it changin an option in Globaleaks conf file
+if the answer is something like "AppArmor not available in kernel" or you already know not having GRUB installed, you must deactivate it changing an option in Globaleaks conf file: open
 
     vi /etc/default/globaleaks
-    give zero value to APPARMOR_SANDBOXING=0
+
+and give zero value to option APPARMOR_SANDBOXING=1
+Then re-run the upgrade procedure.
