@@ -4,7 +4,7 @@ This User Guide describes the added features / modified functionality to this fo
 
 ## Added features / modified functionality for Administrators
 ### Symmetric Encryption
-The symmetric encryption feature makes GlobaLeaks usable only with username and passwort for the receivers. As base is the AES Encryption used. The key is just stored in a python variable, which makes it hard for an attacker to read it out.  
+The symmetric encryption feature makes GlobaLeaks usable only with username and passwort for the receivers. The AES-Encryption with 256-Bit is used to encrypt the files and all relevant information in the database. The key is just stored in a python variable, which makes it hard for an attacker to read it.  
 
 #### Installation
 In the installation phase it is now possible to chose the symmetric encryption as encryption method. If selected a 32 character long key has to be entered. This key is now used as master key. After the installation phase it is not possible to change the encryption method.
@@ -27,6 +27,7 @@ There are sometimes some Receiver which should participate in all Tips entered i
 
 ## Added features for Receiver
 ### Add / Remove Receiver from a Tip
+This option has to be activated for a Receiver by the administrator. If activated the table "Receiver List" is shown in the Tip Overview. Every Receiver on the system is listed and could be added or deleted by the buttons "Add to Tip" and "Remove from Tip". If the Receiver with this option activated deletes all Receivers and at last himself the Tip will be permanently deleted. 
 
 ### Strengthen Password complexity
 The password complexity rules are now:
