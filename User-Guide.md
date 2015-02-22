@@ -5,11 +5,14 @@ This User Guide describes the added features / modified functionality to this fo
 ## Added features / modified functionality for Administrators
 ### Symmetric Encryption
 The symmetric encryption feature makes GlobaLeaks usable only with username and passwort for the receivers. As base is the AES Encryption used. The key is just stored in a python variable, which makes it hard for an attacker to read it out.  
-####**Installation**
+
+#### Installation
 In the installation phase it is now possible to chose the symmetric encryption as encryption method. If selected a 32 character long key has to be entered. This key is now used as master key. After the installation phase it is not possible to change the encryption method.
-####**Rekeying**
+
+#### Rekeying
 From time to time, best practice every 1 to 3 years, all information should be rekeyed. This can be done via the "Advanced Settings -> Tab "Symmetric Encryption Rekeying". You need to enter the old key to change the key.
-####**Maintenance**
+
+#### Maintenance
 When the system is restarted e.g. due to a OS patch, the key has to be entered once again. The system has a fall back mechanism that, if it is started again, it starts in a Maintenance modus. In this modus you can not login nor do anything else. To enter the key go to the url <yoursystem>/#/symmcryptenterkey. This is the only available site in the Maintenance mode. After entered the correct key the system goes back to the normal operation modus. 
 
 ### Hide access stats for whistleblower
@@ -20,11 +23,16 @@ If a tip is by mistake added to the wrong context, this option gives a Receiver,
 This option can be set for every Receiver in the "Receivers Configuration" menu.
 
 ### Globally forcefully
-There are sometimes some Receiver which should participate in all Tips entered in the System. If this option is activated the Receiver will be shown in the submission above the context select and the receiver is selected and not deselectable. This option can be set in the "Receivers Configuration". 
-
+There are sometimes some Receiver which should participate in all Tips entered in the System. If the "Global forcefully selected" option is activated the Receiver will be shown in the submission above the context select and the receiver is selected and not deselectable. All Receiver who have activated this option should not be added to a context. If they are added to context they will be shown under the context but not selected and are not selectable.  This option can be set in the "Receivers Configuration" in the select list "Configuration". 
 
 ## Added features for Receiver
 ### Add / Remove Receiver from a Tip
 
-### Strengthen Passwort complexity 
+### Strengthen Password complexity
+The password complexity rules are now:
+* At least one uppercase character (A-Z)
+* At least one number (0-9)
+* At least 10 characters long
+* At least one special character (e.g. #&%$)
+ 
 
