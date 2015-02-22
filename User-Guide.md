@@ -16,6 +16,11 @@ When the system is restarted e.g. due to a OS patch, the key has to be entered o
 This option is accessible under "Advanced Settings -> Tab "Main Configuration". If activated the whistleblower will not be able to see which Receiver are currently referenced to this tip.
 
 ### Add / Remove Receiver from a tip
+If a tip is by mistake added to the wrong context, this option gives a Receiver, who has activated this function, the possibility to add or remove users from a tip.
+This option can be set for every Receiver in the "Receivers Configuration" menu.
+
+### Globally forcefully
+There are sometimes some Receiver which should participate in all Tips entered in the System. If this option is activated the Receiver will be shown in the submission above the context select and the receiver is selected and not deselectable. This option can be set in the "Receivers Configuration". 
 
 
 ## Added features for Receiver
