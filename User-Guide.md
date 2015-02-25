@@ -25,7 +25,7 @@ This option can be set for every Receiver in the "Receivers Configuration" menu.
 ### Globally forcefully
 There are sometimes some Receiver which should participate in all Tips entered in the System. If the "Global forcefully selected" option is activated the Receiver will be shown in the submission above the context select and the receiver is selected and not deselectable. All Receiver who have activated this option should not be added to a context. If they are added to context they will be shown under the context but not selected and are not selectable.  This option can be set in the "Receivers Configuration" in the select list "Configuration". 
 
-### Modify footer Links
+### Modify footer links
 The footer links e.g. "Contacts" or "Imprint" are modifiable in the "Advanced Settings -> Tab "Theme Customization". For every link a html file can be uploaded which could contain any valid html code. Automatically a close Button and a close symbol are added to the modal window which shows the content of the html. For modifying the size and color of the whole modal window please use the "Custom Stylesheet" functionality and modify the elements which represents this modal windows. The following example shows the names of the elements and sets the color of the text and the size of the modal window.
 
     .mainFooter-dialog-Contacts .modal-dialog {
