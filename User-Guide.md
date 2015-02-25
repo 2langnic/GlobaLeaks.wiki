@@ -13,7 +13,7 @@ In the installation phase it is now possible to chose the symmetric encryption a
 From time to time, best practice every 1 to 3 years, all information should be rekeyed. This can be done via the "Advanced Settings -> Tab "Symmetric Encryption Rekeying". You need to enter the old key to change the key.
 
 #### Maintenance
-When the system is restarted e.g. due to a OS patch, the key has to be entered once again. The system has a fall back mechanism that, if it is started again, it starts in a Maintenance modus. In this modus you can not login nor do anything else. To enter the key go to the url <yoursystem>/#/symmcryptenterkey. This is the only available site in the Maintenance mode. After entered the correct key the system goes back to the normal operation modus. 
+When the system is restarted e.g. due to a OS patch, the key has to be entered once again. The system has a fall back mechanism that, if it is started again, it starts in a Maintenance modus. In this modus you can not login nor do anything else. To enter the key go to the url <yoursystem>/#/symmcryptenterkey. This is the only available site in the Maintenance mode. After entered the correct key the system goes back to the normal operation mode. 
 
 ### Hide access stats for whistleblower
 This option is accessible under "Advanced Settings -> Tab "Main Configuration". If activated the whistleblower will not be able to see which Receiver are currently referenced to this tip.
