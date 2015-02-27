@@ -52,6 +52,18 @@ The footer links e.g. "Contacts" or "Imprint" are modifiable in the "Advanced Se
     	color : green;
     }
 
+## Guidance for Administrators
+### Compromise of Password Storage
+If an attacker was able to read out the database he also gets all the hash-values of the passwords of the users / administrators and the hash-value of the receipt ID.
+In this case the administrator should at first fix the leakage. After that he should at first reset his own password. After that he should reset all passwords of the receiver via the "Receiver Configuration" window amd activate the option "Force Password Change". 
+The safest way is to delete also all tips directly, because the receipt ID is also saved in the database. But sometimes the communication with the whistleblower is very important, so the receiver should balance the risk of exposing the whistleblower and the information in this tip with the risk of losing the contact to the whistleblower. The Receiver should definitely delete all tips on which they do not need any further informations from the whistleblower. 
+
+If the used password hash-function "scrypt" was implemented badly or the alogrithm itself contains some bugs the administrator should also use the above mentioned way to reset all passwords after fixing or replacing the password hash-function.
+
+### Rekeying
+A rekeying of all relevant information stored in the database should be done at least every 1 to 3 years. The administrator can use for this the rekeying function mentioned above. 
+
+ 
 ## Added features for Receiver
 ### Add / Remove Receiver from a Tip
 This option has to be activated for a Receiver by the administrator. If activated the table "Receiver List" is shown in the Tip Overview. Every Receiver on the system is listed and could be added or deleted by the buttons "Add to Tip" and "Remove from Tip". If the Receiver with this option activated deletes all Receivers and at last himself the Tip will be permanently deleted. 
