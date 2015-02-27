@@ -61,7 +61,7 @@ The safest way is to delete also all tips directly, because the receipt ID is al
 If the used password hash-function "scrypt" was implemented badly or the alogrithm itself contains some bugs the administrator should also use the above mentioned way to reset all passwords after fixing or replacing the password hash-function.
 
 ### Rekeying
-A rekeying of all relevant information stored in the database should be done at least every 1 to 3 years. The administrator can use for this the rekeying function mentioned above. 
+A rekeying of all relevant information stored in the database / files should be done at least every 1 to 3 years. The administrator can use for this the rekeying function mentioned above. 
 
  
 ## Added features for Receiver
