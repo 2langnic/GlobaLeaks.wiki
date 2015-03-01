@@ -1,6 +1,6 @@
 # User Guide
 
-This User Guide describes the added features/modified functionality to this fork of the GlobaLeaks project.
+This User sGuide describes the added features/modified functionality to this fork of the GlobaLeaks project.
 The full documentation of GlobaLeaks can be found under https://github.com/globaleaks/GlobaLeaks/wiki#setup-guide
 
 
