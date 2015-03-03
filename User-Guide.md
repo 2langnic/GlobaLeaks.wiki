@@ -9,13 +9,13 @@ The full documentation of GlobaLeaks can be found under https://github.com/globa
 The symmetric encryption feature makes GlobaLeaks usable only with username and passwort for the receivers. The AES-Encryption with 256-Bit is used to encrypt the files and all relevant information in the database. The key is just stored in a python variable, which makes it hard for an attacker to read it.  
 
 #### Installation
-In the installation phase it is now possible to chose the symmetric encryption as encryption method. If selected a 32 character long key has to be entered. This key is now used as master key. After the installation phase it is not possible to change the encryption method.
+In the installation phase it is now possible to chose the symmetric encryption as encryption method. If selected, a 32 character long key has to be entered. This key is now used as master key. After the installation Phase it is not possible to change the encryption method.
 
 #### Rekeying
-From time to time, best practice every 1 to 3 years, all information should be rekeyed. This can be done via the "Advanced Settings -> Tab "Symmetric Encryption Rekeying". You need to enter the old key to change the key.
+From time to time - best practice every 1 to 3 years - all information should be rekeyed. This can be done via the "Advanced Settings -> Tab "Symmetric Encryption Rekeying". You need to enter the old key to change the key.
 
 #### Maintenance
-When the system is restarted e.g. due to a OS patch, the key has to be entered once again. The system has a fall back mechanism that, if it is started again, it starts in a Maintenance modus. In this modus you can not login nor do anything else. To enter the key go to the url <yoursystem>/#/symmcryptenterkey. This is the only available site in the Maintenance mode. After entered the correct key the system goes back to the normal operation mode. 
+When the system is restarted e. g. due to an OS patch, the key has to be entered once again. The system has a fall back mechanism that, if it is started again, it starts in a Maintenance modus. In this modus you can not login nor do anything else. To enter the key, go to the url <yoursystem>/#/symmcryptenterkey. This is the only available site in the Maintenance mode. After the correct key has been entered, the system goes back to normal operation mode. 
 
 ### Hide access stats for whistleblower
 This option is accessible under "Advanced Settings -> Tab "Main Configuration". If activated the whistleblower will not be able to see which Receiver are currently referenced to this tip.
@@ -25,10 +25,10 @@ If a tip is by mistake added to the wrong context, this option gives a Receiver,
 This option can be set for every Receiver in the "Receivers Configuration" menu.
 
 ### Globally forcefully
-There are sometimes some Receiver which should participate in all Tips entered in the System. If the "Global forcefully selected" option is activated the Receiver will be shown in the submission above the context select and the receiver is selected and not deselectable. All Receiver who have activated this option should not be added to a context. If they are added to context they will be shown under the context but not selected and are not selectable.  This option can be set in the "Receivers Configuration" in the select list "Configuration". 
+There are sometimes some Receivers which should participate in all Tips entered in the System. If the "Global forcefully selected" option is activated, the Receiver will be shown in the submission above the context select and the receiver is selected and not deselectable. All Receivers who have activated this option should not be added to a context. If they are added to context they will be shown under the context but not selected and are not selectable.  This option can be set in for every Receiver in the "Receivers Configuration" in the select list "Configuration". 
 
 ### Modify footer links
-The footer links e.g. "Contacts" or "Imprint" are modifiable in the "Advanced Settings -> Tab "Theme Customization". For every link a html file can be uploaded which could contain any valid html code. Automatically a close Button and a close symbol are added to the modal window which shows the content of the html. For modifying the size and color of the whole modal window please use the "Custom Stylesheet" functionality and modify the elements which represents this modal windows. The following example shows the names of the elements and sets the color of the text and the size of the modal window.
+The footer links e. g. "Contacts" or "Imprint" are modifiable in the "Advanced Settings -> Tab "Theme Customization". For every link a html file can be uploaded which could contain any valid html code. Automatically a close Button and a close symbol are added to the modal window which shows the content of the html. For modifying the size and color of the whole modal window please use the "Custom Stylesheet" functionality and modify the elements which represent these modal windows. The following example shows the names of the elements and sets the color of the text and the size of the modal window.
 
     .mainFooter-dialog-Contacts .modal-dialog {
         width : 200px;
@@ -57,13 +57,13 @@ The footer links e.g. "Contacts" or "Imprint" are modifiable in the "Advanced Se
 ## Guidance for Administrators
 ### Compromise of Password Storage
 If an attacker was able to read out the database he also gets all the hash-values of the passwords of the users / administrators and the hash-value of the receipt ID.
-In this case the administrator should at first fix the leakage. After that he should at first reset his own password. After that he should reset all passwords of the receiver via the "Receiver Configuration" window amd activate the option "Force Password Change". 
-The safest way is to delete also all tips directly, because the receipt ID is also saved in the database. But sometimes the communication with the whistleblower is very important, so the receiver should balance the risk of exposing the whistleblower and the information in this tip with the risk of losing the contact to the whistleblower. The Receiver should definitely delete all tips on which they do not need any further informations from the whistleblower. 
+In this case the administrator should at first fix the leakage and then reset his own password. After that he should reset all passwords of the receiver via the "Receiver Configuration" window and activate the option "Force Password Change". 
+The safest way is to delete also all tips directly, because the receipt ID is also saved in the database. But sometimes the communication with the whistleblower is very important, so the receiver should balance the risk of exposing the whistleblower and the information in this tip with the risk of losing the contact to the whistleblower. The receivers should definitely delete all tips on which they do not need any further informations from the whistleblower. 
 
 If the used password hash-function "scrypt" was implemented badly or the alogrithm itself contains some bugs the administrator should also use the above mentioned way to reset all passwords after fixing or replacing the password hash-function.
 
 ### Rekeying
-A rekeying of all relevant information stored in the database / files should be done at least every 1 to 3 years. The administrator can use for this the rekeying function mentioned above. 
+A rekeying of all relevant information stored in the database / files should be done at least every 1 to 3 years. For this purpose the administrator can use the rekeying function mentioned above. 
 
  
 ## Added features for Receiver
