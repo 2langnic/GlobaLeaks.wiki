@@ -6,7 +6,7 @@ The full documentation of GlobaLeaks can be found under https://github.com/globa
 
 ## Added features / modified functionality for Administrators
 ### Symmetric Encryption
-The symmetric encryption feature makes GlobaLeaks usable only with username and password for the receivers. The AES-Encryption with 256-Bit is used to encrypt the files and all relevant information in the database. The key is just stored in a python variable, which makes it hard for an attacker to read it out.  
+The symmetric encryption feature makes GlobaLeaks usable only with username and password for the Receivers. The AES-Encryption with 256-Bit is used to encrypt the files and all relevant information in the database. The key is just stored in a python variable, which makes it hard for an attacker to read it out.  
 
 #### Installation
 In the installation phase it is now possible to chose the symmetric encryption as encryption method. If selected, a 32 character long key has to be entered. This key is now used as master key. After the installation phase it is not possible to change the encryption method.
@@ -18,14 +18,14 @@ From time to time - best practice every 1 to 3 years - all information should be
 When the system is restarted e. g. due to an OS patch, the key has to be entered once again. The system has a fall back mechanism that, if it is started again without a key entered, it starts in a Maintenance modus. In this modus you can not login nor do anything else. To enter the key, go to the url <yoursystem>/#/symmcryptenterkey. This is the only available site in the Maintenance mode. After the correct key has been entered, the system goes back to normal operation mode. 
 
 ### Hide access stats for whistleblower
-This option is accessible under "Advanced Settings -> Tab "Main Configuration". If activated the whistleblower will not be able to see which Receiver are currently referenced to this tip and how many times the have accessed this tip.
+This option is accessible under "Advanced Settings -> Tab "Main Configuration". If activated the Whistleblower will not be able to see which Receiver are currently referenced to this tip and how many times the have accessed this tip.
 
 ### Add / Remove Receiver from a tip
 If a tip is by mistake added to the wrong context, this option gives a Receiver, who has activated this function, the possibility to add or remove Receiver from a tip.
 This option can be set for every Receiver in the "Receivers Configuration" menu.
 
 ### Globally forcefully
-There are sometimes some Receivers which should participate in all Tips entered in the system. If the "Global forcefully selected" option is activated, the Receiver will be shown in the submission above the context select and the receiver is selected and not deselectable. All Receivers who have activated this option should not be added to a context. If they are added to context they will be shown under the context but not selected and are not selectable.  This option can be set in for every Receiver in the "Receivers Configuration" in the select list "Configuration". 
+There are sometimes some Receivers which should participate in all Tips entered in the system. If the "Global forcefully selected" option is activated, the Receiver will be shown in the submission above the context select and the Receiver is selected and not deselectable. All Receivers who have activated this option should not be added to a context. If they are added to context they will be shown under the context but not selected and are not selectable.  This option can be set in for every Receiver in the "Receivers Configuration" in the select list "Configuration". 
 
 ### Modify footer links
 The footer links e. g. "Contacts" or "Imprint" are modifiable in the "Advanced Settings -> Tab "Theme Customization". For every link a html file can be uploaded which could contain any valid html code. Automatically a close Button and a close symbol are added to the modal window which shows the content of the html. For modifying the size and color of the whole modal window please use the "Custom Stylesheet" functionality and modify the elements which represent these modal windows. The following example shows the names of the elements and sets the color of the text and the size of the modal window.
